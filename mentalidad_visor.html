@@ -13,15 +13,15 @@
   --surface: #0E121C;
   --card: #151426;
   --card-hover: #1E1B36;
-  --purple: #8B5CF6;
-  --purple-l: #C4B5FD;
-  --purple-g: linear-gradient(135deg, #C4B5FD 0%, #8B5CF6 50%, #6D28D9 100%);
+  --purple: #6B4F3B;
+  --purple-l: #6B4F3B;
+  --purple-g: linear-gradient(135deg, #6B4F3B 0%, #6B4F3B 50%, #3D2B1F 100%);
   --gold: #D4AF37;
   --gold-l: #F7E7CE;
   --gold-g: linear-gradient(135deg, #FCE08B 0%, #E5B544 50%, #B88214 100%);
   --muted: #94A3B8;
   --border: rgba(255, 255, 255, 0.08);
-  --border-p: rgba(167, 139, 250, 0.4);
+  --border-p: rgba(196, 154, 56, 0.16);
   --r-sm: 8px;
   --r-md: 14px;
   --r-lg: 20px;
@@ -34,7 +34,7 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
   background-image:
-    radial-gradient(circle at 12% 8%, rgba(139, 92, 246, 0.1) 0%, transparent 45%),
+    radial-gradient(circle at 12% 8%, rgba(196, 154, 56, 0.16) 0%, transparent 45%),
     radial-gradient(circle at 88% 85%, rgba(212, 175, 55, 0.07) 0%, transparent 45%);
 }
 
@@ -60,7 +60,7 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: rgba(139, 92, 246, 0.12);
+  background: rgba(196, 154, 56, 0.16);
   color: var(--purple-l);
   border: 1px solid var(--border-p);
   padding: 0.45rem 1.1rem;
@@ -121,9 +121,9 @@ body {
   color: var(--muted);
 }
 .auth-status-badge.logged-in {
-  background: rgba(16, 185, 129, 0.15);
-  border-color: rgba(16, 185, 129, 0.4);
-  color: #34D399;
+  background: rgba(196, 154, 56, 0.16);
+  border-color: rgba(196, 154, 56, 0.16);
+  color: #8E6B1E;
 }
 
 /* MAIN WRAPPER */
@@ -142,7 +142,7 @@ body {
   margin-bottom: 2.5rem;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 15px 40px rgba(0,0,0,0.5), 0 0 30px rgba(139, 92, 246, 0.15);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5), 0 0 30px rgba(196, 154, 56, 0.16);
 }
 .hero-banner::before {
   content: '';
@@ -157,7 +157,7 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  background: rgba(139, 92, 246, 0.18);
+  background: rgba(196, 154, 56, 0.16);
   border: 1px solid var(--border-p);
   color: var(--purple-l);
   padding: 0.3rem 0.85rem;
@@ -235,7 +235,7 @@ body {
 }
 .folder-nav-tab {
   background: rgba(21, 20, 38, 0.85);
-  border: 1.5px solid rgba(167, 139, 250, 0.25);
+  border: 1.5px solid rgba(196, 154, 56, 0.16);
   border-radius: var(--r-md);
   padding: 1.2rem;
   cursor: pointer;
@@ -250,12 +250,12 @@ body {
   background: rgba(30, 27, 54, 0.95);
   border-color: var(--purple);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.2);
+  box-shadow: 0 8px 24px rgba(196, 154, 56, 0.16);
 }
 .folder-nav-tab.active {
   background: linear-gradient(145deg, rgba(38, 30, 68, 0.95) 0%, rgba(20, 16, 36, 0.98) 100%);
   border-color: var(--purple-l);
-  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.35);
+  box-shadow: 0 10px 30px rgba(196, 154, 56, 0.16);
 }
 .folder-nav-tab.active::after {
   content: '';
@@ -280,9 +280,9 @@ body {
   font-weight: 800;
   padding: 0.25rem 0.65rem;
   border-radius: 50px;
-  background: rgba(167, 139, 250, 0.15);
+  background: rgba(196, 154, 56, 0.16);
   color: var(--purple-l);
-  border: 1px solid rgba(167, 139, 250, 0.35);
+  border: 1px solid rgba(196, 154, 56, 0.16);
 }
 .folder-nav-tab.active .tab-badge {
   background: var(--purple-g);
@@ -327,7 +327,7 @@ body {
   border-radius: var(--r-md);
   padding: 1.8rem;
   margin-bottom: 2rem;
-  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.18);
+  box-shadow: 0 10px 30px rgba(196, 154, 56, 0.16);
 }
 .master-header {
   display: flex;
@@ -346,7 +346,7 @@ body {
   font-size: 1.8rem;
   color: #FFF;
   flex-shrink: 0;
-  box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+  box-shadow: 0 0 20px rgba(196, 154, 56, 0.16);
 }
 .master-info h3 {
   font-size: 1.2rem;
@@ -366,7 +366,7 @@ body {
   margin-bottom: 1rem;
 }
 .track-instructions {
-  background: rgba(167, 139, 250, 0.08);
+  background: rgba(196, 154, 56, 0.16);
   border-left: 3.5px solid var(--purple);
   padding: 0.9rem 1.2rem;
   border-radius: 4px;
@@ -393,7 +393,7 @@ body {
 }
 .m-card {
   background: var(--card);
-  border: 1px solid rgba(167, 139, 250, 0.25);
+  border: 1px solid rgba(196, 154, 56, 0.16);
   border-radius: var(--r-md);
   padding: 1.3rem;
   display: flex;
@@ -416,7 +416,7 @@ body {
   text-transform: uppercase;
 }
 .b-purple { background: var(--purple-g); color: #FFF; }
-.b-pdf { background: rgba(239, 68, 68, 0.15); color: #F87171; border: 1px solid rgba(239, 68, 68, 0.3); }
+.b-pdf { background: rgba(107, 79, 59, 0.14); color: #6B4F3B; border: 1px solid rgba(107, 79, 59, 0.14); }
 .m-meta h5 { font-size: 0.92rem; font-weight: 800; color: #FFF; line-height: 1.3; }
 .m-meta span { font-size: 0.72rem; color: var(--muted); }
 .m-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
@@ -468,7 +468,7 @@ body {
   font-weight: 800;
   text-decoration: none;
   cursor: pointer;
-  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.25);
+  box-shadow: 0 8px 25px rgba(196, 154, 56, 0.16);
   transition: all 0.25s ease;
   font-family: 'Montserrat', sans-serif;
   width: 100%;
@@ -479,7 +479,7 @@ body {
   color: #FFF;
   border-color: transparent;
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(139, 92, 246, 0.45);
+  box-shadow: 0 12px 30px rgba(196, 154, 56, 0.16);
 }
 .btn-return-folders .btn-arrow {
   font-size: 1.2rem;
@@ -534,7 +534,7 @@ body {
 .modal-card {
   background: #0E121C;
   border: 1.5px solid var(--purple);
-  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 0 35px rgba(139, 92, 246, 0.3);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 0 35px rgba(196, 154, 56, 0.16);
   border-radius: var(--r-lg);
   max-width: 480px;
   width: 100%;
@@ -573,14 +573,14 @@ body {
   height: 60px;
   margin: 0 auto 1rem;
   border-radius: 16px;
-  background: rgba(139, 92, 246, 0.15);
+  background: rgba(196, 154, 56, 0.16);
   border: 1.5px solid var(--border-p);
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 1.8rem;
   color: var(--purple-l);
-  box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+  box-shadow: 0 0 20px rgba(196, 154, 56, 0.16);
 }
 .modal-header h3 { font-size: 1.3rem; font-weight: 800; color: #FFF; margin-bottom: 0.4rem; }
 .modal-header p { font-size: 0.84rem; color: var(--muted); line-height: 1.5; }
@@ -608,8 +608,8 @@ body {
 }
 .form-input:focus {
   border-color: var(--purple);
-  background: rgba(139, 92, 246, 0.05);
-  box-shadow: 0 0 15px rgba(139, 92, 246, 0.25);
+  background: rgba(196, 154, 56, 0.16);
+  box-shadow: 0 0 15px rgba(196, 154, 56, 0.16);
 }
 .form-pwd-toggle {
   position: absolute;
@@ -624,9 +624,9 @@ body {
 }
 .modal-err {
   display: none;
-  background: rgba(239, 68, 68, 0.15);
-  border: 1px solid rgba(239, 68, 68, 0.4);
-  color: #FCA5A5;
+  background: rgba(107, 79, 59, 0.14);
+  border: 1px solid rgba(107, 79, 59, 0.14);
+  color: #3D2B1F;
   padding: 0.7rem 0.9rem;
   border-radius: var(--r-sm);
   font-size: 0.78rem;
@@ -644,7 +644,7 @@ body {
   font-family: 'Montserrat', sans-serif;
   cursor: pointer;
   transition: all 0.2s;
-  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.35);
+  box-shadow: 0 8px 25px rgba(196, 154, 56, 0.16);
 }
 .btn-modal-submit:hover { filter: brightness(1.1); transform: translateY(-1px); }
 
@@ -672,6 +672,530 @@ body {
   .badge-hdr { display: none; }
   .container { padding: 1.2rem 0.6rem 3rem; }
 }
+
+
+/* ============================================================================
+   TEMA EDITORIAL DE LUJO UNIFICADO: BLANCO • MANTECA • DORADO • MARRÓN • NEGRO
+   (SIN ROJO, SIN VERDE, SIN VIOLETA, SIN AZUL)
+   ============================================================================ */
+:root {
+  --bg: #FFFFFF;
+  --surface: #FAF6EE;
+  --card: #FFFFFF;
+  --card-hover: #F5EFE2;
+  --gold: #C49A38;
+  --gold-primary: #C49A38;
+  --gold-l: #8E6B1E;
+  --gold-g: linear-gradient(135deg, #E3C16D 0%, #C49A38 55%, #9B7420 100%);
+  --yellow: #C49A38;
+  --yellow-light: #E3C16D;
+  --yellow-dark: #8E6B1E;
+  --yellow-g: linear-gradient(135deg, #E3C16D 0%, #C49A38 55%, #9B7420 100%);
+  --purple: #6B4F3B;
+  --purple-l: #3D2B1F;
+  --purple-g: linear-gradient(135deg, #E3C16D 0%, #C49A38 55%, #9B7420 100%);
+  --coral: #6B4F3B;
+  --coral-dark: #3D2B1F;
+  --coral-g: linear-gradient(135deg, #5C4330 0%, #3D2B1F 100%);
+  --emerald: #C49A38;
+  --muted: #6B4F3B;
+  --border: #E5D7BC;
+  --border-g: rgba(196, 154, 56, 0.55);
+  --border-y: rgba(196, 154, 56, 0.55);
+  --border-p: rgba(196, 154, 56, 0.55);
+  --border-c: rgba(107, 79, 59, 0.45);
+}
+
+body {
+  background: #FFFFFF !important;
+  background-image:
+    radial-gradient(circle at 12% 6%, rgba(196, 154, 56, 0.06) 0%, transparent 40%),
+    radial-gradient(circle at 88% 78%, rgba(235, 222, 198, 0.25) 0%, transparent 45%) !important;
+  color: #161412 !important;
+}
+
+/* HEADER */
+.hdr {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-bottom: 1.5px solid #E5D7BC !important;
+  box-shadow: 0 4px 18px rgba(61, 43, 31, 0.05) !important;
+}
+.back-btn {
+  background: #FAF6EE !important;
+  color: #3D2B1F !important;
+  border: 1px solid #D9C398 !important;
+}
+.back-btn:hover {
+  background: linear-gradient(135deg, #E3C16D 0%, #C49A38 100%) !important;
+  color: #161412 !important;
+  border-color: transparent !important;
+}
+.badge-hdr {
+  background: #161412 !important;
+  color: #F5E6C4 !important;
+  border: 1px solid #C49A38 !important;
+}
+.hdr-name {
+  color: #161412 !important;
+}
+.hdr-teoricas-btn {
+  background: linear-gradient(135deg, #E3C16D 0%, #C49A38 100%) !important;
+  color: #161412 !important;
+  border: 1px solid #9B7420 !important;
+}
+.auth-status-badge {
+  background: #FAF6EE !important;
+  border: 1px solid #D9C398 !important;
+  color: #3D2B1F !important;
+}
+.auth-status-badge.logged-in {
+  background: #161412 !important;
+  border-color: #C49A38 !important;
+  color: #E3C16D !important;
+}
+
+/* HERO */
+.hero-banner {
+  background: linear-gradient(135deg, #FAF6EE 0%, #F3EAD8 100%) !important;
+  border: 1.5px solid #D9C398 !important;
+  box-shadow: 0 14px 36px rgba(61, 43, 31, 0.09) !important;
+}
+.hero-banner::before {
+  background: linear-gradient(90deg, #E3C16D, #C49A38, #9B7420) !important;
+}
+.hero-tag {
+  background: #FFFFFF !important;
+  border: 1px solid #C49A38 !important;
+  color: #6B4F3B !important;
+}
+.hero-banner h1 {
+  color: #161412 !important;
+}
+.hero-banner h1 span {
+  background: linear-gradient(135deg, #9B7420 0%, #C49A38 55%, #6B4F3B 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+.hero-desc {
+  color: #4A3525 !important;
+}
+.hero-desc strong {
+  color: #161412 !important;
+}
+.hero-chip {
+  background: #FFFFFF !important;
+  border: 1px solid #DFCFAF !important;
+  color: #3D2B1F !important;
+}
+
+/* LOCKED GATE CARD */
+.locked-gate-card {
+  background: linear-gradient(135deg, #FAF6EE 0%, #F3EAD8 100%);
+  border: 2px solid #C49A38;
+  border-radius: 20px;
+  padding: 2.8rem 2rem;
+  text-align: center;
+  max-width: 680px;
+  margin: 1rem auto 2.5rem;
+  box-shadow: 0 16px 40px rgba(61, 43, 31, 0.1);
+}
+.locked-gate-icon {
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 1.1rem;
+  border-radius: 18px;
+  background: #161412;
+  border: 2px solid #C49A38;
+  color: #E3C16D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+.locked-gate-card h2 {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: #161412;
+  margin-bottom: 0.6rem;
+}
+.locked-gate-card p {
+  font-size: 0.92rem;
+  color: #5C4330;
+  line-height: 1.6;
+  max-width: 540px;
+  margin: 0 auto 1.6rem;
+}
+.locked-gate-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+.btn-gate-primary {
+  background: linear-gradient(135deg, #E3C16D 0%, #C49A38 100%);
+  color: #161412;
+  border: 1px solid #9B7420;
+  padding: 0.9rem 1.8rem;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 900;
+  font-family: 'Montserrat', sans-serif;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 0 8px 22px rgba(196, 154, 56, 0.35);
+}
+.btn-gate-secondary {
+  background: #FFFFFF;
+  color: #3D2B1F;
+  border: 1.5px solid #3D2B1F;
+  padding: 0.9rem 1.6rem;
+  border-radius: 50px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  font-family: 'Montserrat', sans-serif;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+/* FOLDERS & TABS */
+.folders-header h2 { color: #161412 !important; }
+.folders-header p { color: #6B4F3B !important; }
+.theme-folder-master-box {
+  background: #FAF6EE !important;
+  border: 1.5px solid #D9C398 !important;
+  box-shadow: 0 10px 28px rgba(61, 43, 31, 0.07) !important;
+}
+.theme-folder-tag { color: #8E6B1E !important; }
+.theme-folder-title { color: #161412 !important; }
+.theme-folder-desc { color: #5C4330 !important; }
+.theme-folder-badge {
+  background: #161412 !important;
+  color: #F5E6C4 !important;
+  border: 1px solid #C49A38 !important;
+}
+.subfolders-header-label { color: #3D2B1F !important; }
+
+.folder-nav-tab, .subfolder-nav-tab {
+  background: #FAF6EE !important;
+  border: 1.5px solid #E5D7BC !important;
+  color: #161412 !important;
+}
+.folder-nav-tab:hover, .subfolder-nav-tab:hover {
+  background: #F3EAD8 !important;
+  border-color: #C49A38 !important;
+}
+.folder-nav-tab.active, .subfolder-nav-tab.active {
+  background: #FFFFFF !important;
+  border: 2px solid #C49A38 !important;
+  box-shadow: 0 10px 26px rgba(196, 154, 56, 0.22) !important;
+}
+.tab-title { color: #161412 !important; }
+.folder-nav-tab.active .tab-title, .subfolder-nav-tab.active .tab-title {
+  color: #3D2B1F !important;
+}
+.tab-desc { color: #6B4F3B !important; }
+.tab-badge, .subfolder-day-pill {
+  background: #3D2B1F !important;
+  color: #F5E6C4 !important;
+  border: 1px solid #C49A38 !important;
+}
+.folder-nav-tab.active .tab-badge {
+  background: #161412 !important;
+  color: #E3C16D !important;
+  border: 1px solid #C49A38 !important;
+}
+
+/* SHORTCUT CARDS */
+.special-link-card {
+  background: #FAF6EE !important;
+  border: 1.5px solid #D9C398 !important;
+  color: #161412 !important;
+  box-shadow: 0 6px 18px rgba(61, 43, 31, 0.07) !important;
+}
+.special-link-card:hover {
+  background: #161412 !important;
+  border-color: #C49A38 !important;
+  color: #F5E6C4 !important;
+}
+
+/* CONTENT CONTAINER & PANELS */
+.folder-content-container {
+  background: #FAF6EE !important;
+  border: 1.5px solid #D9C398 !important;
+  box-shadow: 0 16px 40px rgba(61, 43, 31, 0.08) !important;
+}
+.active-folder-banner {
+  border-bottom: 1px solid #DFCFAF !important;
+}
+.active-folder-banner h3 { color: #161412 !important; }
+.active-folder-banner p { color: #5C4330 !important; }
+.btn-quick-teoricas {
+  background: #161412 !important;
+  color: #F5E6C4 !important;
+  border: 1px solid #C49A38 !important;
+}
+
+/* VIDEO & PLAYLIST */
+.vid-area {
+  border: 1.5px solid #DFCFAF !important;
+  box-shadow: 0 12px 30px rgba(61, 43, 31, 0.14) !important;
+}
+.pl-bar {
+  background: #FFFFFF !important;
+  border-top: 1px solid #E5D7BC !important;
+}
+.pl-lbl { color: #6B4F3B !important; }
+.pl-btn {
+  background: #FAF6EE !important;
+  border: 1px solid #DFCFAF !important;
+  color: #3D2B1F !important;
+}
+.pl-btn:hover {
+  background: #F3EAD8 !important;
+  color: #161412 !important;
+}
+.pl-btn.active {
+  background: linear-gradient(135deg, #E3C16D 0%, #C49A38 100%) !important;
+  color: #161412 !important;
+  border-color: transparent !important;
+  font-weight: 800 !important;
+}
+.v-desc {
+  background: #FFFFFF !important;
+  border: 1px solid #E5D7BC !important;
+  border-left: 4px solid #C49A38 !important;
+  color: #3D2B1F !important;
+}
+
+/* REEL VIEWER & DESAFIOS GRID */
+.btn-mode {
+  background: #FFFFFF !important;
+  border: 1px solid #D9C398 !important;
+  color: #3D2B1F !important;
+}
+.btn-mode.active {
+  background: linear-gradient(135deg, #E3C16D 0%, #C49A38 100%) !important;
+  color: #161412 !important;
+}
+.desafio-interactive-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 1.6rem;
+  align-items: start;
+  margin-bottom: 1.8rem;
+  background: #FFFFFF;
+  border: 1px solid #E5D7BC;
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+.desafio-guide-col { display: flex; flex-direction: column; gap: 1rem; }
+.desafio-reel-col { display: flex; justify-content: center; }
+.desafio-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+}
+.desafio-title-row h4 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #161412;
+}
+.desafio-pill {
+  background: #FAF6EE;
+  border: 1px solid #C49A38;
+  color: #6B4F3B;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.25rem 0.7rem;
+  border-radius: 50px;
+}
+@media (max-width: 820px) {
+  .desafio-interactive-grid { grid-template-columns: 1fr; }
+}
+
+/* AUDIO & MASTER AUDIO BOX */
+.audio-sec, .master-audio-box {
+  background: #FFFFFF !important;
+  border: 1px solid #E5D7BC !important;
+  box-shadow: 0 6px 18px rgba(61, 43, 31, 0.05) !important;
+}
+.audio-ico, .master-avatar {
+  background: linear-gradient(135deg, #3D2B1F 0%, #6B4F3B 100%) !important;
+  color: #F5E6C4 !important;
+}
+.audio-t h4, .master-info h3 { color: #161412 !important; }
+.audio-t p, .master-info p { color: #6B4F3B !important; }
+.track-instructions {
+  background: #FAF6EE !important;
+  border: 1px solid #DFCFAF !important;
+  border-left: 4px solid #C49A38 !important;
+  color: #3D2B1F !important;
+}
+
+/* MATERIALS & CARDS */
+.mats-ttl { color: #3D2B1F !important; }
+.m-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E5D7BC !important;
+  box-shadow: 0 6px 16px rgba(61, 43, 31, 0.05) !important;
+}
+.m-card:hover {
+  background: #FFFCF6 !important;
+  border-color: #C49A38 !important;
+}
+.m-meta h5 { color: #161412 !important; }
+.m-meta span, .m-desc { color: #6B4F3B !important; }
+.b-pdf, .b-vip {
+  background: #3D2B1F !important;
+  color: #F5E6C4 !important;
+  border: 1px solid #C49A38 !important;
+}
+.b-docx, .b-gold, .b-purple {
+  background: #FAF6EE !important;
+  color: #3D2B1F !important;
+  border: 1px solid #C49A38 !important;
+}
+.b-pptx {
+  background: #F3EAD8 !important;
+  color: #6B4F3B !important;
+  border: 1px solid #D9C398 !important;
+}
+.b-reto {
+  background: #161412 !important;
+  color: #E3C16D !important;
+  border: 1px solid #C49A38 !important;
+}
+.btn-p {
+  background: linear-gradient(135deg, #E3C16D 0%, #C49A38 100%) !important;
+  color: #161412 !important;
+  border: 1px solid #B58C2B !important;
+  font-weight: 800 !important;
+}
+.btn-s {
+  background: #FAF6EE !important;
+  border: 1px solid #D9C398 !important;
+  color: #3D2B1F !important;
+}
+.btn-s:hover {
+  background: #161412 !important;
+  color: #F5E6C4 !important;
+  border-color: #161412 !important;
+}
+
+/* COACHING VIP BANNERS (MARRON + DORADO + MANTECA, SIN ROJO NI VERDE) */
+.coaching-locked-banner {
+  background: linear-gradient(135deg, #FAF6EE 0%, #EFE4CF 100%) !important;
+  border: 1.5px solid #C49A38 !important;
+  color: #161412 !important;
+  box-shadow: 0 8px 24px rgba(61, 43, 31, 0.08) !important;
+}
+.coaching-unlocked-banner {
+  background: #FFFFFF !important;
+  border: 1.5px solid #C49A38 !important;
+  color: #161412 !important;
+}
+.btn-locked-card {
+  background: #FAF6EE !important;
+  border: 1.5px dashed #8E6B1E !important;
+  color: #3D2B1F !important;
+}
+.btn-locked-card:hover {
+  background: #161412 !important;
+  border-color: #C49A38 !important;
+  color: #F5E6C4 !important;
+}
+.btn-ask-vip {
+  background: #FFFFFF !important;
+  border: 1px solid #6B4F3B !important;
+  color: #3D2B1F !important;
+}
+
+/* RETURN BUTTONS */
+.return-to-folders-box {
+  border-top: 1px solid #DFCFAF !important;
+}
+.btn-return-folders {
+  background: #161412 !important;
+  color: #F5E6C4 !important;
+  border: 1.5px solid #C49A38 !important;
+}
+.btn-return-folders:hover {
+  background: linear-gradient(135deg, #E3C16D 0%, #C49A38 100%) !important;
+  color: #161412 !important;
+}
+.btn-return-campus {
+  background: #FFFFFF !important;
+  color: #3D2B1F !important;
+  border: 1.5px solid #D9C398 !important;
+}
+.btn-return-campus:hover {
+  background: #FAF6EE !important;
+  color: #161412 !important;
+  border-color: #C49A38 !important;
+}
+
+/* MODAL (BLANCO + DORADO + MARRÓN + NEGRO) */
+.modal-overlay {
+  background: rgba(22, 20, 18, 0.72) !important;
+}
+.modal-card {
+  background: #FFFFFF !important;
+  border: 2px solid #C49A38 !important;
+  box-shadow: 0 25px 60px rgba(22, 20, 18, 0.35) !important;
+  color: #161412 !important;
+}
+.modal-card::before {
+  background: linear-gradient(90deg, #E3C16D, #C49A38, #9B7420) !important;
+}
+.modal-close-btn {
+  background: #FAF6EE !important;
+  border: 1px solid #DFCFAF !important;
+  color: #3D2B1F !important;
+}
+.modal-lock-icon {
+  background: #FAF6EE !important;
+  border: 1.5px solid #C49A38 !important;
+  color: #3D2B1F !important;
+  box-shadow: 0 6px 18px rgba(196, 154, 56, 0.2) !important;
+}
+.modal-header h3 { color: #161412 !important; }
+.modal-header p { color: #6B4F3B !important; }
+.form-group label { color: #3D2B1F !important; }
+.form-input {
+  background: #FAF6EE !important;
+  border: 1.5px solid #DFCFAF !important;
+  color: #161412 !important;
+}
+.form-input:focus {
+  background: #FFFFFF !important;
+  border-color: #C49A38 !important;
+  box-shadow: 0 0 0 3px rgba(196, 154, 56, 0.2) !important;
+}
+.form-pwd-toggle { color: #6B4F3B !important; }
+.modal-err {
+  background: #FAF3E3 !important;
+  border: 1.5px solid #6B4F3B !important;
+  color: #3D2B1F !important;
+}
+.btn-modal-submit {
+  background: linear-gradient(135deg, #E3C16D 0%, #C49A38 100%) !important;
+  color: #161412 !important;
+  font-weight: 900 !important;
+  box-shadow: 0 8px 22px rgba(196, 154, 56, 0.35) !important;
+}
+
+/* FOOTER */
+.ftr {
+  background: #FAF6EE !important;
+  border-top: 1.5px solid #E5D7BC !important;
+  color: #6B4F3B !important;
+}
+
 </style>
 </head>
 <body>
@@ -699,7 +1223,7 @@ body {
     <h1>Herramientas para Crear la <span>Mentalidad Correcta</span></h1>
     <p class="hero-desc">Colecci&oacute;n oficial de 7 audios de neuroplasticidad, meditaciones guiadas paso a paso, mantras de sanaci&oacute;n y frecuencias de alta vibraci&oacute;n seleccionadas por la <strong>Lic. Romina Lorena Montiel</strong> para reprogramar tu mente subconsciente, desactivar bloqueos limitantes y liderar tu negocio desde la certeza y la gratitud.</p>
     <div class="hero-chips">
-      <span class="hero-chip" style="background:rgba(167,139,250,0.2); color:#DDD6FE; border-color:rgba(167,139,250,0.4); font-weight:800;">&#127911; 7 Audios Oficiales</span>
+      <span class="hero-chip" style="background:rgba(196, 154, 56, 0.16); color:#3D2B1F; border-color:rgba(196, 154, 56, 0.16); font-weight:800;">&#127911; 7 Audios Oficiales</span>
       <span class="hero-chip">&#129504; Ondas Theta &amp; Foco</span>
       <span class="hero-chip">&#10024; Meditaci&oacute;n Guiada Romina</span>
       <span class="hero-chip">&#128274; Alumnas Activas</span>
@@ -709,6 +1233,18 @@ body {
   <!-- ================================================================ -->
   <!-- SECCIÓN DE CARPETAS DE ESTUDIO (Mobile-First Selector)           -->
   <!-- ================================================================ -->
+  
+  <section id="lockedCourseGate" class="locked-gate-card" style="display:none;">
+    <div class="locked-gate-icon">&#128274;</div>
+    <h2>Herramientas de Mentalidad &bull; &Aacute;rea Exclusiva</h2>
+    <p>Los 7 audios de neuroplasticidad y meditaci&oacute;n guiada est&aacute;n protegidos. Ingres&aacute; con tu usuario y clave para escucharlos.</p>
+    <div class="locked-gate-actions">
+      <button type="button" class="btn-gate-primary" onclick="openModal()">&#128275; Ingresar Usuario y Clave</button>
+      <a href="/campus_modo_lider.html" class="btn-gate-secondary">&#8592; Volver al Campus Principal</a>
+    </div>
+  </section>
+
+  <div id="protectedCourseContent" style="display:none;">
   <section class="folders-section" id="carpetas">
     <div class="folders-header">
       <h2>&#128193; Carpetas de Mentalidad y Frecuencias</h2>
@@ -798,7 +1334,7 @@ body {
       <div class="master-header">
         <div class="master-avatar" id="activeTrackIcon">&#129504;</div>
         <div class="master-info">
-          <span style="font-size:0.72rem; text-transform:uppercase; letter-spacing:1px; color:#A78BFA; font-weight:800;">Audio Seleccionado</span>
+          <span style="font-size:0.72rem; text-transform:uppercase; letter-spacing:1px; color:#8E6B1E; font-weight:800;">Audio Seleccionado</span>
           <h3 id="activeTrackTitle">1. Creer en Vos y en tus Sue&ntilde;os Potencia tu Poder</h3>
           <p id="activeTrackSubtitle">19:27 min &bull; Reprogramaci&oacute;n Subconsciente</p>
         </div>
@@ -860,6 +1396,7 @@ body {
 
   </div>
 
+  </div><!-- /protectedCourseContent -->
 </main>
 
 <!-- AUTH MODAL -->
@@ -874,9 +1411,9 @@ body {
 
     <form class="modal-form" onsubmit="handleAuthSubmit(event)" autocomplete="off">
       <div class="form-group">
-        <label for="authId">Identificador / Correo de Alumna</label>
+        <label for="authId">Usuario de Alumna</label>
         <div class="form-input-wrap">
-          <input type="text" id="authId" class="form-input" placeholder="Ingres&aacute; tu correo o usuario" required autocomplete="off">
+          <input type="text" id="authId" class="form-input" placeholder="Ingres&aacute; tu usuario de alumna" required autocomplete="off">
         </div>
       </div>
 
@@ -894,7 +1431,7 @@ body {
 
       <!-- BOTONES DE VOLVER SI NO TIENE LA CLAVE -->
       <div style="margin-top:0.6rem; display:flex; flex-direction:column; gap:0.6rem;">
-        <a href="/campus_modo_lider.html" style="width:100%; background:linear-gradient(135deg, rgba(139,92,246,0.2) 0%, rgba(20,16,36,0.85) 100%); border:2px solid var(--purple); color:#FFFFFF; padding:0.95rem; border-radius:10px; font-size:0.9rem; font-weight:900; font-family:'Montserrat',sans-serif; text-decoration:none; display:flex; align-items:center; justify-content:center; gap:0.5rem; text-transform:uppercase;">
+        <a href="/campus_modo_lider.html" style="width:100%; background:#FAF6EE; border:1.5px solid #3D2B1F; color:#161412; padding:0.9rem; border-radius:10px; font-size:0.88rem; font-weight:800; font-family:'Montserrat',sans-serif; text-decoration:none; display:flex; align-items:center; justify-content:center; gap:0.5rem; text-transform:uppercase;">
           &#8592; Volver al Campus Principal
         </a>
       </div>
@@ -960,18 +1497,22 @@ var tracksData = {
 };
 
 function isAuth() {
-  return localStorage.getItem('alumna_activa_modo_lider') === 'true';
+  return localStorage.getItem('alumna_activa_modo_lider_v2') === 'true';
 }
 
 function updateAuthUI() {
   var authed = isAuth();
+  var protectedEl = document.getElementById('protectedCourseContent');
+  var lockedGateEl = document.getElementById('lockedCourseGate');
+  if (protectedEl) protectedEl.style.display = authed ? 'block' : 'none';
+  if (lockedGateEl) lockedGateEl.style.display = authed ? 'none' : 'block';
   var badgeHdr = document.getElementById('authBadgeHdr');
   var badgeTxt = document.getElementById('authBadgeTxt');
   var badgeIco = document.getElementById('authBadgeIcon');
   if (badgeHdr) {
     if (authed) {
       badgeHdr.classList.add('logged-in');
-      badgeTxt.textContent = 'Alumna Verificada \u2705';
+      badgeTxt.textContent = 'Alumna Activa';
       badgeIco.textContent = '\uD83D\uDC51';
     } else {
       badgeHdr.classList.remove('logged-in');
@@ -997,6 +1538,7 @@ function toggleAuthModal() {
   if (isAuth()) {
     if (confirm('\u00bfDeseas cerrar tu sesi\u00f3n?')) {
       localStorage.removeItem('alumna_activa_modo_lider');
+      localStorage.removeItem('alumna_activa_modo_lider_v2');
       updateAuthUI();
       openModal();
     }
@@ -1021,27 +1563,10 @@ function togglePwdVisibility() {
 function checkAlumnaCredentials(u, p) {
   var cleanU = (u || '').trim().toLowerCase().replace(/[\s\-_]+/g, '');
   var cleanP = (p || '').trim().toLowerCase().replace(/[\s\-_]+/g, '');
-  var combined = cleanU + cleanP;
 
-  var validTokens = [
-    'soyalumnamodolider',
-    'exitosas888',
-    'soyalumnaactivamodolider',
-    'soyalumnamodoliderexitosas888',
-    'exitosas888soyalumnamodolider',
-    'soyalumnaactivamodoliderexitosas888',
-    'exitosas888soyalumnaactivamodolider'
-  ];
-
-  for (var i = 0; i < validTokens.length; i++) {
-    if (cleanP === validTokens[i] || cleanU === validTokens[i] || combined === validTokens[i]) {
-      return true;
-    }
-  }
-
-  if (cleanP.indexOf('soyalumnamodolider') !== -1 || cleanP.indexOf('exitosas888') !== -1 || cleanP.indexOf('soyalumnaactiva') !== -1) return true;
-  if (cleanU.indexOf('soyalumnamodolider') !== -1 || cleanU.indexOf('exitosas888') !== -1 || cleanU.indexOf('soyalumnaactiva') !== -1) return true;
-  if (combined.indexOf('soyalumnamodolider') !== -1 || combined.indexOf('exitosas888') !== -1) return true;
+  if (cleanU === 'micursomodolider' && cleanP === 'abundancia1818') return true;
+  if (cleanU === 'abundancia1818' && cleanP === 'micursomodolider') return true;
+  if (cleanP === 'abundancia1818' && (cleanU === '' || (u || '').indexOf('@') !== -1)) return true;
 
   return false;
 }
@@ -1053,14 +1578,15 @@ function handleAuthSubmit(e) {
   var err = document.getElementById('modalErr');
 
   if (checkAlumnaCredentials(u, p)) {
-    localStorage.setItem('alumna_activa_modo_lider', 'true');
-    localStorage.setItem('alumna_activa_user', u || 'soyalumnamodolider');
+    localStorage.removeItem('alumna_activa_modo_lider');
+    localStorage.setItem('alumna_activa_modo_lider_v2', 'true');
+    localStorage.setItem('alumna_activa_user', u || 'micursomodolider');
     updateAuthUI();
     closeModal();
   } else {
     if (err) {
       err.style.display = 'block';
-      err.innerHTML = '&#9888; Clave incorrecta. Record&aacute; ingresar: <strong>soyalumnamodolider</strong> o <strong>exitosas888</strong>.';
+      err.innerHTML = '&#9888; Usuario o clave de acceso incorrectos. Verific&aacute; los datos recibidos para ingresar al curso.';
     }
   }
 }

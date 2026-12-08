@@ -43,7 +43,7 @@ El entorno fue concebido con un estándar de **lujo sobrio y excelencia visual**
 5. **🛡️ 5. Jerarquía de Seguridad del Hub vs. Visores Especializados (Regla de Clases VIP):**  
    - **Exclusión del Panel Público:** En el Hub Central del Campus (`campus_modo_lider.html`), la grilla superior `#carpetas` expone exclusivamente los módulos y clases de libre acceso o introducción (*FREE PASS*: Introducción Módulo 0, Clase 1, Clase 2, Desafíos, Testimonios y Minicurso Salir de la Procrastinación).  
    - **Blindaje de Clases 3, 4 y Troncales:** **Las Clases 3, 4 y posteriores NO aparecen como carpetas directas en el panel del Campus Hub.** Están estrictamente resguardadas detrás del botón protagónico dorado **`ACCESO A CURSO COMPLETO` (Clave VIP)**.  
-   - **Acceso Exclusivo con Contraseña:** Al tocar dicho botón, el sistema activa el modal de validación de credenciales (`EXITOSAS888`) y da ingreso al visor especializado [clases_visor.html](file:///c:/Users/ecasa/Documents/MODO%20LIDER/METODOMODOLIDER/clases_visor.html), donde se despliega la totalidad del curso protegido para las alumnas verificadas.
+   - **Acceso Exclusivo con Contraseña:** Al tocar dicho botón, el sistema activa el modal de validación de credenciales (`micursomodolider` / `abundancia1818`) y da ingreso al visor especializado [clases_visor.html](file:///c:/Users/ecasa/Documents/MODO%20LIDER/METODOMODOLIDER/clases_visor.html), donde se despliega la totalidad del curso protegido para las alumnas verificadas.
 
 ---
 
@@ -148,7 +148,7 @@ Espacio exclusivo de mentoría colectiva y resolución de trabas en vivo con Rom
     - **Subcarpeta: GRUPO MIÉRCOLES** (`#tab-coach-miercoles` / `#p-coach-miercoles`): Grabación completa en vivo (`O9Tf3gBkdFo`), Matriz de Valores, Protocolo de Autoliderazgo y Workbook Central interactivo/descargable.
   - **Despliegue y Retorno:** Al tocar cada subcarpeta, se abre el material correspondiente en la zona inferior, concluyendo siempre con el botón a Clases Teóricas y el botón obligatorio `Regresar a las Carpetas de Coaching`.
   - **Seguridad y Candados en Materiales Descargables (Doble Nivel de Acceso):**
-    - **Nivel 1 — Clave General de Alumna (`EXITOSAS888` / `SOYALUMNAACTIVAMODOLIDER`):**
+    - **Nivel 1 — Clave General de Alumna (`micursomodolider` / `abundancia1818`):**
       - Habilita la navegación del campus general, clases teóricas y la visualización de los **videos grabados** de Coaching Grupal.
       - **Restricción Estricta:** **NO autoriza ni permite descargar los recursos descargables** (Workbooks, Diarios y Retos en PDF). Los materiales aparecen con insignia `🔒 COACHING VIP` y botón con candado.
     - **Nivel 2 — Clave VIP Exclusiva de Coaching Grupal (`SOYVIPYEXITOSA`):**
@@ -157,7 +157,7 @@ Espacio exclusivo de mentoría colectiva y resolución de trabas en vivo con Rom
         1. *Workbook: Mis Valores, Mi Vida y Mi Negocio* (Interactivo HTML + Descargar PDF).
         2. *Diario: 15 Días para Volver a Mí* (PDF Oficial).
         3. *Reto: 7 Días para Reconectar Conmigo* (PDF Oficial).
-      - **Comportamiento de rechazo a clave general:** Si una alumna intenta ingresar `EXITOSAS888` en el modal de desbloqueo de materiales, el sistema la rechaza con un mensaje claro que indica que dicha clave es solo para el campus y clases teóricas, y ofrece el botón directo de WhatsApp para solicitar la clave VIP con Romina.
+      - **Comportamiento de rechazo a clave general:** Si una alumna intenta ingresar `abundancia1818` en el modal de desbloqueo de materiales, el sistema la rechaza con un mensaje claro que indica que dicha clave es solo para el campus y clases teóricas, y ofrece el botón directo de WhatsApp para solicitar la clave VIP con Romina.
       - **Sesión VIP:** Se persiste mediante `coaching_vip_unlocked` en `localStorage` con la opción de bloquear nuevamente la sesión si lo desea.
 
 ### 🚀 ÁREA 3: MI EMPRENDIMIENTO (`emprendimiento_visor.html`)
@@ -221,6 +221,6 @@ Para asegurar que cualquier despliegue (sea estático mediante HTML puro o diná
 ## 🔒 8. POLÍTICA ESTRICTA DE SEGURIDAD Y ACCESOS
 
 1. **Confidencialidad Total:** Las credenciales y claves VIP **NUNCA se exponen en textos públicos ni en campos precargados**. Se envían de forma privada y exclusiva por correo electrónico a cada alumna activa.
-2. **Validación Unificada:** La sesión de Alumna Activa se almacena de forma segura en `localStorage ('alumna_activa_modo_lider')`, compartiéndose entre el Campus Hub y los 4 visores especializados.
+2. **Validación Unificada:** La sesión de Alumna Activa se almacena de forma segura en `localStorage ('alumna_activa_modo_lider_v2')`, compartiéndose entre el Campus Hub y los 4 visores especializados.
 3. **Botón de Escape Obligatorio:** Todo diálogo o modal de contraseña dispone de un botón `← Volver al Campus Principal` para evitar bloqueos involuntarios.
 4. **Blindaje de Clases Troncales VIP (Norma de Estructura):** Las Clases 3, 4 y siguientes están estrictamente aisladas del panel de carpetas del Campus Hub. El único portal de ingreso a estas clases es el botón con candado **`ACCESO A CURSO COMPLETO` (Clave VIP)**. Ningún contenido de Clase 3 o 4 se expone de forma directa en el flujo público/free del Campus.
