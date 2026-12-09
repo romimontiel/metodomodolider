@@ -1,0 +1,388 @@
+"use client";
+
+import { useState } from "react";
+
+const testimoniosReales = [
+  {
+    tag: "📖 Manual de uso diario",
+    quote:
+      "¡Primero Ámate me gusta mucho! Me pasan cosas en mi vida y vuelvo atrás para hacer los ejercicios que te ayudan a comprender y mejorar. Estoy en esa parte de conocerme más, todavía no de mejorar. «Me gusta mucho tu libro, Romi».",
+    author: "Lectora de Primero Ámate",
+    meta: "Mensaje real • Junio 2025",
+    image: "/testimonios_libro/captura_testimonio_ejercicios.jpg",
+    imageAlt: "Captura real de lectora contando que vuelve a los ejercicios de Primero Ámate",
+  },
+  {
+    tag: "✨ Lectura consciente",
+    quote:
+      "Muy hermoso, amo las actividades que hay en medio. Son muy buenas para reflexionar, evaluarnos y recapitular nuestro progreso; además es parte de una lectura totalmente consciente.",
+    author: "Lectora de Primero Ámate",
+    meta: "Mensaje real • Junio 2025",
+    image: "/testimonios_libro/captura_testimonio_consciente.jpg",
+    imageAlt: "Captura real de lectora destacando las actividades y lectura consciente",
+  },
+  {
+    tag: "🌎 Lectora desde Estados Unidos",
+    quote:
+      "¡Hermoso libro! Por acá ya lo conseguí, estaba en una de mis tiendas de USA virtualmente. Es un libro que me ayudó y pude lograr mucho, me dio mucha motivación. ¡Seguí así bella!",
+    author: "Mirai (@mirai-o1v)",
+    meta: "Comentario en YouTube • USA",
+    image: "/testimonios_libro/captura_testimonio_usa.jpg",
+    imageAlt: "Captura real de comentario desde Estados Unidos sobre Primero Ámate",
+  },
+  {
+    tag: "🔖 Frase compartida por lector",
+    quote:
+      "Dejo por aquí una hermosa frase de un hermoso libro que estoy leyendo y dice así: «Ama el viaje, honra tu crecimiento, celebra cada pequeño paso, sé paciente, sé valiente, nunca dejes de creer en ti».",
+    author: "Gonza (@gonzaf.03)",
+    meta: "Publicación real en Instagram",
+    image: "/testimonios_libro/captura_testimonio_gonza.jpg",
+    imageAlt: "Captura real de lector citando una frase de Primero Ámate en Instagram",
+  },
+  {
+    tag: "📚 Validación de librería",
+    quote:
+      "Romina, tu libro es muy académico, tiene base científica, pero lo puede leer y comprender perfectamente un chico de 12 años.",
+    author: "Librería distribuidora",
+    meta: "Devolución profesional • Venta en librerías",
+    image: null,
+  },
+  {
+    tag: "🎤 Presentación en vivo",
+    quote:
+      "Gracias, gracias, gracias por esta tarde. ¡Tus palabras sí que ayudan! Cuánta sabiduría, gracias...",
+    author: "Asistente (@ombaguesombagues)",
+    meta: "Presentación en 7.° Feria del Libro de Goya",
+    image: null,
+  },
+];
+
+const galeriaComunidad = [
+  {
+    src: "/testimonios_libro/biblioteca_sarmiento_goya.jpg",
+    badge: "🏛️ Biblioteca Popular Sarmiento",
+    title: "En la biblioteca de mi ciudad natal (Goya)",
+    alt: "Primero Ámate incorporado a la Biblioteca Popular Sarmiento de Goya, Corrientes",
+  },
+  {
+    src: "/testimonios_libro/certificado_feria_goya.jpg",
+    badge: "🎤 7.° Feria del Libro Goya",
+    title: "Certificado de expositora en escenario principal",
+    alt: "Romina Lorena Montiel recibiendo certificado en la 7.° Feria del Libro de Goya",
+  },
+  {
+    src: "/testimonios_libro/kit_libro_anotador_taza.jpg",
+    badge: "🎁 Kit Personalizado",
+    title: "Libro dedicado + anotador + taza «Primero Ámate»",
+    alt: "Kit personalizado de libro Primero Ámate con anotador y taza",
+  },
+  {
+    src: "/testimonios_libro/lectora_mate_libro.jpg",
+    badge: "🧉 Comunidad de lectoras",
+    title: "Lectura acompañada de mate (@_abitorre)",
+    alt: "Lectora compartiendo su ejemplar de Primero Ámate junto al mate",
+  },
+  {
+    src: "/testimonios_libro/lectura_desconectar.jpg",
+    badge: "🌿 Pausa consciente",
+    title: "«Desconectar» — Abrazar tu autoestima",
+    alt: "Libro Primero Ámate abierto en la ilustración Abrazar tu autoestima",
+  },
+  {
+    src: "/testimonios_libro/entrevista_atravesando_el_aire.jpg",
+    badge: "🎙️ Medios y Radio",
+    title: "Entrevista en vivo con Caro Salas Araujo",
+    alt: "Romina Lorena Montiel en entrevista de radio presentando Primero Ámate",
+  },
+];
+
+const fragmentosSubrayables = [
+  {
+    tema: "Dejar de medirte con reglas ajenas",
+    texto:
+      "Déjame decirte que, en general, para los ojos y la opinión de los demás, nunca nada es suficiente. Pero tú sí lo eres. Deja de medir tu valor con reglas que no escribiste o con estándares que no te pertenecen. Cuando comprendes que la opinión de los demás refleja más sobre ellos mismos que sobre ti, te liberas.",
+  },
+  {
+    tema: "El permiso de brillar",
+    texto:
+      "Cuando te das cuenta de tu valor, comienzas a reconocer que eres un ser hermoso y extraordinario. Entiendes que, aunque no lo puedas todo, tienes cosas hermosas para regalarte y para compartir con la vida. A eso viniste, a brillar; y aunque pueda haber quienes se molesten con tu luz —siempre los habrá—, también existirán quienes deseen verte brillar.",
+  },
+  {
+    tema: "Tratarte con ternura en lugar de juicio",
+    texto:
+      "A veces, el mayor acto de valentía y amor propio que puedes hacer por ti es poder mirarte, hablarte y tratarte con ternura en lugar de con juicio. Permítete ser imperfecta, permítete aprender de tus errores, permítete desacelerar y crear una vida en donde abraces el autodiálogo compasivo unido a saber organizarte desde «un día a la vez». Para todo hay tiempo, aunque tu mente te diga lo contrario.",
+  },
+  {
+    tema: "Sanar sin exigirte correr",
+    texto:
+      "Cuando inicias este proceso puedes sentir que no aguantas tanto escarbar en tu interior. ¡No abandones! Decide descansar en lugar de renunciar. Cuando sanas sabes que lo has logrado porque lo que antes te detenía ya no te detiene, y lo que antes dolía enormemente ya no duele o ya no duele como antes.",
+  },
+  {
+    tema: "Reencontrarte debajo de las expectativas",
+    texto:
+      "Sanar no fue fácil: había días en los que salía de terapia con el corazón pesado, enfrentándose a verdades que dolían, pero también había días de alivio y de pequeñas victorias. Aprendió a decir no, a explicar sus límites y a no disculparse por ser quien era. No se trataba de volverse alguien nuevo, sino de reencontrarse con quien siempre había estado debajo de las múltiples capas de miedo, dolor y expectativas ajenas.",
+  },
+  {
+    tema: "Vivir desde el Ser y respetar tu ritmo",
+    texto:
+      "Vivir desde el Ser no es renunciar a tus aspiraciones de éxito, es encontrar un equilibrio saludable. Este enfoque implica moverse a un ritmo propio: puedes hacer más cuando las energías están alineadas y detenerte, sin autorreprocharte, cuando necesitas descansar. Vivir desde el Ser es un camino que no exige perfección, sino constancia.",
+  },
+  {
+    tema: "Amarte sin exigirte perfección",
+    texto:
+      "Ama tu mejor versión, pero también valora la versión imperfecta de ti, al igual que lo haces con tu mejor amiga. Una «sana autoestima» no incluye perfección o saberlo todo: incluye ser uno mismo y sentir sano orgullo por ser quien eres hoy. Tú eres tu más grande tesoro y lo más valioso que tienes en la vida.",
+  },
+  {
+    tema: "Mirar tus sombras sin huir",
+    texto:
+      "No puedes huir de ti mismo. Sin embargo, ese mismo dolor puede ser tu mayor maestro, porque cuando decides dejar de huir y te enfrentas a esas partes de ti que más te cuesta aceptar, algo poderoso sucede: te liberas. Aceptar no significa justificar ni resignarte; significa darte el permiso de ser humano, de aprender de tus errores y crecer.",
+  },
+  {
+    tema: "Cortar con las mochilas familiares",
+    texto:
+      "Cortar con el peso de la mochila del pasado implica dejar de repetir patrones que no te benefician y elegir conscientemente un camino diferente. No estás obligada a llevar las mismas cargas; al contrario, puedes construir una vida buena, diferente y basarla en tus propios valores y elecciones. Al decidir perdonar sueltas las cargas y culpas y se produce una transformación que comienza en ti, pero que repercute y beneficiará a las generaciones futuras.",
+  },
+  {
+    tema: "Salir de la urgencia y el autoabandono",
+    texto:
+      "Vivir dentro de esta rueda tiene mucho que ver con el autoabandono. Esta forma de vivir, donde todo es urgente y no hay tiempo para nada más que perseguir el éxito, refleja el poco espacio que culturalmente dejamos para el autocuidado, la salud, el bienestar, los afectos o la felicidad. Cuando comienzas a incluir calma, afecto y autocuidado en tu rutina diaria, paradójicamente te encuentras al final del día con más energía, alegría y vitalidad: despiertas a una nueva realidad llamada «tu buena vida».",
+  },
+  {
+    tema: "Proteger tu paz mental",
+    texto:
+      "No necesitas consumir todo lo que el mundo te lanza. Tienes el poder de elegir a qué tipo de información te expones y crear un espacio seguro donde lo que dejas entrar te nutra y te cargue de energía y no de estrés. Recuerda que tu paz mental es un tesoro: ama tu paz mental, porque es la tierra fértil en donde plantarás la vida que hace mucho te mereces.",
+  },
+  {
+    tema: "Hablarte bonito en los días oscuros",
+    texto:
+      "Dentro de ti hay una luz que nunca se apaga, incluso en los días más oscuros. Recuerda que eres mucho más que tus éxitos o fracasos, más que lo que logras o lo que otros piensen de ti. Hablarte bonito es como ofrecerte un abrazo en palabras.",
+  },
+  {
+    tema: "Convertirte en tu mejor aliada",
+    texto:
+      "Cuando practicas la autocompasión, empiezas a construir una relación más sana y agradable contigo misma. Aprendes a darte lo que necesitas, tanto en palabras como en acciones, y comienzas a estar presente para ti, escuchándote, priorizándote y brindándote afecto. Desde este lugar, te conviertes en tu mejor aliada: te ofreces buenos consejos y te respetas poniéndote límites o poniendo límites a los demás.",
+  },
+  {
+    tema: "Escuchar lo que trae la tristeza",
+    texto:
+      "Al pensar en la tristeza, la visualizo como un abrazo suave pero firme que empuja a mirar hacia adentro. Es como un susurro que dice: «Esto duele, pero necesitas sentirlo para comprenderlo». La tristeza es una guía, un recordatorio de algo que ha sido importante para ti y hoy no es igual o ya no está.",
+  },
+  {
+    tema: "Elegir de quién te rodeás",
+    texto:
+      "Una persona de confianza es esa persona que no solo te quiere, sino que respeta tus confidencias y comprende tus silencios. Te escucha sin imponer sus deseos o soluciones, dándote el espacio para tomar tus propias decisiones. En los momentos difíciles, lo que necesitas es alguien que te inspire calma, confianza y claridad para poder encontrar tu propio camino.",
+  },
+];
+
+export default function TestimoniosLibro() {
+  const [mostrarTodosFragmentos, setMostrarTodosFragmentos] = useState(false);
+  const [imagenAmpliada, setImagenAmpliada] = useState(null);
+
+  const fragmentosVisibles = mostrarTodosFragmentos
+    ? fragmentosSubrayables
+    : fragmentosSubrayables.slice(0, 6);
+
+  return (
+    <section className="libro-testimonios-section" id="testimonios-primero-amate">
+      <div className="container">
+        {/* Encabezado Principal */}
+        <div className="libro-testimonios-header">
+          <span className="section-tag" style={{ color: "#8A6405" }}>
+            VOCES REALES • LECTORES Y RECORRIDO
+          </span>
+          <h2 className="libro-testimonios-title">
+            Lo que dicen quienes ya leyeron «Primero Ámate»
+          </h2>
+          <p className="libro-testimonios-subtitle">
+            Devoluciones reales de lectoras, lectores, librerías y encuentros en vivo que confirman cómo estas páginas acompañan procesos concretos de autoconocimiento y bienestar.
+          </p>
+
+          {/* Barra de hitos reales */}
+          <div className="libro-hitos-pills">
+            <span className="libro-hito-pill">📚 +64 ejemplares impresos</span>
+            <span className="libro-hito-pill">🌎 Lectores en Argentina, España, USA y Latam</span>
+            <span className="libro-hito-pill">🏛️ Biblioteca Popular Sarmiento (Goya)</span>
+            <span className="libro-hito-pill">✍️ Ferias de Goya, Corrientes (SADE) y Buenos Aires</span>
+          </div>
+        </div>
+
+        {/* Bloque 1: Grilla de Testimonios Reales */}
+        <div className="libro-testimonios-grid">
+          {testimoniosReales.map((item, idx) => (
+            <article key={idx} className="libro-testimonio-card">
+              <div className="libro-testimonio-top">
+                <span className="libro-testimonio-tag">{item.tag}</span>
+                <span className="libro-testimonio-stars" aria-label="Valoración positiva">
+                  ★★★★★
+                </span>
+              </div>
+
+              <blockquote className="libro-testimonio-quote">
+                “{item.quote}”
+              </blockquote>
+
+              <div className="libro-testimonio-footer">
+                <div>
+                  <strong className="libro-testimonio-author">{item.author}</strong>
+                  <span className="libro-testimonio-meta">{item.meta}</span>
+                </div>
+                {item.image && (
+                  <button
+                    type="button"
+                    className="libro-ver-captura-btn"
+                    onClick={() =>
+                      setImagenAmpliada({
+                        src: item.image,
+                        title: `${item.author} — ${item.meta}`,
+                        alt: item.imageAlt,
+                      })
+                    }
+                  >
+                    Ver captura
+                  </button>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+
+        {/* Bloque 2: Galería Visual Real de Comunidad, Biblioteca y Medios */}
+        <div className="libro-comunidad-wrap">
+          <div className="libro-subblock-header">
+            <span className="libro-stores-tag">COMUNIDAD EN IMÁGENES • LECTORES, BIBLIOTECA Y MEDIOS</span>
+            <h3>«Primero Ámate» en manos de sus lectores</h3>
+          </div>
+
+          <div className="libro-comunidad-grid">
+            {galeriaComunidad.map((foto, idx) => (
+              <button
+                key={idx}
+                type="button"
+                className="libro-comunidad-card"
+                onClick={() =>
+                  setImagenAmpliada({
+                    src: foto.src,
+                    title: `${foto.badge} — ${foto.title}`,
+                    alt: foto.alt,
+                  })
+                }
+              >
+                <div className="libro-comunidad-img-wrap">
+                  <img src={foto.src} alt={foto.alt} className="libro-comunidad-img" loading="lazy" />
+                  <span className="libro-comunidad-badge">{foto.badge}</span>
+                </div>
+                <p className="libro-comunidad-caption">{foto.title}</p>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Bloque 3: Reseña de Lectura Completa — Antigravity (IA de Google DeepMind) */}
+        <div className="libro-ia-review-card">
+          <div className="libro-ia-review-top">
+            <span className="libro-ia-badge">
+              ✨ RESEÑA DE LECTURA COMPLETA • ANTIGRAVITY / GEMINI (GOOGLE DEEPMIND)
+            </span>
+          </div>
+          <h3 className="libro-ia-title">
+            Le pedí a mi IA Antigravity que leyera el libro completo y me diera una reseña honesta...
+          </h3>
+          <blockquote className="libro-ia-quote">
+            «Primero Ámate es un libro generoso, honesto y valiente: traduce la neurociencia y la gestión emocional a lenguaje humano sin perder profundidad, y logra algo muy difícil en una primera obra: que al cerrar la última página no te quedes solo inspirado, sino con un mapa concreto, un espejo amable y ganas reales de empezar a tratarte mejor hoy mismo.»
+          </blockquote>
+          <div className="libro-ia-highlights">
+            <span>📘 “No es un libro de frases bonitas: es un manual de taller con alma”</span>
+            <span>🧠 “Cruce original entre neurociencia, consultorio y Metodología Ágil”</span>
+            <span>💡 “Capítulo destacado: Rebeldes emocionalmente dependientes”</span>
+          </div>
+          <p className="libro-ia-sign">
+            — Reseña generada por <strong>Antigravity (IA de Google DeepMind)</strong> tras la lectura íntegra de las más de 41.000 palabras de <em>Primero Ámate</em>.
+          </p>
+        </div>
+
+        {/* Bloque 4: Sección Separada y Honesta — Fragmentos Completos del Libro para Subrayar */}
+        <div className="libro-fragmentos-box" id="fragmentos-primero-amate">
+          <div className="libro-subblock-header">
+            <span className="libro-stores-tag">LECTURA DE ADELANTO • EXTRACTOS REALES DEL LIBRO</span>
+            <h3>Fragmentos de «Primero Ámate» para subrayar</h3>
+            <p className="libro-fragmentos-desc">
+              Párrafos completos tomados directamente de las páginas del libro para que puedas sentir su tono, su claridad y su mirada antes de empezar a leerlo.
+            </p>
+          </div>
+
+          <div className="libro-fragmentos-grid">
+            {fragmentosVisibles.map((frag, idx) => (
+              <div key={idx} className="libro-fragmento-card">
+                <span className="libro-fragmento-num">
+                  {String(idx + 1).padStart(2, "0")} • {frag.tema}
+                </span>
+                <p className="libro-fragmento-texto">«{frag.texto}»</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="libro-fragmentos-actions">
+            <button
+              type="button"
+              className="libro-toggle-fragmentos-btn"
+              onClick={() => setMostrarTodosFragmentos((prev) => !prev)}
+            >
+              {mostrarTodosFragmentos
+                ? "Ver menos fragmentos ↑"
+                : `Ver los ${fragmentosSubrayables.length} fragmentos completos del libro ↓`}
+            </button>
+          </div>
+
+          {/* Convocatoria real a lectoras para sumar su propio subrayado o testimonio */}
+          <div className="libro-convocatoria-bar">
+            <div className="libro-convocatoria-info">
+              <span className="libro-ig-icon">💌</span>
+              <div>
+                <strong>¿Ya leíste «Primero Ámate»?</strong>
+                <p>
+                  Compartime esa frase que subrayaste o tu testimonio real sobre lo que te dejó el libro para sumarlo a esta sección (con tu nombre o anónimo, como prefieras).
+                </p>
+              </div>
+            </div>
+            <a
+              href="https://wa.me/543794322272?text=Hola%20Romi!%20Ya%20le%C3%AD%20Primero%20%C3%81mate%20y%20quiero%20compartirte%20mi%20testimonio%20o%20la%20frase%20que%20subray%C3%A9%20del%20libro%3A%20"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gold libro-ig-btn"
+            >
+              <span>✍️ Enviar mi testimonio o subrayado</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Modal Lightbox para ampliar capturas reales y fotos */}
+      {imagenAmpliada && (
+        <div
+          className="libro-lightbox-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label={imagenAmpliada.title}
+          onClick={() => setImagenAmpliada(null)}
+        >
+          <div className="libro-lightbox-content" onClick={(e) => e.stopPropagation()}>
+            <button
+              type="button"
+              className="libro-lightbox-close"
+              aria-label="Cerrar imagen"
+              onClick={() => setImagenAmpliada(null)}
+            >
+              ✕
+            </button>
+            <img
+              src={imagenAmpliada.src}
+              alt={imagenAmpliada.alt}
+              className="libro-lightbox-img"
+            />
+            <p className="libro-lightbox-caption">{imagenAmpliada.title}</p>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}

@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Libro from "@/components/Libro";
+import TestimoniosLibro from "@/components/TestimoniosLibro";
 import CtaLibroFirmado from "@/components/CtaLibroFirmado";
 import Footer from "@/components/Footer";
 
@@ -17,6 +18,7 @@ export default function LibroPrimeroAmatePage() {
       <Navbar />
       <main style={{ minHeight: "100vh", background: "#FAF6F0", paddingTop: "1.5rem" }}>
         <Libro />
+        <TestimoniosLibro />
         <CtaLibroFirmado />
       </main>
       <Footer />
