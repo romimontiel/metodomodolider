@@ -89,9 +89,32 @@ export default function RootLayout({ children }) {
         inLanguage: "es",
         bookFormat: ["https://schema.org/Paperback", "https://schema.org/EBook"],
         image: "https://rominalorenamontielmodolider.vercel.app/portada_primero_amate_3d.jpg",
-        url: "https://rominalorenamontielmodolider.vercel.app/#libro-primero-amate",
+        url: "https://rominalorenamontielmodolider.vercel.app/libroprimeroamate",
         description:
           "A través de una combinación única de neurociencia, psicología, coaching, narración de historias y técnicas prácticas de autoconocimiento, este libro brinda una guía paso a paso para ayudarte a descubrir tu verdadero valor personal, reconectar contigo mismo y encender la chispa del amor propio que reside en ti.",
+        review: [
+          {
+            "@type": "Review",
+            author: { "@type": "Person", name: "Lectora de Primero Ámate" },
+            datePublished: "2025-06-28",
+            reviewBody:
+              "Primero Ámate me gusta mucho. Me pasan cosas en mi vida y vuelvo atrás para hacer los ejercicios que te ayudan a comprender y mejorar.",
+          },
+          {
+            "@type": "Review",
+            author: { "@type": "Person", name: "Mirai (@mirai-o1v)" },
+            datePublished: "2025-06-21",
+            reviewBody:
+              "Hermoso libro, lo conseguí en formato digital desde Estados Unidos. Es un libro que me ayudó, pude lograr mucho y me dio mucha motivación.",
+          },
+          {
+            "@type": "Review",
+            author: { "@type": "Person", name: "Lectora de Primero Ámate" },
+            datePublished: "2025-06-17",
+            reviewBody:
+              "Muy hermoso, amo las actividades que hay en medio. Son muy buenas para reflexionar, evaluarnos y recapitular nuestro progreso; es parte de una lectura totalmente consciente.",
+          },
+        ],
         sameAs: [
           "https://www.tintalibre.com.ar/book/2198/Primero_%C3%A1mate",
           "https://www.casadellibro.com/?srsltid=AYCX9vLJtZp56nomPDXU_kpAjfvDxwGGL7UV1319ORwN1_yzRLYgew6D&query=ROMINA%20LORENA%20MONTIEL",

@@ -1,4 +1,5 @@
-export default function Libro() {
+export default function Libro({ headingAs = "h2" }) {
+  const HeadingTag = headingAs;
   const bookstores = [
     {
       country: "📍 Argentina • Editorial Oficial",
@@ -91,7 +92,7 @@ export default function Libro() {
           <span className="section-tag" style={{ color: "#8A6405" }}>
             Autora Publicada • Lic. Romina Lorena Montiel
           </span>
-          <h2 className="libro-title">Libro Primero Amate</h2>
+          <HeadingTag className="libro-title">Libro Primero Ámate</HeadingTag>
           <p className="libro-subtitle">
             Una guía práctica respaldada por la neurociencia, la psicología y el coaching para descubrir tu verdadero valor personal, desbloquear tu mente y liderar tu vida desde el amor propio.
           </p>
