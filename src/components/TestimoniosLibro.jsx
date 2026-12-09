@@ -119,78 +119,108 @@ const galeriaComunidad = [
 const fragmentosSubrayables = [
   {
     tema: "Dejar de medirte con reglas ajenas",
-    texto:
-      "Déjame decirte que, en general, para los ojos y la opinión de los demás, nunca nada es suficiente. Pero tú sí lo eres. Deja de medir tu valor con reglas que no escribiste o con estándares que no te pertenecen. Cuando comprendes que la opinión de los demás refleja más sobre ellos mismos que sobre ti, te liberas.",
+    color: "amarillo",
+    antes: "Déjame decirte que, en general, para los ojos y la opinión de los demás, nunca nada es suficiente. ",
+    resaltado: "Pero tú sí lo eres. Deja de medir tu valor con reglas que no escribiste o con estándares que no te pertenecen.",
+    despues: " Cuando comprendes que la opinión de los demás refleja más sobre ellos mismos que sobre ti, te liberas.",
   },
   {
     tema: "El permiso de brillar",
-    texto:
-      "Cuando te das cuenta de tu valor, comienzas a reconocer que eres un ser hermoso y extraordinario. Entiendes que, aunque no lo puedas todo, tienes cosas hermosas para regalarte y para compartir con la vida. A eso viniste, a brillar; y aunque pueda haber quienes se molesten con tu luz —siempre los habrá—, también existirán quienes deseen verte brillar.",
+    color: "verde",
+    antes: "Cuando te das cuenta de tu valor, comienzas a reconocer que eres un ser hermoso y extraordinario. Entiendes que, aunque no lo puedas todo, tienes cosas hermosas para regalarte y para compartir con la vida. ",
+    resaltado: "A eso viniste, a brillar; y aunque pueda haber quienes se molesten con tu luz —siempre los habrá—, también existirán quienes deseen verte brillar.",
+    despues: "",
   },
   {
     tema: "Tratarte con ternura en lugar de juicio",
-    texto:
-      "A veces, el mayor acto de valentía y amor propio que puedes hacer por ti es poder mirarte, hablarte y tratarte con ternura en lugar de con juicio. Permítete ser imperfecta, permítete aprender de tus errores, permítete desacelerar y crear una vida en donde abraces el autodiálogo compasivo unido a saber organizarte desde «un día a la vez». Para todo hay tiempo, aunque tu mente te diga lo contrario.",
+    color: "rosa",
+    antes: "",
+    resaltado: "A veces, el mayor acto de valentía y amor propio que puedes hacer por ti es poder mirarte, hablarte y tratarte con ternura en lugar de con juicio.",
+    despues: " Permítete ser imperfecta, permítete aprender de tus errores, permítete desacelerar y crear una vida en donde abraces el autodiálogo compasivo unido a saber organizarte desde «un día a la vez». Para todo hay tiempo, aunque tu mente te diga lo contrario.",
   },
   {
     tema: "Sanar sin exigirte correr",
-    texto:
-      "Cuando inicias este proceso puedes sentir que no aguantas tanto escarbar en tu interior. ¡No abandones! Decide descansar en lugar de renunciar. Cuando sanas sabes que lo has logrado porque lo que antes te detenía ya no te detiene, y lo que antes dolía enormemente ya no duele o ya no duele como antes.",
+    color: "amarillo",
+    antes: "Cuando inicias este proceso puedes sentir que no aguantas tanto escarbar en tu interior. ",
+    resaltado: "¡No abandones! Decide descansar en lugar de renunciar.",
+    despues: " Cuando sanas sabes que lo has logrado porque lo que antes te detenía ya no te detiene, y lo que antes dolía enormemente ya no duele o ya no duele como antes.",
   },
   {
     tema: "Reencontrarte debajo de las expectativas",
-    texto:
-      "Sanar no fue fácil: había días en los que salía de terapia con el corazón pesado, enfrentándose a verdades que dolían, pero también había días de alivio y de pequeñas victorias. Aprendió a decir no, a explicar sus límites y a no disculparse por ser quien era. No se trataba de volverse alguien nuevo, sino de reencontrarse con quien siempre había estado debajo de las múltiples capas de miedo, dolor y expectativas ajenas.",
+    color: "verde",
+    antes: "Sanar no fue fácil: había días en los que salía de terapia con el corazón pesado, enfrentándose a verdades que dolían, pero también había días de alivio y de pequeñas victorias. Aprendió a decir no, a explicar sus límites y a no disculparse por ser quien era. ",
+    resaltado: "No se trataba de volverse alguien nuevo, sino de reencontrarse con quien siempre había estado debajo de las múltiples capas de miedo, dolor y expectativas ajenas.",
+    despues: "",
   },
   {
     tema: "Vivir desde el Ser y respetar tu ritmo",
-    texto:
-      "Vivir desde el Ser no es renunciar a tus aspiraciones de éxito, es encontrar un equilibrio saludable. Este enfoque implica moverse a un ritmo propio: puedes hacer más cuando las energías están alineadas y detenerte, sin autorreprocharte, cuando necesitas descansar. Vivir desde el Ser es un camino que no exige perfección, sino constancia.",
+    color: "rosa",
+    antes: "Vivir desde el Ser no es renunciar a tus aspiraciones de éxito, es encontrar un equilibrio saludable. ",
+    resaltado: "Este enfoque implica moverse a un ritmo propio: puedes hacer más cuando las energías están alineadas y detenerte, sin autorreprocharte, cuando necesitas descansar.",
+    despues: " Vivir desde el Ser es un camino que no exige perfección, sino constancia.",
   },
   {
     tema: "Amarte sin exigirte perfección",
-    texto:
-      "Ama tu mejor versión, pero también valora la versión imperfecta de ti, al igual que lo haces con tu mejor amiga. Una «sana autoestima» no incluye perfección o saberlo todo: incluye ser uno mismo y sentir sano orgullo por ser quien eres hoy. Tú eres tu más grande tesoro y lo más valioso que tienes en la vida.",
+    color: "amarillo",
+    antes: "Ama tu mejor versión, pero también valora la versión imperfecta de ti, al igual que lo haces con tu mejor amiga. ",
+    resaltado: "Una «sana autoestima» no incluye perfección o saberlo todo: incluye ser uno mismo y sentir sano orgullo por ser quien eres hoy.",
+    despues: " Tú eres tu más grande tesoro y lo más valioso que tienes en la vida.",
   },
   {
     tema: "Mirar tus sombras sin huir",
-    texto:
-      "No puedes huir de ti mismo. Sin embargo, ese mismo dolor puede ser tu mayor maestro, porque cuando decides dejar de huir y te enfrentas a esas partes de ti que más te cuesta aceptar, algo poderoso sucede: te liberas. Aceptar no significa justificar ni resignarte; significa darte el permiso de ser humano, de aprender de tus errores y crecer.",
+    color: "verde",
+    antes: "No puedes huir de ti mismo. Sin embargo, ese mismo dolor puede ser tu mayor maestro, porque cuando decides dejar de huir y te enfrentas a esas partes de ti que más te cuesta aceptar, algo poderoso sucede: te liberas. ",
+    resaltado: "Aceptar no significa justificar ni resignarte; significa darte el permiso de ser humano, de aprender de tus errores y crecer.",
+    despues: "",
   },
   {
     tema: "Cortar con las mochilas familiares",
-    texto:
-      "Cortar con el peso de la mochila del pasado implica dejar de repetir patrones que no te benefician y elegir conscientemente un camino diferente. No estás obligada a llevar las mismas cargas; al contrario, puedes construir una vida buena, diferente y basarla en tus propios valores y elecciones. Al decidir perdonar sueltas las cargas y culpas y se produce una transformación que comienza en ti, pero que repercute y beneficiará a las generaciones futuras.",
+    color: "rosa",
+    antes: "",
+    resaltado: "Cortar con el peso de la mochila del pasado implica dejar de repetir patrones que no te benefician y elegir conscientemente un camino diferente.",
+    despues: " No estás obligada a llevar las mismas cargas; al contrario, puedes construir una vida buena, diferente y basarla en tus propios valores y elecciones. Al decidir perdonar sueltas las cargas y culpas y se produce una transformación que comienza en ti, pero que repercute y beneficiará a las generaciones futuras.",
   },
   {
     tema: "Salir de la urgencia y el autoabandono",
-    texto:
-      "Vivir dentro de esta rueda tiene mucho que ver con el autoabandono. Esta forma de vivir, donde todo es urgente y no hay tiempo para nada más que perseguir el éxito, refleja el poco espacio que culturalmente dejamos para el autocuidado, la salud, el bienestar, los afectos o la felicidad. Cuando comienzas a incluir calma, afecto y autocuidado en tu rutina diaria, paradójicamente te encuentras al final del día con más energía, alegría y vitalidad: despiertas a una nueva realidad llamada «tu buena vida».",
+    color: "amarillo",
+    antes: "Vivir dentro de esta rueda tiene mucho que ver con el autoabandono. Esta forma de vivir, donde todo es urgente y no hay tiempo para nada más que perseguir el éxito, refleja el poco espacio que culturalmente dejamos para el autocuidado, la salud, el bienestar, los afectos o la felicidad. ",
+    resaltado: "Cuando comienzas a incluir calma, afecto y autocuidado en tu rutina diaria, paradójicamente te encuentras al final del día con más energía, alegría y vitalidad: despiertas a una nueva realidad llamada «tu buena vida».",
+    despues: "",
   },
   {
     tema: "Proteger tu paz mental",
-    texto:
-      "No necesitas consumir todo lo que el mundo te lanza. Tienes el poder de elegir a qué tipo de información te expones y crear un espacio seguro donde lo que dejas entrar te nutra y te cargue de energía y no de estrés. Recuerda que tu paz mental es un tesoro: ama tu paz mental, porque es la tierra fértil en donde plantarás la vida que hace mucho te mereces.",
+    color: "verde",
+    antes: "No necesitas consumir todo lo que el mundo te lanza. Tienes el poder de elegir a qué tipo de información te expones y crear un espacio seguro donde lo que dejas entrar te nutra y te cargue de energía y no de estrés. ",
+    resaltado: "Recuerda que tu paz mental es un tesoro: ama tu paz mental, porque es la tierra fértil en donde plantarás la vida que hace mucho te mereces.",
+    despues: "",
   },
   {
     tema: "Hablarte bonito en los días oscuros",
-    texto:
-      "Dentro de ti hay una luz que nunca se apaga, incluso en los días más oscuros. Recuerda que eres mucho más que tus éxitos o fracasos, más que lo que logras o lo que otros piensen de ti. Hablarte bonito es como ofrecerte un abrazo en palabras.",
+    color: "rosa",
+    antes: "Dentro de ti hay una luz que nunca se apaga, incluso en los días más oscuros. Recuerda que eres mucho más que tus éxitos o fracasos, más que lo que logras o lo que otros piensen de ti. ",
+    resaltado: "Hablarte bonito es como ofrecerte un abrazo en palabras.",
+    despues: "",
   },
   {
     tema: "Convertirte en tu mejor aliada",
-    texto:
-      "Cuando practicas la autocompasión, empiezas a construir una relación más sana y agradable contigo misma. Aprendes a darte lo que necesitas, tanto en palabras como en acciones, y comienzas a estar presente para ti, escuchándote, priorizándote y brindándote afecto. Desde este lugar, te conviertes en tu mejor aliada: te ofreces buenos consejos y te respetas poniéndote límites o poniendo límites a los demás.",
+    color: "amarillo",
+    antes: "Cuando practicas la autocompasión, empiezas a construir una relación más sana y agradable contigo misma. Aprendes a darte lo que necesitas, tanto en palabras como en acciones, y comienzas a estar presente para ti, escuchándote, priorizándote y brindándote afecto. ",
+    resaltado: "Desde este lugar, te conviertes en tu mejor aliada: te ofreces buenos consejos y te respetas poniéndote límites o poniendo límites a los demás.",
+    despues: "",
   },
   {
     tema: "Escuchar lo que trae la tristeza",
-    texto:
-      "Al pensar en la tristeza, la visualizo como un abrazo suave pero firme que empuja a mirar hacia adentro. Es como un susurro que dice: «Esto duele, pero necesitas sentirlo para comprenderlo». La tristeza es una guía, un recordatorio de algo que ha sido importante para ti y hoy no es igual o ya no está.",
+    color: "verde",
+    antes: "Al pensar en la tristeza, la visualizo como un abrazo suave pero firme que empuja a mirar hacia adentro. ",
+    resaltado: "Es como un susurro que dice: «Esto duele, pero necesitas sentirlo para comprenderlo».",
+    despues: " La tristeza es una guía, un recordatorio de algo que ha sido importante para ti y hoy no es igual o ya no está.",
   },
   {
     tema: "Elegir de quién te rodeás",
-    texto:
-      "Una persona de confianza es esa persona que no solo te quiere, sino que respeta tus confidencias y comprende tus silencios. Te escucha sin imponer sus deseos o soluciones, dándote el espacio para tomar tus propias decisiones. En los momentos difíciles, lo que necesitas es alguien que te inspire calma, confianza y claridad para poder encontrar tu propio camino.",
+    color: "rosa",
+    antes: "",
+    resaltado: "Una persona de confianza es esa persona que no solo te quiere, sino que respeta tus confidencias y comprende tus silencios.",
+    despues: " Te escucha sin imponer sus deseos o soluciones, dándote el espacio para tomar tus propias decisiones. En los momentos difíciles, lo que necesitas es alguien que te inspire calma, confianza y claridad para poder encontrar tu propio camino.",
   },
 ];
 
@@ -330,7 +360,28 @@ export default function TestimoniosLibro() {
         <div className="libro-fragmentos-box" id="fragmentos-primero-amate">
           <div className="libro-subblock-header">
             <span className="libro-stores-tag">LECTURA DE ADELANTO • EXTRACTOS REALES DEL LIBRO</span>
-            <h3>Fragmentos de «Primero Ámate» para subrayar</h3>
+            <div className="libro-fragmentos-title-row">
+              <h3>
+                Fragmentos de «Primero Ámate» para{" "}
+                <mark className="libro-highlight libro-highlight-amarillo">subrayar</mark>
+              </h3>
+              <span className="libro-resaltador-icon" aria-hidden="true" title="Resaltador amarillo">
+                <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  {/* Trazo suave amarillo debajo de la punta */}
+                  <rect x="4" y="29" width="14" height="4" rx="2" fill="#FDE047" opacity="0.85" />
+                  {/* Cuerpo del resaltador amarillo */}
+                  <path d="M23.5 5.5L30.5 12.5L17.2 25.8L10.2 18.8L23.5 5.5Z" fill="#FACC15" stroke="#854D0E" strokeWidth="1.6" strokeLinejoin="round" />
+                  {/* Tapa / base superior */}
+                  <path d="M25.5 3.5L32.5 10.5L30.5 12.5L23.5 5.5L25.5 3.5Z" fill="#FEF08A" stroke="#854D0E" strokeWidth="1.6" strokeLinejoin="round" />
+                  {/* Cuello oscuro */}
+                  <path d="M10.2 18.8L17.2 25.8L13.6 27.6L8.4 22.4L10.2 18.8Z" fill="#1E150F" />
+                  {/* Punta biselada amarilla fluorescente */}
+                  <path d="M8.4 22.4L13.6 27.6L7.5 30.2L5.8 28.5L8.4 22.4Z" fill="#FEF08A" stroke="#CA8A04" strokeWidth="1.4" strokeLinejoin="round" />
+                  {/* Brillo lateral */}
+                  <path d="M23 9.5L14.5 18" stroke="#FEF9C3" strokeWidth="2" strokeLinecap="round" />
+                </svg>
+              </span>
+            </div>
             <p className="libro-fragmentos-desc">
               Párrafos completos tomados directamente de las páginas del libro para que puedas sentir su tono, su claridad y su mirada antes de empezar a leerlo.
             </p>
@@ -338,11 +389,18 @@ export default function TestimoniosLibro() {
 
           <div className="libro-fragmentos-grid">
             {fragmentosVisibles.map((frag, idx) => (
-              <div key={idx} className="libro-fragmento-card">
+              <div key={idx} className={`libro-fragmento-card libro-frag-${frag.color}`}>
                 <span className="libro-fragmento-num">
+                  <span className={`libro-frag-dot libro-frag-dot-${frag.color}`} aria-hidden="true"></span>
                   {String(idx + 1).padStart(2, "0")} • {frag.tema}
                 </span>
-                <p className="libro-fragmento-texto">«{frag.texto}»</p>
+                <p className="libro-fragmento-texto">
+                  «{frag.antes}
+                  <mark className={`libro-highlight libro-highlight-${frag.color}`}>
+                    {frag.resaltado}
+                  </mark>
+                  {frag.despues}»
+                </p>
               </div>
             ))}
           </div>
