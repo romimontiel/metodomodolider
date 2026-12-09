@@ -94,6 +94,26 @@ const galeriaComunidad = [
     title: "Entrevista en vivo con Caro Salas Araujo",
     alt: "Romina Lorena Montiel en entrevista de radio presentando Primero Ámate",
   },
+  {
+    src: "/testimonios_libro/entrevista_codigo_m_streaming.jpg",
+    badge: "🎙️ Código M • Streaming",
+    title: "Entrevista en vivo en Código M (Net FM 102.3)",
+    alt: "Romina Lorena Montiel en entrevista en vivo en Código M Streaming por Net FM 102.3",
+    contain: true,
+  },
+  {
+    src: "/testimonios_libro/radio_codigo_m_net1023.jpg",
+    badge: "📻 FM Net 102.3 • Código M",
+    title: "En el estudio de Código M presentando Primero Ámate",
+    alt: "Romina Lorena Montiel junto al equipo de Código M en FM Net 102.3",
+    contain: true,
+  },
+  {
+    src: "/testimonios_libro/dedicatoria_manuscrita_mate.jpg",
+    badge: "✍️ Ejemplar dedicado",
+    title: "Dedicatoria manuscrita y mate (@gonzaf.03)",
+    alt: "Dedicatoria manuscrita de Romina Lorena Montiel en Primero Ámate junto a un mate",
+  },
 ];
 
 const fragmentosSubrayables = [
@@ -268,7 +288,13 @@ export default function TestimoniosLibro() {
                 }
               >
                 <div className="libro-comunidad-img-wrap">
-                  <img src={foto.src} alt={foto.alt} className="libro-comunidad-img" loading="lazy" />
+                  <img
+                    src={foto.src}
+                    alt={foto.alt}
+                    className="libro-comunidad-img"
+                    style={foto.contain ? { objectFit: "contain", background: "#0E121B" } : undefined}
+                    loading="lazy"
+                  />
                   <span className="libro-comunidad-badge">{foto.badge}</span>
                 </div>
                 <p className="libro-comunidad-caption">{foto.title}</p>
