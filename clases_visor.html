@@ -978,38 +978,43 @@ body {
   color: #E3C16D !important;
 }
 
-/* HERO */
+/* HERO (NEGRO CON ACENTOS DORADOS) */
 .hero-banner {
-  background: linear-gradient(135deg, #FAF6EE 0%, #F3EAD8 100%) !important;
-  border: 1.5px solid #D9C398 !important;
-  box-shadow: 0 14px 36px rgba(61, 43, 31, 0.09) !important;
+  background: linear-gradient(135deg, #161412 0%, #0E0C0A 60%, #1F1914 100%) !important;
+  border: 1.5px solid #C49A38 !important;
+  box-shadow: 0 18px 42px rgba(22, 20, 18, 0.28), 0 0 24px rgba(196, 154, 56, 0.14) !important;
 }
 .hero-banner::before {
-  background: linear-gradient(90deg, #E3C16D, #C49A38, #9B7420) !important;
+  background: linear-gradient(90deg, #EAD196, #C49A38, #9B7420) !important;
 }
 .hero-tag {
   background: #FFFFFF !important;
   border: 1px solid #C49A38 !important;
   color: #6B4F3B !important;
 }
+.hero-banner .hero-tag {
+  background: rgba(196, 154, 56, 0.14) !important;
+  border: 1px solid #C49A38 !important;
+  color: #EAD196 !important;
+}
 .hero-banner h1 {
-  color: #161412 !important;
+  color: #FFFFFF !important;
 }
 .hero-banner h1 span {
-  background: linear-gradient(135deg, #9B7420 0%, #C49A38 55%, #6B4F3B 100%) !important;
+  background: linear-gradient(135deg, #F3DFA2 0%, #D4AF37 55%, #C49A38 100%) !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
 }
 .hero-desc {
-  color: #4A3525 !important;
+  color: #E6DAC4 !important;
 }
 .hero-desc strong {
-  color: #161412 !important;
+  color: #FFFFFF !important;
 }
 .hero-chip {
-  background: #FFFFFF !important;
-  border: 1px solid #DFCFAF !important;
-  color: #3D2B1F !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(196, 154, 56, 0.45) !important;
+  color: #FAF6EE !important;
 }
 
 /* LOCKED GATE CARD */
@@ -1450,7 +1455,7 @@ body {
       <span class="hero-chip" style="font-weight:800;">&#128274; Acceso 100% Protegido</span>
       <span class="hero-chip">&#127916; 18+ Videos</span>
       <span class="hero-chip">&#128196; Workbooks &amp; Gu&iacute;as Oficiales</span>
-      <span class="hero-chip">&#128274; Intro + Minicurso + Clases 1 a 7 + Desaf&iacute;os</span>
+      <span class="hero-chip">&#128274; Intro + Clases 1 a 7 + Minicurso + Desaf&iacute;os + Testimonios</span>
     </div>
   </section>
 
@@ -1487,16 +1492,6 @@ body {
         </div>
         <span class="tab-title">INTRODUCCI&Oacute;N</span>
         <span class="tab-desc">Workflow, Metodolog&iacute;a &amp; Arquitectura</span>
-      </div>
-
-      <!-- MINICURSO PROCRASTINACIÓN -->
-      <div class="folder-nav-tab" id="tab-clase8" onclick="sw(8)">
-        <div class="tab-top-row">
-          <span class="tab-icon" id="fIcon8">&#128274;</span>
-          <span class="tab-badge">MINICURSO</span>
-        </div>
-        <span class="tab-title">PROCRASTINACI&Oacute;N</span>
-        <span class="tab-desc">5 Videos, Neurociencia &amp; 5 Gu&iacute;as PDF</span>
       </div>
 
       <!-- FOLDER 1 -->
@@ -1568,6 +1563,17 @@ body {
         <span class="tab-title">CLASE 7</span>
         <span class="tab-desc">De la Carencia a la Abundancia</span>
       </div>
+
+      <!-- MINICURSO PROCRASTINACIÓN -->
+      <div class="folder-nav-tab" id="tab-clase8" onclick="sw(8)">
+        <div class="tab-top-row">
+          <span class="tab-icon" id="fIcon8">&#128274;</span>
+          <span class="tab-badge">MINICURSO</span>
+        </div>
+        <span class="tab-title">PROCRASTINACI&Oacute;N</span>
+        <span class="tab-desc">5 Videos, Neurociencia &amp; 5 Gu&iacute;as PDF</span>
+      </div>
+
       <!-- DESAFÍOS -->
       <div class="folder-nav-tab" id="tab-clase9" onclick="sw(9)">
         <div class="tab-top-row">
@@ -1576,6 +1582,16 @@ body {
         </div>
         <span class="tab-title">DESAF&Iacute;OS</span>
         <span class="tab-desc">3 Audios Gu&iacute;a &amp; 6 Reels de Alumnas</span>
+      </div>
+
+      <!-- TESTIMONIOS -->
+      <div class="folder-nav-tab" id="tab-clase10" onclick="sw(10)">
+        <div class="tab-top-row">
+          <span class="tab-icon" id="fIcon10">&#128274;</span>
+          <span class="tab-badge">COMUNIDAD</span>
+        </div>
+        <span class="tab-title">TESTIMONIOS</span>
+        <span class="tab-desc">2 Videos &amp; 1 Audio de Alumnas</span>
       </div>
 
     </div>
@@ -2628,6 +2644,60 @@ body {
       </div>
     </div>
 
+    <!-- PANEL 10: TESTIMONIOS Y CASOS DE ÉXITO -->
+    <div class="c-panel" id="p10">
+      <div class="active-folder-banner">
+        <span class="hero-tag">&#11088; COMUNIDAD &bull; CASOS REALES</span>
+        <h3>Testimonios y Casos de &Eacute;xito</h3>
+        <p>Historias reales de alumnas que aplicaron el M&eacute;todo Modo L&iacute;der y transformaron sus negocios.</p>
+      </div>
+
+      <div class="vid-area">
+        <video id="v10-analia" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" poster="/miniatura_testimonio_analiasoto.png?v=2">
+          <source src="/videos_campus/testimonio_analia_soto.mp4" type="video/mp4">
+          Tu navegador no soporta reproducci&oacute;n directa de video HTML5.
+        </video>
+        <div class="pl-bar">
+          <span class="pl-lbl">Testimonio 1:</span>
+          <button class="pl-btn active" type="button">&#9658; Anal&iacute;a Soto &bull; Video Testimonio</button>
+        </div>
+      </div>
+      <div class="v-desc">&#128161; <strong>Testimonio Real:</strong> Anal&iacute;a Soto comparte el por qu&eacute; y para qu&eacute; desea estar en este curso.</div>
+
+      <div class="vid-area">
+        <video id="v10-jesica" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" poster="/miniatura_testimonio_jesicapozzer.png?v=3">
+          <source src="/videos_campus/testimonio_jesica_pozzer.mp4" type="video/mp4">
+          Tu navegador no soporta reproducci&oacute;n directa de video HTML5.
+        </video>
+        <div class="pl-bar">
+          <span class="pl-lbl">Testimonio 2:</span>
+          <button class="pl-btn active" type="button">&#9658; Jesica Pozzer &bull; Video Testimonio</button>
+        </div>
+      </div>
+      <div class="v-desc">&#128161; <strong>Testimonio Real:</strong> Jesica Pozzer comparte su experiencia y reflexi&oacute;n tras escuchar el video sobre c&oacute;mo superar la procrastinaci&oacute;n.</div>
+
+      <div class="audio-sec">
+        <div class="audio-hdr">
+          <div class="audio-ico">&#127897;</div>
+          <div class="audio-t">
+            <h4>Mensaje de Marisol: C&oacute;mo me sent&iacute; despu&eacute;s de experimentar la primera clase del curso</h4>
+            <p>Marisol &bull; Alumna M&eacute;todo Modo L&iacute;der &bull; Grabaci&oacute;n de Voz</p>
+          </div>
+        </div>
+        <audio controls class="real-audio">
+          <source src="/audios/testimonio_marisol.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+
+      <div class="return-to-folders-box">
+        <button type="button" class="btn-return-folders" onclick="scrollToFolders()">
+          <span>&#128193; Regresar a las Carpetas de Estudio</span>
+          <span class="btn-arrow">&uarr;</span>
+        </button>
+        <a href="/campus_modo_lider.html" class="btn-return-campus">&#8592; Volver al Campus Principal</a>
+      </div>
+    </div>
+
   </div>
 
   </div><!-- /protectedCourseContent -->
@@ -2719,7 +2789,7 @@ function updateAuthUI() {
   if (lockedGateEl) lockedGateEl.style.display = authed ? 'none' : 'block';
 
   // Icons on tabs
-  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].forEach(function(num) {
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].forEach(function(num) {
     var ico = document.getElementById('fIcon' + num);
     if (!ico) return;
     if (!authed) {
@@ -2730,6 +2800,8 @@ function updateAuthUI() {
       ico.textContent = '⚡';
     } else if (num === 9) {
       ico.textContent = '🎯';
+    } else if (num === 10) {
+      ico.textContent = '⭐';
     } else {
       ico.textContent = '📂';
     }
