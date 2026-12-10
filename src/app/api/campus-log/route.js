@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 export async function POST(request) {
   try {
     const body = await request.json().catch(() => ({}));
-    const alumno = String(body.alumno || "Melany de Lunática").slice(0, 120);
+    const alumno = String(body.alumno || "Melany de Lunática Make Up").slice(0, 120);
     const claveId = String(body.claveId || "abundancia1818").slice(0, 60);
     const evento = String(body.evento || "ACTIVIDAD").slice(0, 80);
     const recurso = String(body.recurso || "").slice(0, 260);

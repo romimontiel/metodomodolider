@@ -1,7 +1,8 @@
-/* Protección Anti-Descarga y Auditoría — Campus MODO LÍDER®
- * Clave registrada: micursomodolider / abundancia1818 -> Melany de Lunática
+/* Protección Anti-Descarga, Estampado Legal de Workbooks y Auditoría — Campus MODO LÍDER®
+ * Clave registrada: micursomodolider / abundancia1818 -> Melany de Lunática Make Up
  * Reglas:
- *  - SOLO los PDFs de Workbooks se pueden descargar (y se audita cada descarga).
+ *  - SOLO los PDFs de Workbooks se pueden descargar, estampando automáticamente en cada página:
+ *    "Para uso exclusivo de Melany de Lunática Make Up • Material con derechos de autor • Prohibida su copia y distribución."
  *  - Todo lo demás (otros PDFs, fotos/imágenes, videos, audios, docx, pptx) solo se puede VER online, sin descarga ni captura.
  */
 (function () {
@@ -10,19 +11,20 @@
 
   var REGISTRO_CLAVE = {
     claveId: 'abundancia1818',
-    alumno: 'Melany de Lunática'
+    alumno: 'Melany de Lunática Make Up',
+    leyendaLegal:
+      'Para uso exclusivo de Melany de Lunática Make Up • Material con derechos de autor (Lic. Romina Lorena Montiel - Método MODO LÍDER) • Prohibida su copia y distribución.'
   };
 
   function getAlumnaActiva() {
     var authed = localStorage.getItem('alumna_activa_modo_lider_v2') === 'true';
     if (!authed) return null;
-    if (!localStorage.getItem('alumna_nombre_registrado')) {
-      localStorage.setItem('alumna_nombre_registrado', REGISTRO_CLAVE.alumno);
-      localStorage.setItem('alumna_clave_id', REGISTRO_CLAVE.claveId);
-    }
+    localStorage.setItem('alumna_nombre_registrado', REGISTRO_CLAVE.alumno);
+    localStorage.setItem('alumna_clave_id', REGISTRO_CLAVE.claveId);
     return {
-      alumno: localStorage.getItem('alumna_nombre_registrado') || REGISTRO_CLAVE.alumno,
-      claveId: localStorage.getItem('alumna_clave_id') || REGISTRO_CLAVE.claveId
+      alumno: REGISTRO_CLAVE.alumno,
+      claveId: REGISTRO_CLAVE.claveId,
+      leyendaLegal: REGISTRO_CLAVE.leyendaLegal
     };
   }
 
@@ -48,6 +50,127 @@
         }).catch(function () {});
       }
     } catch (e) {}
+  }
+
+  // Cargar pdf-lib dinámicamente solo cuando se descarga un Workbook PDF
+  var pdfLibPromise = null;
+  function loadPdfLib() {
+    if (window.PDFLib) return Promise.resolve(window.PDFLib);
+    if (pdfLibPromise) return pdfLibPromise;
+    pdfLibPromise = new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = 'https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js';
+      s.onload = function () {
+        if (window.PDFLib) resolve(window.PDFLib);
+        else reject(new Error('PDFLib unavailable'));
+      };
+      s.onerror = function () { reject(new Error('Failed to load pdf-lib')); };
+      document.head.appendChild(s);
+    });
+    return pdfLibPromise;
+  }
+
+  // Descargar Workbook PDF estampando marca de agua + pie legal en TODAS las páginas
+  function downloadWatermarkedWorkbook(pdfPath, title, buttonEl) {
+    var originalHtml = buttonEl.innerHTML;
+    buttonEl.style.pointerEvents = 'none';
+    buttonEl.innerHTML = '<span>⏳ Preparando PDF personalizado...</span>';
+
+    sendAudit('DESCARGA_WORKBOOK', pdfPath, 'Workbook PDF estampado: ' + title);
+
+    Promise.all([
+      loadPdfLib(),
+      fetch(pdfPath).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.arrayBuffer();
+      })
+    ])
+      .then(function (results) {
+        var PDFLib = results[0];
+        var existingBytes = results[1];
+        return PDFLib.PDFDocument.load(existingBytes).then(function (pdfDoc) {
+          return pdfDoc.embedFont(PDFLib.StandardFonts.HelveticaBold).then(function (fontBold) {
+            var pages = pdfDoc.getPages();
+            var diagLine1 = 'USO EXCLUSIVO DE MELANY DE LUNATICA MAKE UP';
+            var diagLine2 = 'MATERIAL CON DERECHOS DE AUTOR - PROHIBIDA SU COPIA Y DISTRIBUCION';
+            var footerLine =
+              'Para uso exclusivo de Melany de Lunatica Make Up | Material con derechos de autor (Lic. Romina Lorena Montiel - Modo Lider) | Prohibida su copia y distribucion.';
+
+            pages.forEach(function (page) {
+              var size = page.getSize();
+              var w = size.width;
+              var h = size.height;
+
+              // Marca de agua diagonal suave en el centro de cada hoja
+              page.drawText(diagLine1, {
+                x: w * 0.14,
+                y: h * 0.44,
+                size: Math.max(13, Math.min(20, w * 0.026)),
+                font: fontBold,
+                color: PDFLib.rgb(0.54, 0.39, 0.02),
+                opacity: 0.16,
+                rotate: PDFLib.degrees(32)
+              });
+              page.drawText(diagLine2, {
+                x: w * 0.14,
+                y: h * 0.39,
+                size: Math.max(8, Math.min(11, w * 0.0145)),
+                font: fontBold,
+                color: PDFLib.rgb(0.45, 0.32, 0.04),
+                opacity: 0.15,
+                rotate: PDFLib.degrees(32)
+              });
+
+              // Pie legal nítido en la parte inferior de cada hoja
+              page.drawRectangle({
+                x: 16,
+                y: 8,
+                width: w - 32,
+                height: 15,
+                color: PDFLib.rgb(0.98, 0.96, 0.92),
+                opacity: 0.9
+              });
+              var footerSize = Math.max(6.2, Math.min(7.5, (w - 40) / 102));
+              page.drawText(footerLine, {
+                x: 22,
+                y: 12.5,
+                size: footerSize,
+                font: fontBold,
+                color: PDFLib.rgb(0.42, 0.28, 0.04),
+                opacity: 0.92
+              });
+            });
+
+            pdfDoc.setSubject(REGISTRO_CLAVE.leyendaLegal);
+            pdfDoc.setKeywords(['Uso exclusivo Melany de Lunática Make Up', 'Derechos de autor', 'Prohibida su copia y distribución']);
+            return pdfDoc.save();
+          });
+        });
+      })
+      .then(function (watermarkedBytes) {
+        var blob = new Blob([watermarkedBytes], { type: 'application/pdf' });
+        var url = URL.createObjectURL(blob);
+        var cleanName = (pdfPath.split('/').pop() || 'Workbook_Modo_Lider.pdf').replace(/\.pdf$/i, '') + '_Melany_Lunatica_MakeUp.pdf';
+        var tempLink = document.createElement('a');
+        tempLink.href = url;
+        tempLink.download = cleanName;
+        document.body.appendChild(tempLink);
+        tempLink.click();
+        document.body.removeChild(tempLink);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 15000);
+      })
+      .catch(function () {
+        // Fallback seguro si no carga pdf-lib: abrir en visor solo lectura
+        window.open(
+          '/visor_solo_lectura.html?file=' + encodeURIComponent(pdfPath) + '&title=' + encodeURIComponent(title),
+          '_blank',
+          'noopener,noreferrer'
+        );
+      })
+      .finally(function () {
+        buttonEl.style.pointerEvents = '';
+        buttonEl.innerHTML = originalHtml;
+      });
   }
 
   // Registrar ingreso de sesión una vez por pestaña
@@ -181,10 +304,15 @@
       var localPath = toLocalPath(rawHref);
       var title = extractCardTitle(a);
 
-      // A. PDFs de WORKBOOKS -> SÍ se pueden descargar (y registramos la descarga en auditoría)
+      // A. PDFs de WORKBOOKS -> SÍ se pueden descargar, pero ESTAMPANDO el aviso legal y nombre en cada hoja
       if (isWorkbookPdf(localPath, title, txt)) {
-        a.addEventListener('click', function () {
-          sendAudit('DESCARGA_WORKBOOK', localPath, 'Workbook PDF: ' + title);
+        a.removeAttribute('download');
+        a.setAttribute('href', '#');
+        a.removeAttribute('target');
+        a.innerHTML = '<span>&#11015; Descargar Workbook PDF</span>';
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          downloadWatermarkedWorkbook(localPath, title, a);
         });
         a.dataset.mlProtected = '1';
         return;
@@ -217,9 +345,7 @@
         a.setAttribute('target', '_blank');
         a.setAttribute('rel', 'noopener noreferrer');
 
-        if (hasDownloadAttr || looksLikeDownloadBtn) {
-          a.innerHTML = '<span>&#128065; Ver PDF (Solo Lectura)</span>';
-        } else if (txt.indexOf('ver') !== -1 || txt.indexOf('leer') !== -1) {
+        if (hasDownloadAttr || looksLikeDownloadBtn || txt.indexOf('ver') !== -1 || txt.indexOf('leer') !== -1) {
           a.innerHTML = '<span>&#128065; Ver PDF (Solo Lectura)</span>';
         }
 

@@ -218,7 +218,7 @@
   </header>
 
   <div class="viewer-notice" id="viewerNotice">
-    Acceso registrado a nombre de <strong id="alumnaLabel">Melany de Lunática</strong> • Material protegido en <strong>modo solo lectura</strong> (sin descarga, sin impresión y sin capturas).
+    Para uso exclusivo de <strong id="alumnaLabel">Melany de Lunática Make Up</strong> • <strong>Material con derechos de autor • Prohibida su copia y distribución</strong> (solo lectura online).
   </div>
 
   <div class="shield-overlay" id="shieldOverlay">
@@ -239,7 +239,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <script>
     (function () {
-      var alumna = localStorage.getItem('alumna_nombre_registrado') || 'Melany de Lunática';
+      var alumna = localStorage.getItem('alumna_nombre_registrado') || 'Melany de Lunática Make Up';
       var claveId = localStorage.getItem('alumna_clave_id') || 'abundancia1818';
       var alumnaLabel = document.getElementById('alumnaLabel');
       if (alumnaLabel) alumnaLabel.textContent = alumna;
@@ -391,7 +391,8 @@
       var pdfDoc = null;
       var currentScale = window.innerWidth < 700 ? 1.15 : 1.45;
       var rendering = false;
-      var watermarkText = 'USO EXCLUSIVO: ' + alumna.toUpperCase() + ' • SOLO LECTURA • MODO LÍDER®';
+      var watermarkText =
+        'USO EXCLUSIVO DE ' + alumna.toUpperCase() + ' • DERECHOS DE AUTOR • PROHIBIDA SU COPIA Y DISTRIBUCIÓN';
 
       function renderAllPages() {
         if (!pdfDoc || rendering) return;
