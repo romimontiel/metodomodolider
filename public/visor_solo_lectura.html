@@ -105,7 +105,7 @@
       background: #141926;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
       text-align: center;
-      padding: 0.48rem 1rem;
+      padding: 0.5rem 1rem;
       font-size: 0.76rem;
       color: #CBD5E1;
     }
@@ -118,7 +118,34 @@
       flex-direction: column;
       align-items: center;
       gap: 1.25rem;
+      transition: filter 0.12s ease;
     }
+    body.shield-active .pages-container {
+      filter: blur(22px) brightness(0.35);
+    }
+    .shield-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(9, 10, 15, 0.85);
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    body.shield-active .shield-overlay {
+      display: flex;
+    }
+    .shield-box {
+      background: #141926;
+      border: 1.5px solid #D4AF37;
+      border-radius: 18px;
+      padding: 2rem;
+      max-width: 440px;
+    }
+    .shield-box h3 { color: #F6C85F; margin-bottom: 0.6rem; font-size: 1.15rem; }
+    .shield-box p { color: #CBD5E1; font-size: 0.88rem; line-height: 1.6; }
     .pdf-page-wrap {
       position: relative;
       background: #FFFFFF;
@@ -133,21 +160,23 @@
       height: auto !important;
       pointer-events: none;
     }
-    .pdf-watermark {
+    .pdf-watermark-grid {
       position: absolute;
       inset: 0;
       pointer-events: none;
       display: flex;
+      flex-direction: column;
+      justify-content: space-around;
       align-items: center;
-      justify-content: center;
       overflow: hidden;
+      padding: 1rem;
     }
-    .pdf-watermark span {
-      transform: rotate(-28deg);
-      font-size: clamp(0.95rem, 2.2vw, 1.45rem);
+    .pdf-watermark-grid span {
+      transform: rotate(-24deg);
+      font-size: clamp(0.78rem, 1.8vw, 1.15rem);
       font-weight: 800;
-      letter-spacing: 3px;
-      color: rgba(138, 100, 5, 0.11);
+      letter-spacing: 2.2px;
+      color: rgba(138, 100, 5, 0.14);
       text-transform: uppercase;
       white-space: nowrap;
       text-align: center;
@@ -188,8 +217,15 @@
     </div>
   </header>
 
-  <div class="viewer-notice">
-    Material protegido de <strong>uso exclusivo para alumnas activas del Método MODO LÍDER®</strong>. Lectura online habilitada (descarga e impresión desactivadas).
+  <div class="viewer-notice" id="viewerNotice">
+    Acceso registrado a nombre de <strong id="alumnaLabel">Melany de Lunática</strong> • Material protegido en <strong>modo solo lectura</strong> (sin descarga, sin impresión y sin capturas).
+  </div>
+
+  <div class="shield-overlay" id="shieldOverlay">
+    <div class="shield-box">
+      <h3>🔒 Pantalla protegida</h3>
+      <p>Este material está protegido contra capturas y descargas. Volvé a hacer clic dentro de esta ventana para continuar leyendo.</p>
+    </div>
   </div>
 
   <main id="viewerMain">
@@ -203,24 +239,80 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <script>
     (function () {
-      // Bloquear atajos de descarga, impresión, ver código y DevTools
-      document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      var alumna = localStorage.getItem('alumna_nombre_registrado') || 'Melany de Lunática';
+      var claveId = localStorage.getItem('alumna_clave_id') || 'abundancia1818';
+      var alumnaLabel = document.getElementById('alumnaLabel');
+      if (alumnaLabel) alumnaLabel.textContent = alumna;
+
+      var params = new URLSearchParams(window.location.search);
+      var fileParam = params.get('file') || '';
+      var titleParam = params.get('title') || '';
+
+      function sendAudit(evento, detalle) {
+        try {
+          var payload = JSON.stringify({
+            alumno: alumna,
+            claveId: claveId,
+            evento: evento,
+            recurso: fileParam || window.location.pathname,
+            detalle: detalle || ''
+          });
+          if (navigator.sendBeacon) {
+            navigator.sendBeacon('/api/campus-log', new Blob([payload], { type: 'application/json' }));
+          } else {
+            fetch('/api/campus-log', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: payload,
+              keepalive: true
+            }).catch(function () {});
+          }
+        } catch (e) {}
+      }
+
+      // Escudo anti-captura al cambiar de ventana o abrir recortes (Win+Shift+S / Snipping Tool)
+      window.addEventListener('blur', function () {
+        document.body.classList.add('shield-active');
+      });
+      window.addEventListener('focus', function () {
+        document.body.classList.remove('shield-active');
+      });
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) {
+          document.body.classList.add('shield-active');
+        } else {
+          document.body.classList.remove('shield-active');
+        }
+      });
+
+      // Bloquear clic derecho, copiar, imprimir, guardar, PrintScreen y DevTools
+      document.addEventListener('contextmenu', function (e) {
+        e.preventDefault();
+        sendAudit('ALERTA_CLIC_DERECHO_PDF', 'Intento de clic derecho en visor PDF');
+      });
       document.addEventListener('copy', function (e) { e.preventDefault(); });
       document.addEventListener('cut', function (e) { e.preventDefault(); });
       document.addEventListener('keydown', function (e) {
         var key = (e.key || '').toLowerCase();
+        if (e.key === 'PrintScreen') {
+          e.preventDefault();
+          document.body.classList.add('shield-active');
+          sendAudit('ALERTA_INTENTO_CAPTURA', 'Tecla PrintScreen en visor PDF');
+          setTimeout(function () { document.body.classList.remove('shield-active'); }, 2500);
+          return false;
+        }
         if (
           ((e.ctrlKey || e.metaKey) && (key === 's' || key === 'p' || key === 'u' || key === 'c')) ||
-          ((e.ctrlKey || e.metaKey) && e.shiftKey && (key === 'i' || key === 'j' || key === 'c')) ||
+          ((e.ctrlKey || e.metaKey) && e.shiftKey && (key === 'i' || key === 'j' || key === 'c' || key === 's')) ||
           e.key === 'F12'
         ) {
           e.preventDefault();
           e.stopPropagation();
+          sendAudit('ALERTA_ATAJO_BLOQUEADO', 'Tecla bloqueada en visor PDF: ' + e.key);
           return false;
         }
       }, true);
 
-      // Botón volver
       document.getElementById('closeBtn').addEventListener('click', function () {
         if (window.history.length > 1) {
           window.history.back();
@@ -234,9 +326,10 @@
       var pageCounter = document.getElementById('pageCounter');
       var docTitle = document.getElementById('docTitle');
 
-      // Verificar sesión activa de alumna (clave abundancia1818)
+      // Verificar sesión activa
       var authed = localStorage.getItem('alumna_activa_modo_lider_v2') === 'true';
       if (!authed) {
+        sendAudit('ALERTA_ACCESO_SIN_SESION', 'Intento de abrir PDF sin clave activa');
         loadingBox.innerHTML =
           '<h2>🔐 Acceso exclusivo para alumnas</h2>' +
           '<p>Para abrir este PDF debés ingresar primero al Campus con tu clave de alumna activa.</p>' +
@@ -245,16 +338,30 @@
         return;
       }
 
-      var params = new URLSearchParams(window.location.search);
-      var fileParam = params.get('file') || '';
-      var titleParam = params.get('title') || '';
-
       if (titleParam) {
         docTitle.textContent = titleParam;
         document.title = titleParam + ' | Solo Lectura • Modo Líder';
       }
 
-      // Validar que sea un PDF local del mismo sitio
+      // Detector de aperturas masivas en poco tiempo (comportamiento extraño)
+      try {
+        var now = Date.now();
+        var historyRaw = localStorage.getItem('ml_pdf_open_times') || '[]';
+        var recent = JSON.parse(historyRaw).filter(function (t) { return now - t < 120000; }); // últimos 2 min
+        recent.push(now);
+        localStorage.setItem('ml_pdf_open_times', JSON.stringify(recent));
+        if (recent.length >= 6) {
+          sendAudit('ALERTA_APERTURA_MASIVA', recent.length + ' PDFs abiertos en menos de 2 minutos');
+          loadingBox.innerHTML =
+            '<h2>⏳ Pausa de seguridad</h2>' +
+            '<p>Detectamos demasiadas aperturas de documentos en muy poco tiempo. Por seguridad del material, aguardá 2 minutos antes de abrir otro archivo.</p>' +
+            '<a href="/campus_modo_lider.html" class="ctrl-btn ctrl-btn-gold" style="display:inline-block;padding:0.75rem 1.4rem;">Volver al Campus</a>';
+          pageCounter.textContent = 'Pausado';
+          return;
+        }
+      } catch (e) {}
+
+      // Validar que sea un PDF local
       var isValidPdf =
         fileParam.startsWith('/') &&
         !fileParam.startsWith('//') &&
@@ -269,6 +376,8 @@
         return;
       }
 
+      sendAudit('VER_PDF_SOLO_LECTURA', titleParam || fileParam);
+
       if (typeof pdfjsLib === 'undefined') {
         loadingBox.innerHTML =
           '<h2>No se pudo cargar el visor</h2>' +
@@ -282,6 +391,7 @@
       var pdfDoc = null;
       var currentScale = window.innerWidth < 700 ? 1.15 : 1.45;
       var rendering = false;
+      var watermarkText = 'USO EXCLUSIVO: ' + alumna.toUpperCase() + ' • SOLO LECTURA • MODO LÍDER®';
 
       function renderAllPages() {
         if (!pdfDoc || rendering) return;
@@ -311,8 +421,11 @@
                 canvas.style.height = viewport.height + 'px';
 
                 var wm = document.createElement('div');
-                wm.className = 'pdf-watermark';
-                wm.innerHTML = '<span>SOLO LECTURA • CAMPUS MODO LÍDER® • ROMINA MONTIEL</span>';
+                wm.className = 'pdf-watermark-grid';
+                wm.innerHTML =
+                  '<span>' + watermarkText + '</span>' +
+                  '<span>' + watermarkText + '</span>' +
+                  '<span>' + watermarkText + '</span>';
 
                 wrap.appendChild(canvas);
                 wrap.appendChild(wm);
