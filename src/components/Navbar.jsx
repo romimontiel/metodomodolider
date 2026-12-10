@@ -16,7 +16,7 @@ export default function Navbar() {
       
       <div className="nav-actions">
         <Link href="/libroprimeroamate" className="nav-link-item nav-link-servicios">
-          📖 Libro Primero Amate
+          📖 Libro Primero Ámate
         </Link>
         <Link href="/servicios" className="nav-link-item nav-link-servicios">
           ✨ Productos y Servicios
@@ -24,6 +24,9 @@ export default function Navbar() {
         <a href="/miembros_activos.html" className="nav-link-item nav-link-servicios">
           👥 Ingresar a la Comunidad
         </a>
+        <Link href="/biblioteca" className="nav-link-item nav-link-biblioteca">
+          📚 Biblioteca Modo Líder
+        </Link>
         <a href="/campus_modo_lider.html" className="nav-link-item nav-link-campus">
           🎓 Curso Desde Cero a Impacto
         </a>

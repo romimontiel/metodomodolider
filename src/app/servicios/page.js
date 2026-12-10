@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import TestimoniosServicios from "@/components/TestimoniosServicios";
 
 export default function ServiciosPage() {
   const [modalActivo, setModalActivo] = useState(null);
@@ -13,35 +14,32 @@ export default function ServiciosPage() {
     tresDias: {
       categoria: "Cursos y Entrenamientos Intensivos",
       titulo: "Tres Días para Transformar tu Negocio",
-      inversion: "$100 USD",
       resumen: "Un proceso intensivo de 3 días para alinear tu mentalidad empresarial y ordenar la estructura de tu negocio.",
       items: [
         "Día 1 • Clase Teórica: Bases de mentalidad de autoliderazgo y arquitectura estratégica de tu negocio.",
         "Día 2 • Workbook de Transformación: Completás el cuaderno de trabajo aplicado a tu caso real.",
         "Día 3 • Coaching Grupal Online en Vivo: Tu momento para preguntar todo lo que necesitás cambiar en tu mentalidad o en tu negocio."
       ],
-      ctaTexto: "Inscribirme / Solicitar Link de Pago ($100 USD)",
-      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero saber más e inscribirme en 'Tres Días para Transformar tu Negocio' (100 USD).")}`
+      ctaTexto: "Consultar Fechas e Inscripción por WhatsApp",
+      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero saber más sobre 'Tres Días para Transformar tu Negocio' y consultar modalidad de inscripción.")}`
     },
     cursoEmprender: {
       categoria: "Cursos y Entrenamientos Intensivos",
       titulo: "Curso: Emprender de Cero a Impacto y Ventas",
-      inversion: "$150 USD (Campus 2 Meses) | $250 USD (Con 1h de Mentoría 1 a 1)",
       resumen: "Programa completo de 8 módulos en el Campus Virtual con apertura durante 2 meses para construir un negocio rentable desde las bases.",
       items: [
-        "Modalidad Campus ($150 USD): Acceso completo durante 2 meses a las 8 clases grabadas y Workbooks descargables.",
-        "Modalidad VIP ($250 USD): Acceso por 2 meses + 1 sesión personalizada de 1 hora con Romina (a utilizar dentro del plazo activo del curso).",
+        "Modalidad Campus: Acceso completo durante 2 meses a las 8 clases grabadas y Workbooks prácticos.",
+        "Modalidad VIP: Acceso por 2 meses + 1 sesión personalizada de 1 hora con Romina (a utilizar dentro del plazo activo del curso).",
         "8 Módulos paso a paso: Mentalidad, cliente ideal, propuesta de valor, precios, finanzas y estrategia comercial."
       ],
-      ctaTexto: "Inscribirme al Curso por WhatsApp",
-      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero inscribirme al Curso 'Emprender de Cero a Impacto y Ventas'. ¿Me pasás el enlace de pago?")}`,
+      ctaTexto: "Consultar Inscripción por WhatsApp",
+      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero consultar modalidades e inscripción al Curso 'Emprender de Cero a Impacto y Ventas'.")}`,
       linkSecundarioTexto: "Ver Programa Completo de los 8 Módulos →",
       linkSecundarioUrl: "/curso"
     },
     marcaPersonal: {
       categoria: "Cursos y Entrenamientos Intensivos • Pack de 4 Clases",
       titulo: "Potencia tu Marca Personal: «Tu Oferta Irresistible»",
-      inversion: "$300 USD",
       resumen: "Un pack de 4 clases estratégicas para diferenciarte en tu mercado y estructurar una oferta que convierta tu talento en ventas.",
       items: [
         "Clase 1: Definición y comunicación de tu Propuesta de Valor única.",
@@ -49,13 +47,12 @@ export default function ServiciosPage() {
         "Clase 3: Identificación exacta de tu Mercado Objetivo rentable.",
         "Clase 4: Creación de tu Oferta Irresistible vinculada a tu negocio o profesión."
       ],
-      ctaTexto: "Inscribirme al Pack ($300 USD)",
-      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero saber más e inscribirme al Pack de 4 clases 'Potencia tu Marca Personal: Tu Oferta Irresistible' (300 USD).")}`
+      ctaTexto: "Consultar por el Pack en WhatsApp",
+      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero saber más sobre el Pack de 4 clases 'Potencia tu Marca Personal: Tu Oferta Irresistible'.")}`
     },
     practicaIA: {
       categoria: "Cursos y Entrenamientos Intensivos • Pack de 4 Clases",
       titulo: "Potencia tu Práctica con Inteligencia Artificial",
-      inversion: "$400 USD",
       resumen: "Un pack de 4 clases para coaches y profesionales que buscan integrar a la IA como su compañero de viaje estratégico e invaluable.",
       items: [
         "Copiloto para Sesiones 1 a 1: Preparación de diagnósticos, hipótesis y preguntas poderosas.",
@@ -63,36 +60,34 @@ export default function ServiciosPage() {
         "Prompts Estratégicos a Medida: Entrená a la IA con tu propio método y enfoque humano.",
         "Optimización y Escalabilidad: Ahorrá horas operativas y multiplicá tu impacto profesional."
       ],
-      ctaTexto: "Inscribirme al Pack de IA ($400 USD)",
-      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero saber más e inscribirme al Pack de 4 clases 'Potencia tu Práctica con Inteligencia Artificial' (400 USD).")}`
+      ctaTexto: "Consultar por el Pack de IA en WhatsApp",
+      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero saber más sobre el Pack de 4 clases 'Potencia tu Práctica con Inteligencia Artificial'.")}`
     },
     mentoriaPrivada: {
       categoria: "Mentoría de Mentalidad y Negocios de Inmersión Estratégica",
       titulo: "Mi Mentoría Personalizada 1 a 1 con Romina Lorena Montiel",
-      inversion: "$900 USD (Encuentro Intensivo de 3 Horas)",
       resumen: "Encuentro privado y confidencial de 3 horas mano a mano con Romina para preguntar y destrabar lo que necesitás en tu mentalidad, tus estrategias o tus productos.",
       items: [
         "Paso 1 • Diagnóstico Previo (Google Forms): Completás un cuestionario estratégico antes de la sesión para auditar tu caso.",
         "Paso 2 • Encuentro Privado de 3 Horas: Inmersión 1 a 1 para activar tu mentalidad de negocios, redefinir estrategias y potenciar tus productos.",
         "Paso 3 • Hoja de Ruta y Seguimiento: Plan de acción concreto para ejecutar con claridad."
       ],
-      ctaTexto: "Postular y Recibir Formulario Previo ($900 USD)",
-      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero solicitar la Mentoría Privada 1 a 1 de 3 Horas (900 USD) y recibir el formulario de diagnóstico previo.")}`
+      ctaTexto: "Postular y Recibir Formulario Previo",
+      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero consultar por la Mentoría Privada 1 a 1 de 3 Horas y recibir el formulario de diagnóstico previo.")}`
     },
     biblioteca: {
       categoria: "Biblioteca Modo Líder & Libros",
-      titulo: "Biblioteca Modo Líder (Recursos y Obras Literarias)",
-      inversion: "Recursos Digitales < $50 USD | Libros en Papel ~$30.000 - $31.000 ARS",
-      resumen: "Herramientas descargables de aplicación inmediata y obras literarias en formato físico y digital.",
+      titulo: "Biblioteca Modo Líder (Material Pago y Obras Literarias)",
+      resumen: "Tienda de recursos digitales descargables: e-books, herramientas y materiales prácticos para transformar tu mentalidad, salir del bloqueo mental, potenciar tu energía y expandir tu consciencia comercial y estratégica. Porque crecer no es solamente hacer más: es aprender a pensar, decidir y accionar en Modo Líder.",
       items: [
-        "Recursos de Mentalidad y Negocios (< $50 USD): Workbooks, guías prácticas y plantillas descargables.",
-        "Libro «Primero Ámate» (Tinta Libre): Disponible en librerías y en edición física firmada y dedicada por Romina.",
-        "Próximo Lanzamiento Editorial: Libro «Método MODO LÍDER®» en papel (~$30.000 - $31.000 ARS)."
+        "Mentalidad & Desbloqueo Mental: Guías prácticas y ejercicios para destrabar bloqueos y fortalecer el autoliderazgo.",
+        "Energía, Bienestar & Negocios: Workbooks, plantillas y recursos de pensamiento estratégico para tu marca o emprendimiento.",
+        "Obras Literarias: Libro «Primero Ámate» (Tinta Libre) y próximo lanzamiento «Método MODO LÍDER®»."
       ],
-      ctaTexto: "Consultar Recursos Disponibles por WhatsApp",
-      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero conocer los recursos disponibles en la Biblioteca Modo Líder y tus libros.")}`,
-      linkSecundarioTexto: "Ver Libro «Primero Ámate» →",
-      linkSecundarioUrl: "/libroprimeroamate"
+      ctaTexto: "Consultar Material Disponible por WhatsApp",
+      ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero conocer el material pago disponible en la Biblioteca Modo Líder y tus libros.")}`,
+      linkSecundarioTexto: "📚 Ingresar a la Biblioteca Modo Líder →",
+      linkSecundarioUrl: "/biblioteca"
     }
   };
 
@@ -251,7 +246,7 @@ export default function ServiciosPage() {
                 Biblioteca Modo Líder &amp; Libros Oficiales
               </h3>
               <p className="saas-desc">
-                Recursos descargables de mentalidad y negocios por menos de 50 dólares, libro «Primero Ámate» (en librerías y firmado) y nuevo libro «Método Modo Líder®».
+                Recursos de mentalidad y negocios, libro «Primero Ámate» (en librerías y firmado) y nuevo libro «Método Modo Líder®».
               </p>
               <button onClick={() => setModalActivo("biblioteca")} className="saas-btn">
                 Saber más →
@@ -260,6 +255,9 @@ export default function ServiciosPage() {
           </div>
 
         </section>
+
+        {/* ================= TERCER BLOQUE: TESTIMONIOS REALES POR CATEGORÍA ================= */}
+        <TestimoniosServicios />
 
       </main>
 
@@ -342,17 +340,7 @@ export default function ServiciosPage() {
               {detalleProgramas[modalActivo].titulo}
             </h3>
 
-            <div style={{
-              display: "inline-block",
-              fontSize: "1.15rem",
-              fontWeight: "900",
-              color: "#8A6405",
-              marginBottom: "1.1rem"
-            }}>
-              Valor: {detalleProgramas[modalActivo].inversion}
-            </div>
-
-            <p style={{ color: "#334155", fontSize: "0.98rem", lineHeight: 1.65, marginBottom: "1.4rem" }}>
+            <p style={{ color: "#334155", fontSize: "0.98rem", lineHeight: 1.65, marginBottom: "1.4rem", marginTop: "0.4rem" }}>
               {detalleProgramas[modalActivo].resumen}
             </p>
 

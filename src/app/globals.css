@@ -59,7 +59,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 0.9rem 2.5rem;
+            padding: 0.9rem 1.8rem;
             background: rgba(10, 13, 20, 0.95);
             border-bottom: 1px solid rgba(212, 175, 55, 0.25);
             position: sticky;
@@ -108,12 +108,12 @@
         .nav-link-item {
             display: inline-flex;
             align-items: center;
-            gap: 0.4rem;
+            gap: 0.35rem;
             text-decoration: none;
-            padding: 0.55rem 1.1rem;
+            padding: 0.5rem 0.9rem;
             border-radius: 8px;
             font-weight: 700;
-            font-size: 0.88rem;
+            font-size: 0.84rem;
             transition: all 0.2s ease;
             white-space: nowrap;
         }
@@ -122,6 +122,14 @@
             background: rgba(212, 175, 55, 0.12);
             border: 1.5px solid rgba(212, 175, 55, 0.4);
             color: #ECC369;
+        }
+
+        .nav-link-biblioteca {
+            background: linear-gradient(135deg, rgba(249, 217, 118, 0.24) 0%, rgba(195, 139, 30, 0.28) 100%);
+            border: 1.5px solid #D4AF37;
+            color: #FFF6E5;
+            font-weight: 800;
+            box-shadow: 0 4px 14px rgba(212, 175, 55, 0.2);
         }
 
         .nav-link-curso {
