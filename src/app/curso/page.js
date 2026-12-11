@@ -111,15 +111,13 @@ export default function CursoPage() {
               <p style={{ margin: 0, fontSize: "0.98rem", color: "#E2E8F0" }}>
                 <strong style={{ color: "#F7E7CE" }}>Cohorte 2026:</strong> finalizado el 10 de diciembre de 2026.
               </p>
-              <button
-                type="button"
+              <a
+                href="/curso/testimonios"
                 className="curso-btn-primary"
                 style={{ padding: "0.55rem 1.35rem", fontSize: "0.86rem" }}
-                aria-expanded={mostrarTestimonios}
-                onClick={() => setMostrarTestimonios((prev) => !prev)}
               >
-                {mostrarTestimonios ? "Ocultar testimonios" : "Ver testimonios"}
-              </button>
+                Ver testimonios
+              </a>
             </div>
 
             {/* Próximamente: nuevo cohorte 12 de abril 2027 */}
