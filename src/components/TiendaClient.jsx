@@ -9,7 +9,7 @@ export default function TiendaClient() {
   const [mostrarDetalle, setMostrarDetalle] = useState(false);
   const whatsappBase = "https://wa.me/543794322272";
   const comprarMsg =
-    "Hola Romina! Quiero mi cuaderno «La Mente que Construye Resultados» de la Tienda Modo Líder ($16.450 ARS / USD 9,50). ¿Me pasás los datos de pago?";
+    "Hola Romina! Quiero mi cuaderno «La Mente que Construye Resultados» de la Tienda Modo Líder ($15.350 ARS / USD 9,50). ¿Me pasás los datos de pago?";
   const comprarHref = `${whatsappBase}?text=${encodeURIComponent(comprarMsg)}`;
 
   const dolores = [
@@ -58,7 +58,7 @@ export default function TiendaClient() {
                   8 módulos · 30 páginas A4 · PDF imprimible + versión interactiva
                 </p>
                 <div className="thb-price">
-                  <strong>$16.450 ARS</strong>
+                  <strong>$15.350 ARS</strong>
                   <span>USD 9,50 · Pago único</span>
                 </div>
                 <button
@@ -182,7 +182,7 @@ export default function TiendaClient() {
 
             <div className="bib-box bib-pay">
               <h3 className="bib-h3">Cómo es el pago y cómo lo recibís</h3>
-              <p><strong>Inversión (pago único):</strong> USD 9,50 o $16.450 (pesos argentinos).</p>
+              <p><strong>Inversión (pago único):</strong> USD 9,50 o $15.350 (pesos argentinos).</p>
               <p><strong>Medios de pago:</strong> Mercado Pago, PayPal o transferencia en pesos.</p>
               <p>
                 <strong>Entrega:</strong> pagás y recibís un mail para descargar el material. Si no
