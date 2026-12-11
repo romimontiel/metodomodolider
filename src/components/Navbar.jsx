@@ -23,9 +23,6 @@ export default function Navbar() {
       <div className="nav-actions">
         {!isHome && (
           <>
-            <Link href="/servicios" className="nav-link-item nav-link-servicios">
-              Productos y Servicios
-            </Link>
             <Link href="/curso" className="nav-link-item nav-link-curso">
               Cursos y Talleres
             </Link>
@@ -34,6 +31,9 @@ export default function Navbar() {
             </Link>
           </>
         )}
+        <Link href="/servicios" className="nav-link-item nav-link-access">
+          Productos y Servicios
+        </Link>
         <a href="/miembros_activos.html" className="nav-link-item nav-link-access">
           Entrada a la Comunidad
         </a>

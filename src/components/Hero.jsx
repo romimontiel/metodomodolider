@@ -66,14 +66,14 @@ export default function Hero() {
               </div>
 
               <div className="hero-side-buttons">
-                  <Link href="/servicios" className="nav-link-item nav-link-servicios">
-                    Productos y Servicios
-                  </Link>
                   <Link href="/curso" className="nav-link-item nav-link-curso">
                     Cursos y Talleres
                   </Link>
                   <Link href="/biblioteca" className="nav-link-item nav-link-biblioteca">
                     Biblioteca Modo Líder
+                  </Link>
+                  <Link href="/libroprimeroamate" className="nav-link-item nav-link-libro">
+                    Mi Libro Primero Ámate
                   </Link>
               </div>
           </div>
