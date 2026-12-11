@@ -254,26 +254,7 @@ export default function CursoPage() {
         {/* Toda la descripción del curso detrás del botón Saber más */}
         {mostrarInfo && (
           <>
-            {/* Cuatro semanas, paso a paso */}
-        <section className="curso-section curso-section-alt">
-          <div className="curso-container">
-            <h2 className="curso-h2">Cuatro semanas, paso a paso</h2>
-            <div className="curso-timeline">
-              {semanas.map((sem, idx) => (
-                <div key={idx} className="curso-week-card">
-                  <h3>{sem.num}: {sem.titulo}</h3>
-                  <p>{sem.detalle}</p>
-                  <div className="curso-week-tags">
-                    <span className="tag-light">2 clases en video</span>
-                    <span className="tag-dark">Coaching grupal en vivo</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Cómo funciona + Incluido sin cargo */}
+            {/* Cómo funciona + Incluido sin cargo */}
         <section className="curso-section">
           <div className="curso-container">
             <h2 className="curso-h2">Cómo funciona</h2>
