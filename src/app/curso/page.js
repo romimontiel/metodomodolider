@@ -218,36 +218,100 @@ export default function CursoPage() {
                 </ul>
               </div>
 
-              <div className="curso-close-banner" style={{ marginTop: "1.4rem" }}>
-                <div className="curso-close-copy">
-                  <h2 className="curso-close-title">
-                    ASEGURÁ TU LUGAR EN EL <span>PRIMER COHORTE 2027</span>
-                  </h2>
-                  <div className="curso-close-pill">
-                    Del 12 de abril al 9 de mayo · Cupos limitados
+              <div className="curso-close-merged" id="reservar-lugar">
+                <div className="curso-close-top">
+                  <div className="curso-close-copy">
+                    <h2 className="curso-close-title">
+                      ASEGURÁ TU LUGAR EN EL <span>PRIMER COHORTE 2027</span>
+                    </h2>
+                    <div className="curso-close-pill">
+                      Del 12 de abril al 9 de mayo · Cupos limitados
+                    </div>
+                    <p className="curso-close-line">
+                      <strong>BENEFICIO LISTA DE ESPERA:</strong> Acceso prioritario y valor preferencial antes del 15 de marzo
+                    </p>
+                    <p className="curso-close-line">
+                      <strong>INCLUYE:</strong> 4 coachings grupales en vivo · 8 workbooks para pensar en tu negocio · 8 horas de videos pregrabados para entenderlo todo · 1 bonus a elección · Y además podés pedir tu Certificado de participación en este entrenamiento Método Modo Líder®
+                    </p>
                   </div>
-                  <p className="curso-close-line">
-                    <strong>BENEFICIO LISTA DE ESPERA:</strong> Acceso prioritario y valor preferencial antes del 15 de marzo
-                  </p>
-                  <p className="curso-close-line">
-                    <strong>INCLUYE:</strong> 4 coachings grupales en vivo · 8 workbooks para pensar en tu negocio · 8 horas de videos pregrabados para entenderlo todo · 1 bonus a elección · Y además podés pedir tu Certificado de participación en este entrenamiento Método Modo Líder®
-                  </p>
-                  <div style={{ marginTop: "1.35rem" }}>
-                    <a href="#reservar-lugar" className="curso-btn-primary">
-                      Reservar mi lugar ahora
-                    </a>
+                  <div className="curso-close-icon" aria-hidden="true">
+                    <svg width="116" height="116" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="18" y="28" width="76" height="68" rx="12" stroke="#F6D87A" strokeWidth="5" />
+                      <line x1="18" y1="48" x2="94" y2="48" stroke="#F6D87A" strokeWidth="4.5" />
+                      <line x1="38" y1="18" x2="38" y2="34" stroke="#F6D87A" strokeWidth="5" strokeLinecap="round" />
+                      <line x1="74" y1="18" x2="74" y2="34" stroke="#F6D87A" strokeWidth="5" strokeLinecap="round" />
+                      <circle cx="88" cy="84" r="19" fill="#18120C" stroke="#F6D87A" strokeWidth="4.5" />
+                      <path d="M80 84.5L85.5 90L97 78.5" stroke="#F6D87A" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
                   </div>
                 </div>
-                <div className="curso-close-icon" aria-hidden="true">
-                  <svg width="132" height="132" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="18" y="28" width="76" height="68" rx="12" stroke="#F6D87A" strokeWidth="5" />
-                    <line x1="18" y1="48" x2="94" y2="48" stroke="#F6D87A" strokeWidth="4.5" />
-                    <line x1="38" y1="18" x2="38" y2="34" stroke="#F6D87A" strokeWidth="5" strokeLinecap="round" />
-                    <line x1="74" y1="18" x2="74" y2="34" stroke="#F6D87A" strokeWidth="5" strokeLinecap="round" />
-                    <circle cx="88" cy="84" r="19" fill="#18120C" stroke="#F6D87A" strokeWidth="4.5" />
-                    <path d="M80 84.5L85.5 90L97 78.5" stroke="#F6D87A" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </div>
+
+                <form onSubmit={handleSubmit} className="curso-form curso-form-dark">
+                  <div className="curso-form-row">
+                    <label>
+                      <span>Nombre *</span>
+                      <input
+                        type="text"
+                        required
+                        value={nombre}
+                        onChange={(e) => setNombre(e.target.value)}
+                        placeholder="Tu nombre"
+                      />
+                    </label>
+                    <label>
+                      <span>Apellido *</span>
+                      <input
+                        type="text"
+                        required
+                        value={apellido}
+                        onChange={(e) => setApellido(e.target.value)}
+                        placeholder="Tu apellido"
+                      />
+                    </label>
+                  </div>
+
+                  <div className="curso-form-row">
+                    <label>
+                      <span>Email *</span>
+                      <input
+                        type="email"
+                        required
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                        placeholder="tu@email.com"
+                      />
+                    </label>
+                    <label>
+                      <span>Profesión, actividad o marca</span>
+                      <input
+                        type="text"
+                        value={profesionMarca}
+                        onChange={(e) => setProfesionMarca(e.target.value)}
+                        placeholder="Ej: Psicóloga, Coach, Estética, Marca personal..."
+                      />
+                    </label>
+                  </div>
+
+                  <label>
+                    <span>Tipo de negocio</span>
+                    <input
+                      type="text"
+                      value={tipoNegocio}
+                      onChange={(e) => setTipoNegocio(e.target.value)}
+                      placeholder="Ej: Servicios 1 a 1, tienda online, emprendimiento desde cero..."
+                    />
+                  </label>
+
+                  <button type="submit" className="curso-btn-primary curso-btn-submit">
+                    Reservar mi lugar ahora
+                  </button>
+
+                  {enviado && (
+                    <p className="curso-form-ok">
+                      ¡Listo, {nombre}! Se abrió WhatsApp con tus datos precargados para confirmar tu reserva en el Primer cohorte 2027 del 12 de abril al 9 de mayo.
+                    </p>
+                  )}
+                </form>
               </div>
             </div>
           </div>
@@ -285,121 +349,6 @@ export default function CursoPage() {
             </div>
           </section>
         )}
-
-        {/* Formulario Reservar mi lugar SIEMPRE A LA VISTA */}
-        <section className="curso-section" id="reservar-lugar">
-          <div className="curso-container">
-            <div className="curso-waitlist-box">
-              <span className="curso-waitlist-kicker">PRIMER COHORTE 2027 · DEL 12 DE ABRIL AL 9 DE MAYO</span>
-              <h2 className="curso-waitlist-title">
-                Reservar mi lugar
-              </h2>
-              <p className="curso-waitlist-desc">
-                Completá tus datos para reservar tu lugar en el Primer cohorte 2027 del 12 de abril al 9 de mayo y recibir prioridad de inscripción.
-              </p>
-
-              <form onSubmit={handleSubmit} className="curso-form">
-                <div className="curso-form-row">
-                  <label>
-                    <span>Nombre *</span>
-                    <input
-                      type="text"
-                      required
-                      value={nombre}
-                      onChange={(e) => setNombre(e.target.value)}
-                      placeholder="Tu nombre"
-                    />
-                  </label>
-                  <label>
-                    <span>Apellido *</span>
-                    <input
-                      type="text"
-                      required
-                      value={apellido}
-                      onChange={(e) => setApellido(e.target.value)}
-                      placeholder="Tu apellido"
-                    />
-                  </label>
-                </div>
-
-                <div className="curso-form-row">
-                  <label>
-                    <span>Email *</span>
-                    <input
-                      type="email"
-                      required
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      placeholder="tu@email.com"
-                    />
-                  </label>
-                  <label>
-                    <span>Profesión, actividad o marca</span>
-                    <input
-                      type="text"
-                      value={profesionMarca}
-                      onChange={(e) => setProfesionMarca(e.target.value)}
-                      placeholder="Ej: Psicóloga, Coach, Estética, Marca personal..."
-                    />
-                  </label>
-                </div>
-
-                <label>
-                  <span>Tipo de negocio</span>
-                  <input
-                    type="text"
-                    value={tipoNegocio}
-                    onChange={(e) => setTipoNegocio(e.target.value)}
-                    placeholder="Ej: Servicios 1 a 1, tienda online, emprendimiento desde cero..."
-                  />
-                </label>
-
-                <button type="submit" className="curso-btn-primary curso-btn-submit">
-                  Reservar mi lugar
-                </button>
-
-                {enviado && (
-                  <p className="curso-form-ok">
-                    ¡Listo, {nombre}! Se abrió WhatsApp con tus datos precargados para confirmar tu reserva en el Primer cohorte 2027 del 12 de abril al 9 de mayo.
-                  </p>
-                )}
-              </form>
-            </div>
-
-            {/* Banner de cierre oscuro/dorado */}
-            <div className="curso-close-banner">
-              <div className="curso-close-copy">
-                <h2 className="curso-close-title">
-                  ASEGURÁ TU LUGAR EN EL <span>PRIMER COHORTE 2027</span>
-                </h2>
-                <div className="curso-close-pill">
-                  Del 12 de abril al 9 de mayo · Cupos limitados
-                </div>
-                <p className="curso-close-line">
-                  <strong>BENEFICIO LISTA DE ESPERA:</strong> Acceso prioritario y valor preferencial antes del 15 de marzo
-                </p>
-                <p className="curso-close-line">
-                  <strong>INCLUYE:</strong> 4 coachings grupales en vivo · 8 workbooks para pensar en tu negocio · 8 horas de videos pregrabados para entenderlo todo · 1 bonus a elección · Y además podés pedir tu Certificado de participación en este entrenamiento Método Modo Líder®
-                </p>
-                <div style={{ marginTop: "1.35rem" }}>
-                  <a href="#reservar-lugar" className="curso-btn-primary">
-                    Reservar mi lugar ahora
-                  </a>
-                </div>
-              </div>
-              <div className="curso-close-icon" aria-hidden="true">
-                <svg width="132" height="132" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect x="18" y="28" width="76" height="68" rx="12" stroke="#F6D87A" strokeWidth="5" />
-                  <line x1="18" y1="48" x2="94" y2="48" stroke="#F6D87A" strokeWidth="4.5" />
-                  <line x1="38" y1="18" x2="38" y2="34" stroke="#F6D87A" strokeWidth="5" strokeLinecap="round" />
-                  <line x1="74" y1="18" x2="74" y2="34" stroke="#F6D87A" strokeWidth="5" strokeLinecap="round" />
-                  <circle cx="88" cy="84" r="19" fill="#18120C" stroke="#F6D87A" strokeWidth="4.5" />
-                  <path d="M80 84.5L85.5 90L97 78.5" stroke="#F6D87A" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              </div>
-            </div>
-          </div>
-        </section>
 
         {/* Toda la descripción del curso detrás del botón Saber más */}
         {mostrarInfo && (
@@ -555,18 +504,27 @@ export default function CursoPage() {
         .curso-btn-submit { align-self: center; margin-top: 0.5rem; font-family: inherit; }
         .curso-form-ok { text-align: center; color: #065f46; background: #ecfdf5; border: 1px solid #10b981; border-radius: 12px; padding: 0.85rem 1rem; font-weight: 700; margin: 0.4rem 0 0; }
 
-        .curso-close-banner {
-          margin-top: 2.5rem;
-          background: radial-gradient(circle at 82% 48%, rgba(212, 175, 55, 0.16) 0%, rgba(27, 20, 14, 0) 48%), linear-gradient(135deg, #211810 0%, #14110e 60%, #1d160f 100%);
+        .curso-close-merged {
+          margin-top: 1.6rem;
+          background: radial-gradient(circle at 82% 24%, rgba(212, 175, 55, 0.16) 0%, rgba(27, 20, 14, 0) 48%), linear-gradient(135deg, #211810 0%, #14110e 60%, #1d160f 100%);
           border: 1.5px solid #d4af37;
           border-radius: 22px;
           padding: clamp(1.8rem, 4vw, 2.6rem);
-          display: grid;
-          grid-template-columns: 1.45fr 0.75fr;
-          align-items: center;
-          gap: 1.8rem;
           box-shadow: 0 20px 44px rgba(15, 10, 6, 0.28);
         }
+        .curso-close-top {
+          display: grid;
+          grid-template-columns: 1.45fr 0.65fr;
+          align-items: center;
+          gap: 1.6rem;
+          padding-bottom: 1.8rem;
+          margin-bottom: 1.8rem;
+          border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .curso-form-dark label span { color: #f7e7ce; }
+        .curso-form-dark input { background: rgba(255, 255, 255, 0.08); border: 1.5px solid rgba(212, 175, 55, 0.45); color: #ffffff; }
+        .curso-form-dark input::placeholder { color: #b8afa0; }
+        .curso-form-dark input:focus { background: rgba(255, 255, 255, 0.13); border-color: #f6d87a; }
         .curso-close-title {
           font-family: var(--font-heading);
           font-size: clamp(1.45rem, 3vw, 2.05rem);
@@ -607,7 +565,7 @@ export default function CursoPage() {
           filter: drop-shadow(0 0 18px rgba(246, 216, 122, 0.42));
         }
         @media (max-width: 720px) {
-          .curso-close-banner {
+          .curso-close-top {
             grid-template-columns: 1fr;
             text-align: center;
           }
