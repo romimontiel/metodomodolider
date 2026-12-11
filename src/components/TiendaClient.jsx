@@ -53,14 +53,25 @@ export default function TiendaClient() {
                   <strong>$15.350 ARS</strong>
                   <span>USD 9,50 · Pago único</span>
                 </div>
-                <button
-                  type="button"
-                  className="bib-buy thb-cta-btn"
-                  aria-expanded={mostrarDetalle}
-                  onClick={() => setMostrarDetalle((prev) => !prev)}
-                >
-                  {mostrarDetalle ? "Ocultar detalles del cuaderno" : "Quiero mi cuaderno ahora"}
-                </button>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", alignItems: "center" }}>
+                  <a
+                    href={comprarHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bib-buy thb-cta-btn"
+                  >
+                    Comprar
+                  </a>
+                  <button
+                    type="button"
+                    className="bib-buy thb-cta-btn"
+                    style={{ background: "#ffffff", color: "#111111" }}
+                    aria-expanded={mostrarDetalle}
+                    onClick={() => setMostrarDetalle((prev) => !prev)}
+                  >
+                    {mostrarDetalle ? "Ocultar detalles" : "Saber más"}
+                  </button>
+                </div>
               </div>
 
               {/* Columna Derecha: Órbitas SVG HD + Retrato + Tarjetas */}
