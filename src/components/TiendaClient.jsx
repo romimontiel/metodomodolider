@@ -164,18 +164,25 @@ export default function TiendaClient() {
                 <h2 className="bib-bonus-heading">BONUS</h2>
 
                 <div className="bib-box">
-              <h3 className="bib-h3">Y además, 2 BONUS sin costo extra</h3>
-              <p>
-                <strong>BONUS 1 · Calendario mensual para integrar tus prioridades.</strong>{" "}
-                Planillas listas para imprimir y repetir mes a mes. Tildás tus días, fijás tu hora
-                y sostenés tu disciplina sin improvisar.
-              </p>
-              <p>
-                <strong>BONUS 2 · Test de Mentalidad Modo Líder para comprobar tu evolución.</strong>{" "}
-                Autoevaluación puntuable sobre 7 pilares clave para saber dónde estás hoy, fijar 3
-                objetivos concretos y comprobar tu evolución real en 90 días.
-              </p>
-            </div>
+                  <ul className="bib-checks">
+                    <li>
+                      <span className="bib-tick">✓</span>
+                      <span>
+                        <strong>Calendario mensual para integrar tus prioridades.</strong>{" "}
+                        Planillas listas para imprimir y repetir mes a mes. Tildás tus días, fijás tu hora
+                        y sostenés tu disciplina sin improvisar.
+                      </span>
+                    </li>
+                    <li>
+                      <span className="bib-tick">✓</span>
+                      <span>
+                        <strong>Test de Mentalidad Modo Líder para comprobar tu evolución.</strong>{" "}
+                        Autoevaluación puntuable sobre 7 pilares clave para saber dónde estás hoy, fijar 3
+                        objetivos concretos y comprobar tu evolución real en 90 días.
+                      </span>
+                    </li>
+                  </ul>
+                </div>
 
             <h2 className="bib-bonus-heading">PAGALO AHORA Y LO RECIBÍS AL INSTANTE</h2>
 
