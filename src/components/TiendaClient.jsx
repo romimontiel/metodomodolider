@@ -1,10 +1,12 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export default function TiendaClient() {
+  const [mostrarDetalle, setMostrarDetalle] = useState(false);
   const whatsappBase = "https://wa.me/543794322272";
   const comprarMsg =
     "Hola Romina! Quiero mi cuaderno «La Mente que Construye Resultados» de la Tienda Modo Líder ($16.450 ARS / USD 9,50). ¿Me pasás los datos de pago?";
@@ -52,6 +54,21 @@ export default function TiendaClient() {
                 <p className="thb-desc">
                   Ordená tu mente, tu energía, tus prioridades y tus precios.
                 </p>
+                <p className="thb-specs">
+                  8 módulos · 30 páginas A4 · PDF imprimible + versión interactiva
+                </p>
+                <div className="thb-price">
+                  <strong>$16.450 ARS</strong>
+                  <span>USD 9,50 · Pago único</span>
+                </div>
+                <button
+                  type="button"
+                  className="bib-buy thb-cta-btn"
+                  aria-expanded={mostrarDetalle}
+                  onClick={() => setMostrarDetalle((prev) => !prev)}
+                >
+                  {mostrarDetalle ? "Ocultar detalles del cuaderno" : "Quiero mi cuaderno ahora"}
+                </button>
               </div>
 
               {/* Columna Derecha: Órbitas SVG HD + Retrato + Tarjetas */}
@@ -99,15 +116,10 @@ export default function TiendaClient() {
             </div>
           </div>
 
-          <div className="bib-body bib-body-single">
-            <div className="bib-top-cta">
-              <div className="bib-specs">8 módulos · 30 páginas A4 · PDF imprimible + versión interactiva</div>
-              <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-center">
-                Quiero mi cuaderno ahora
-              </a>
-            </div>
-
-            <h2 className="bib-hook">
+          {mostrarDetalle && (
+            <>
+              <div className="bib-body bib-body-single">
+                <h2 className="bib-hook">
               ¿Hace cuánto que deseás orden, dejar de compararte, salir de las creencias que
               bloquean que puedas cobrar acorde a lo que das?
             </h2>
@@ -178,10 +190,12 @@ export default function TiendaClient() {
               </p>
             </div>
 
-            <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-inline">
-              Quiero mi cuaderno ahora
-            </a>
-          </div>
+                <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-inline">
+                  Quiero mi cuaderno ahora
+                </a>
+              </div>
+            </>
+          )}
         </section>
 
         {/* ESPACIO PREPARADO PARA FUTUROS PRODUCTOS DE LA TIENDA */}
@@ -263,7 +277,42 @@ export default function TiendaClient() {
           color: #475569;
           line-height: 1.55;
           max-width: 440px;
-          margin: 0;
+          margin: 0 0 0.85rem;
+        }
+        .thb-specs {
+          font-size: 0.9rem;
+          font-weight: 700;
+          color: #334155;
+          margin: 0 0 1.05rem;
+        }
+        .thb-price {
+          display: inline-flex;
+          align-items: baseline;
+          flex-wrap: wrap;
+          gap: 0.55rem 0.85rem;
+          padding: 0.55rem 1.05rem;
+          border-radius: 12px;
+          background: #ffffff;
+          border: 1.5px solid #d4af37;
+          box-shadow: 0 6px 18px rgba(138, 98, 60, 0.1);
+          margin-bottom: 1.2rem;
+        }
+        .thb-price strong {
+          font-family: var(--font-heading);
+          font-size: 1.45rem;
+          font-weight: 900;
+          color: #111827;
+          letter-spacing: -0.02em;
+        }
+        .thb-price span {
+          font-size: 0.86rem;
+          font-weight: 700;
+          color: #8a6405;
+        }
+        .thb-cta-btn {
+          cursor: pointer;
+          font-family: inherit;
+          font-size: 0.96rem;
         }
 
         .thb-visual {
