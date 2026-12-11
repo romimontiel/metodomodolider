@@ -235,26 +235,41 @@ export default function TestimoniosLibro() {
   return (
     <section className="libro-testimonios-section" id="testimonios-primero-amate">
       <div className="container">
-        {/* Encabezado Principal */}
-        <div className="libro-testimonios-header">
-          <span className="section-tag" style={{ color: "#8A6405" }}>
-            VOCES REALES • LECTORES Y RECORRIDO
-          </span>
-          <h2 className="libro-testimonios-title">
-            Lo que dicen quienes ya leyeron «Primero Ámate»
-          </h2>
-          <p className="libro-testimonios-subtitle">
-            Devoluciones reales de lectoras, lectores, librerías y encuentros en vivo que confirman cómo estas páginas acompañan procesos concretos de autoconocimiento y bienestar.
-          </p>
+        {/* Cartel Showcase Principal estilo Biblioteca */}
+        <div className="lt-showcase">
+          {/* Tarjetas flotantes izquierda */}
+          <div className="lt-float lt-float-l1" aria-hidden="true">
+            <img src="/testimonios_libro/lectora_mate_libro.jpg" alt="" />
+          </div>
+          <div className="lt-float lt-float-l2" aria-hidden="true">
+            <img src="/testimonios_libro/biblioteca_sarmiento_goya.jpg" alt="" />
+          </div>
+          <div className="lt-float lt-float-tag lt-float-l3" aria-hidden="true">
+            +64 EJEMPLARES
+          </div>
 
-          {/* Barra de hitos reales */}
-          <div className="libro-hitos-pills">
-            <span className="libro-hito-pill">+64 ejemplares impresos</span>
-            <span className="libro-hito-pill">Lectores en Argentina, España, USA y Latam</span>
-            <span className="libro-hito-pill">Biblioteca Popular Sarmiento (Goya)</span>
-            <span className="libro-hito-pill">Ferias de Goya, Corrientes (SADE) y Buenos Aires</span>
+          {/* Centro */}
+          <div className="lt-hero-center">
+            <span className="lt-kicker">VOCES REALES · LECTORES Y RECORRIDO</span>
+            <h2 className="lt-h2">«Primero Ámate» en manos de sus lectores</h2>
+            <p className="lt-lead">
+              Devoluciones reales de lectoras, lectores, librerías y encuentros en vivo que confirman cómo estas páginas acompañan procesos concretos de autoconocimiento y bienestar.
+            </p>
+          </div>
+
+          {/* Tarjetas flotantes derecha */}
+          <div className="lt-float lt-float-r1" aria-hidden="true">
+            <img src="/portada_primero_amate_3d.jpg" alt="" />
+          </div>
+          <div className="lt-float lt-float-r2" aria-hidden="true">
+            <img src="/testimonios_libro/kit_libro_anotador_taza.jpg" alt="" />
+          </div>
+          <div className="lt-float lt-float-tag lt-float-r3" aria-hidden="true">
+            ARGENTINA · ESPAÑA · USA
           </div>
         </div>
+
+        <h3 className="lt-testimonios-heading">TESTIMONIOS</h3>
 
         {/* Bloque 1: Grilla de Testimonios Reales */}
         <div className="libro-testimonios-grid">
@@ -333,27 +348,6 @@ export default function TestimoniosLibro() {
           </div>
         </div>
 
-        {/* Convocatoria real a lectoras para sumar su propio subrayado o testimonio */}
-        <div className="libro-convocatoria-bar" style={{ marginBottom: "2.4rem" }}>
-          <div className="libro-convocatoria-info">
-            <span className="libro-ig-icon"></span>
-            <div>
-              <strong>¿Ya leíste «Primero Ámate»?</strong>
-              <p>
-                Compartime esa frase que subrayaste o tu testimonio real sobre lo que te dejó el libro para sumarlo a esta sección (con tu nombre o anónimo, como prefieras).
-              </p>
-            </div>
-          </div>
-          <a
-            href="https://wa.me/543794322272?text=Hola%20Romi!%20Ya%20le%C3%AD%20Primero%20%C3%81mate%20y%20quiero%20compartirte%20mi%20testimonio%20o%20la%20frase%20que%20subray%C3%A9%20del%20libro%3A%20"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-gold libro-ig-btn"
-          >
-            <span>Enviar mi testimonio o subrayado</span>
-          </a>
-        </div>
-
         {/* Bloque 4: Sección Separada y Honesta — Fragmentos Completos del Libro para Subrayar */}
         <div className="libro-fragmentos-box" id="fragmentos-primero-amate">
           <div className="libro-subblock-header">
@@ -413,6 +407,28 @@ export default function TestimoniosLibro() {
                 : `Ver los ${fragmentosSubrayables.length} fragmentos completos del libro ↓`}
             </button>
           </div>
+        </div>
+
+        <div style={{ display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+          <a
+            href="https://wa.me/543794322272?text=Hola%20Romi!%20Ya%20le%C3%AD%20Primero%20%C3%81mate%20y%20quiero%20compartirte%20mi%20testimonio%20o%20la%20frase%20que%20subray%C3%A9%20del%20libro%3A%20"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: "inline-block",
+              padding: "0.88rem 2.2rem",
+              borderRadius: "999px",
+              background: "#111111",
+              border: "1.5px solid #D4AF37",
+              color: "#F7E7CE",
+              fontWeight: 800,
+              fontSize: "0.95rem",
+              textDecoration: "none",
+              boxShadow: "0 10px 24px rgba(17, 17, 17, 0.22)",
+            }}
+          >
+            Enviar mi testimonio o subrayado
+          </a>
         </div>
 
         {/* Bloque 3: Reseña de Lectura Completa — Antigravity (IA de Google DeepMind) */}
@@ -485,6 +501,100 @@ export default function TestimoniosLibro() {
           </div>
         </div>
       )}
+
+      <style jsx>{`
+        .lt-showcase {
+          position: relative;
+          width: 100%;
+          max-width: 1220px;
+          margin: 0 auto 2rem;
+          min-height: 360px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          padding: 3rem 1.5rem;
+          background: radial-gradient(circle at center, rgba(212, 175, 55, 0.12) 0%, #faf6f0 68%);
+          border-radius: 28px;
+          overflow: hidden;
+        }
+        .lt-hero-center {
+          position: relative;
+          z-index: 3;
+          max-width: 620px;
+          margin: 0 auto;
+          padding: 1rem 1.5rem;
+        }
+        .lt-kicker {
+          display: block;
+          font-size: 0.8rem;
+          font-weight: 900;
+          letter-spacing: 3px;
+          color: #8a6405;
+          margin-bottom: 0.55rem;
+          text-transform: uppercase;
+        }
+        .lt-h2 {
+          font-family: var(--font-display);
+          font-size: clamp(2rem, 4.2vw, 3rem);
+          font-weight: 900;
+          color: #111827 !important;
+          margin: 0 0 0.9rem;
+          line-height: 1.12;
+        }
+        .lt-lead {
+          max-width: 580px;
+          margin: 0 auto;
+          color: #1e293b;
+          line-height: 1.7;
+          font-size: 1.02rem;
+        }
+        .lt-float {
+          position: absolute;
+          border-radius: 16px;
+          overflow: hidden;
+          background: #ffffff;
+          box-shadow: 0 18px 40px rgba(30, 20, 10, 0.16);
+          border: 2px solid rgba(212, 175, 55, 0.45);
+          z-index: 2;
+        }
+        .lt-float img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          display: block;
+        }
+        .lt-float-l1 { width: 145px; height: 180px; left: 2%; top: 14px; transform: rotate(-8deg); }
+        .lt-float-l2 { width: 130px; height: 160px; left: 13%; bottom: 10px; transform: rotate(6deg); }
+        .lt-float-l3 { left: 15%; top: 22px; transform: rotate(-4deg); }
+        .lt-float-r1 { width: 145px; height: 180px; right: 2%; top: 16px; transform: rotate(7deg); }
+        .lt-float-r2 { width: 135px; height: 160px; right: 13%; bottom: 10px; transform: rotate(-6deg); }
+        .lt-float-r3 { right: 14%; top: 18px; transform: rotate(4deg); }
+        .lt-float-tag {
+          padding: 0.55rem 1rem;
+          border-radius: 12px;
+          background: #fffdf7;
+          color: #111827;
+          font-weight: 800;
+          font-size: 0.78rem;
+          letter-spacing: 1px;
+          text-transform: uppercase;
+        }
+        .lt-testimonios-heading {
+          font-family: var(--font-display);
+          font-size: clamp(1.5rem, 3vw, 2.05rem);
+          font-weight: 900;
+          letter-spacing: 2px;
+          text-transform: uppercase;
+          color: #111827 !important;
+          text-align: center;
+          margin: 1.5rem 0 2rem;
+        }
+        @media (max-width: 1100px) {
+          .lt-float { display: none; }
+          .lt-showcase { min-height: auto; padding: 2.2rem 1rem; }
+        }
+      `}</style>
     </section>
   );
 }

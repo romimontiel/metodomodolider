@@ -253,10 +253,7 @@ export default function Libro({ headingAs = "h2" }) {
             >
               ¿DÓNDE COMPRAR?
             </h2>
-            <h3>¿Dónde adquirir tu E-book Digital (formato ePub) o ejemplar de «Primero Ámate»?</h3>
-            <p>
-              Acá podés comprar y descargar el <strong>libro digital (E-book en formato ePub</strong> para leer en celular, tablet, computadora o eReader) desde Argentina, España y toda Latinoamérica, o pedir tu ejemplar en papel:
-            </p>
+            <h3>Adquirí tu e-book o ePub</h3>
           </div>
 
           <div className="libro-stores-grid" style={{ marginBottom: 0 }}>
