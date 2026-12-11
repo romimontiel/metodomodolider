@@ -107,6 +107,13 @@ const galeriaComunidad = [
     title: "Dedicatoria manuscrita y mate (@gonzaf.03)",
     alt: "Dedicatoria manuscrita de Romina Lorena Montiel en Primero Ámate junto a un mate",
   },
+  {
+    src: "/testimonios_libro/captura_testimonio_gonza.jpg",
+    badge: "Comunidad en Instagram",
+    title: "Frase de «Primero Ámate» compartida en redes (@gonzaf.03)",
+    alt: "Publicación real de lector compartiendo una frase de Primero Ámate en Instagram",
+    contain: true,
+  },
 ];
 
 const fragmentosSubrayables = [
