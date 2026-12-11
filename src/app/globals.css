@@ -192,9 +192,9 @@
             margin: 0 auto;
             width: 100%;
             display: grid;
-            grid-template-columns: 1.15fr 0.85fr;
+            grid-template-columns: 1fr 1.08fr;
             align-items: flex-end;
-            gap: 3.5rem;
+            gap: 2.5rem;
             position: relative;
             z-index: 2;
         }
@@ -507,12 +507,13 @@
             color: #94A3B8;
         }
 
-        /* Columna Derecha: Imagen Romina & Sello Dorado Integrado */
+        /* Columna Derecha: Imagen Romina + Botones Verticales a la derecha */
         .hero-visual-col {
             position: relative;
             display: flex;
-            justify-content: center;
+            justify-content: flex-end;
             align-items: flex-end;
+            gap: 1.4rem;
             height: 100%;
             margin-bottom: 0;
             padding-bottom: 0;
@@ -521,13 +522,50 @@
         .portrait-wrap {
             position: relative;
             width: 100%;
-            max-width: 460px;
+            max-width: 390px;
             z-index: 2;
             display: flex;
             justify-content: center;
             align-items: flex-end;
             margin-bottom: 0;
             padding-bottom: 0;
+        }
+
+        .hero-side-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+            min-width: 245px;
+            flex-shrink: 0;
+            align-self: center;
+            padding-bottom: 2rem;
+            position: relative;
+            z-index: 3;
+        }
+
+        .hero-side-buttons .nav-link-item {
+            width: 100%;
+            justify-content: flex-start;
+            padding: 0.72rem 1rem;
+            font-size: 0.86rem;
+            background: #141822;
+            border: 1.5px solid rgba(212, 175, 55, 0.55);
+            color: #F7E7CE;
+            box-shadow: 0 6px 18px rgba(10, 13, 20, 0.16);
+        }
+
+        .hero-side-buttons .nav-link-biblioteca {
+            background: #1B1E29;
+            border: 1.5px solid #D4AF37;
+            color: #FFF6E5;
+        }
+
+        .hero-side-buttons .nav-link-campus {
+            background: linear-gradient(135deg, #F9D976 0%, #E9B642 50%, #C38B1E 100%);
+            border: 1.5px solid #D4AF37;
+            color: #0E121B;
+            font-weight: 800;
+            box-shadow: 0 6px 18px rgba(212, 175, 55, 0.35);
         }
 
         .portrait-glow {
@@ -1601,7 +1639,15 @@
             }
             .hero-visual-col {
                 order: -1;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
                 margin-bottom: 0.5rem;
+            }
+            .hero-side-buttons {
+                width: 100%;
+                max-width: 340px;
+                padding-bottom: 0;
             }
             .portrait-wrap {
                 max-width: 340px;

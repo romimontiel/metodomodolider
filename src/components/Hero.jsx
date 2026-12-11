@@ -78,11 +78,29 @@ export default function Hero() {
               </div>
           </div>
 
-          {/* Columna Derecha: Retrato de Romina */}
+          {/* Columna Derecha: Retrato de Romina + 5 Botones Verticales a la derecha */}
           <div className="hero-visual-col">
               <div className="portrait-wrap">
                   <div className="portrait-glow"></div>
                   <img src="/romina.png" alt="Romina Lorena Montiel - Creadora de Método Modo Líder" className="portrait-img" />
+              </div>
+
+              <div className="hero-side-buttons">
+                  <Link href="/libroprimeroamate" className="nav-link-item nav-link-servicios">
+                    📖 Libro Primero Ámate
+                  </Link>
+                  <Link href="/servicios" className="nav-link-item nav-link-servicios">
+                    ✨ Productos y Servicios
+                  </Link>
+                  <a href="/miembros_activos.html" className="nav-link-item nav-link-servicios">
+                    👥 Ingresar a la Comunidad
+                  </a>
+                  <Link href="/biblioteca" className="nav-link-item nav-link-biblioteca">
+                    📚 Biblioteca Modo Líder
+                  </Link>
+                  <a href="/campus_modo_lider.html" className="nav-link-item nav-link-campus">
+                    🎓 Curso Desde Cero a Impacto
+                  </a>
               </div>
           </div>
 
