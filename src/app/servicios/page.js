@@ -216,7 +216,7 @@ export default function ServiciosPage() {
             </h2>
           </div>
 
-          <div className="saas-row-2">
+          <div className="saas-row-2" style={{ maxWidth: "680px", margin: "0 auto", gridTemplateColumns: "1fr" }}>
             {/* Tarjeta Mentoría Personalizada 1 a 1 */}
             <div className="saas-card saas-card-dark">
               <span className="saas-badge-gold">Mi Mentoría Personalizada • 1 a 1</span>
@@ -227,20 +227,6 @@ export default function ServiciosPage() {
                 Encuentro privado de 3 horas (con cuestionario de diagnóstico previo) para preguntar lo que necesitás para activar tu mentalidad de negocios, cambiar tus estrategias o potenciar tus productos.
               </p>
               <button onClick={() => setModalActivo("mentoriaPrivada")} className="saas-btn-gold">
-                Saber más →
-              </button>
-            </div>
-
-            {/* Tarjeta Biblioteca Modo Líder & Libros */}
-            <div className="saas-card">
-              <span className="saas-badge">Recursos &amp; Obras Literarias</span>
-              <h3 className="saas-title">
-                Biblioteca Modo Líder &amp; Libros Oficiales
-              </h3>
-              <p className="saas-desc">
-                Recursos de mentalidad y negocios, libro «Primero Ámate» (en librerías y firmado) y nuevo libro «Método Modo Líder®».
-              </p>
-              <button onClick={() => setModalActivo("biblioteca")} className="saas-btn">
                 Saber más →
               </button>
             </div>
