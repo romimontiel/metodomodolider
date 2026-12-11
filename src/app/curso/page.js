@@ -86,7 +86,7 @@ export default function CursoPage() {
     e.preventDefault();
     if (!nombre.trim() || !apellido.trim() || !email.trim()) return;
     setEnviado(true);
-    const msg = `Hola Romina! Quiero RESERVAR MI LUGAR en la Cohorte 2 (12 de abril al 9 de mayo de 2027) del Curso «Emprender de Cero a Impacto y Ventas».\n\nNombre: ${nombre.trim()}\nApellido: ${apellido.trim()}\nEmail: ${email.trim()}\nProfesión / Actividad o Marca: ${profesionMarca.trim() || "No indicado"}\nTipo de negocio: ${tipoNegocio.trim() || "No indicado"}`;
+    const msg = `Hola Romina! Quiero RESERVAR MI LUGAR en el Primer cohorte 2027 (del 12 de abril al 9 de mayo) del Curso «Emprender de Cero a Impacto y Ventas».\n\nNombre: ${nombre.trim()}\nApellido: ${apellido.trim()}\nEmail: ${email.trim()}\nProfesión / Actividad o Marca: ${profesionMarca.trim() || "No indicado"}\nTipo de negocio: ${tipoNegocio.trim() || "No indicado"}`;
     window.open(
       `https://wa.me/543794322272?text=${encodeURIComponent(msg)}`,
       "_blank",
@@ -111,10 +111,16 @@ export default function CursoPage() {
         {/* Hero Principal - Próxima Cohorte 12 de Abril al 9 de Mayo 2027 */}
         <section className="curso-hero">
           <div className="curso-hero-inner">
-            <span className="curso-hero-kicker">PRIMERA COHORTE 2027 · DEL 12 DE ABRIL AL 9 DE MAYO</span>
+            <span className="curso-hero-kicker">PRIMER COHORTE 2027 · DEL 12 DE ABRIL AL 9 DE MAYO</span>
             <h1 className="curso-h1" style={{ marginBottom: "0.35rem" }}>Emprender de Cero a Impacto y Ventas</h1>
-            <p style={{ fontSize: "1.08rem", fontWeight: 700, color: "#F9D976", margin: "0 0 1.2rem" }}>
-              (Primera cohorte 2027 · del 12 de abril al 9 de mayo)
+            <p style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", fontSize: "1.08rem", fontWeight: 700, color: "#F9D976", margin: "0 0 1.2rem" }}>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>Primer cohorte 2027 · del 12 de abril al 9 de mayo</span>
             </p>
             <p className="curso-hero-lead">
               Construí tu negocio desde cero: que nazca de tu propósito, que te represente y que además genere ingresos que sostengan tu vida. No vamos a romantizar el emprender: tu negocio tiene que nutrir el alma, pero también tiene que pagar las cuentas.
@@ -156,7 +162,7 @@ export default function CursoPage() {
                 </button>
               </div>
               <p className="curso-hero-meta">
-                Primera cohorte 2027: <strong>del 12 de abril al 9 de mayo</strong> · Cupos limitados
+                Primer cohorte 2027: <strong>del 12 de abril al 9 de mayo</strong> · Cupos limitados
               </p>
             </div>
           </div>
@@ -166,12 +172,12 @@ export default function CursoPage() {
         <section className="curso-section" id="reservar-lugar">
           <div className="curso-container">
             <div className="curso-waitlist-box">
-              <span className="curso-waitlist-kicker">COHORTE 12 DE ABRIL AL 9 DE MAYO 2027</span>
+              <span className="curso-waitlist-kicker">PRIMER COHORTE 2027 · DEL 12 DE ABRIL AL 9 DE MAYO</span>
               <h2 className="curso-waitlist-title">
                 Reservar mi lugar
               </h2>
               <p className="curso-waitlist-desc">
-                Completá tus datos para reservar tu lugar en la Cohorte del 12 de abril al 9 de mayo de 2027 y recibir prioridad de inscripción.
+                Completá tus datos para reservar tu lugar en el Primer cohorte 2027 del 12 de abril al 9 de mayo y recibir prioridad de inscripción.
               </p>
 
               <form onSubmit={handleSubmit} className="curso-form">
@@ -236,7 +242,7 @@ export default function CursoPage() {
 
                 {enviado && (
                   <p className="curso-form-ok">
-                    ¡Listo, {nombre}! Se abrió WhatsApp con tus datos precargados para confirmar tu reserva en la Cohorte del 12 de abril al 9 de mayo de 2027.
+                    ¡Listo, {nombre}! Se abrió WhatsApp con tus datos precargados para confirmar tu reserva en el Primer cohorte 2027 del 12 de abril al 9 de mayo.
                   </p>
                 )}
               </form>
