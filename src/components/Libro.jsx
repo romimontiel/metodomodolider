@@ -1,5 +1,10 @@
+"use client";
+
+import { useState } from "react";
+
 export default function Libro({ headingAs = "h2" }) {
   const HeadingTag = headingAs;
+  const [mostrarResena, setMostrarResena] = useState(false);
   const bookstores = [
     {
       country: "Argentina • Editorial Oficial",
@@ -98,112 +103,138 @@ export default function Libro({ headingAs = "h2" }) {
           </p>
         </div>
 
-        {/* Grilla Principal: Foto Completa a la Izquierda | Sinopsis Oficial a la Derecha */}
-        <div className="libro-main-grid" style={{ alignItems: "stretch", marginBottom: "2.2rem" }}>
-          
-          {/* Columna Izquierda: Foto Completa de Romina */}
-          <div className="libro-cover-col">
-            <div style={{
-              background: "#FFFFFF",
-              border: "1.5px solid #E5D9C3",
-              borderTop: "3.5px solid #D4AF37",
-              borderRadius: "24px",
-              padding: "1rem",
-              boxShadow: "0 15px 35px rgba(60, 40, 20, 0.07)",
-              height: "100%",
-              display: "flex",
-              alignItems: "center"
-            }}>
-              <img
-                src="/romina_autora_libro.jpg"
-                alt="Lic. Romina Lorena Montiel - Autora de Primero Ámate"
+        {/* Foto principal con frase y botón para desplegar la reseña del libro */}
+        <div
+          style={{
+            maxWidth: "540px",
+            margin: "0 auto 2.2rem auto",
+            background: "#FFFFFF",
+            border: "1.5px solid #E5D9C3",
+            borderTop: "3.5px solid #D4AF37",
+            borderRadius: "24px",
+            padding: "1rem",
+            boxShadow: "0 15px 35px rgba(60, 40, 20, 0.07)",
+          }}
+        >
+          <div style={{ position: "relative", borderRadius: "16px", overflow: "hidden" }}>
+            <img
+              src="/romina_autora_libro.jpg"
+              alt="Lic. Romina Lorena Montiel - Autora de Primero Ámate"
+              style={{
+                width: "100%",
+                height: "auto",
+                objectFit: "contain",
+                display: "block",
+              }}
+            />
+            <div
+              style={{
+                position: "absolute",
+                inset: "auto 0 0 0",
+                padding: "4.5rem 1.4rem 1.5rem",
+                background:
+                  "linear-gradient(to top, rgba(15, 23, 42, 0.92) 0%, rgba(15, 23, 42, 0.68) 62%, rgba(15, 23, 42, 0) 100%)",
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                textAlign: "center",
+                gap: "1rem",
+              }}
+            >
+              <h3
                 style={{
-                  width: "100%",
-                  height: "auto",
-                  objectFit: "contain",
-                  borderRadius: "16px",
-                  display: "block"
+                  fontFamily: "var(--font-display)",
+                  fontSize: "clamp(1.18rem, 2.4vw, 1.5rem)",
+                  color: "#FFFFFF",
+                  fontWeight: 700,
+                  lineHeight: 1.32,
+                  margin: 0,
+                  textShadow: "0 2px 10px rgba(0, 0, 0, 0.55)",
                 }}
-              />
-            </div>
-          </div>
-
-          {/* Columna Derecha: Sinopsis Oficial */}
-          <div className="libro-content-col" style={{ display: "flex", flexDirection: "column", justifyContent: "center" }}>
-            <div className="libro-synopsis-badge">
-              SINOPSIS OFICIAL DE LA OBRA
-            </div>
-
-            <h3 className="libro-question-lead">
-              «¿Te has detenido a pensar en ti? ¿Cuán valiosa te sientes?»
-            </h3>
-
-            <div className="libro-synopsis-text">
-              <p>
-                A través de una combinación única de <strong>neurociencia, psicología, coaching, narración de historias y técnicas prácticas de autoconocimiento</strong>, este libro brinda una guía paso a paso para ayudarte a descubrir tu verdadero valor personal, reconectar contigo mismo y encender la chispa del amor propio que reside en ti.
-              </p>
-              <p>
-                La obra explora, con sensibilidad y claridad, los obstáculos más comunes que afectan nuestra autoestima: <strong>el perfeccionismo, la rumiación mental, los bloqueos emocionales, la ansiedad, el trauma, las heridas emocionales, la dependencia emocional y el estrés</strong>, entre otros.
-              </p>
-              <p style={{ marginBottom: 0 }}>
-                <em>Primero ámate</em> ofrece herramientas respaldadas por la ciencia, como ejercicios de autoconocimiento, formas de autocuidado, técnicas de respiración consciente, prácticas de atención plena y meditación. Herramientas que te ayudarán a comprender y gestionar las situaciones difíciles que puedas estar atravesando.
-              </p>
-            </div>
-          </div>
-
-        </div>
-
-        {/* Debajo de la foto y la descripción: Los 4 Pilares en UNA SOLA FILA */}
-        <div className="libro-pillars-box" style={{ marginBottom: "1.8rem" }}>
-          <h4 className="libro-pillars-title" style={{ textAlign: "center", marginBottom: "1.1rem" }}>
-            Los 4 Pilares que recorre «Primero Ámate»:
-          </h4>
-          <div style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
-            gap: "1rem"
-          }}>
-            <div className="libro-pillar-chip" style={{ justifyContent: "center" }}>
-              <span className="chip-num">01</span>
-              <span>Abrazar tu Autoestima</span>
-            </div>
-            <div className="libro-pillar-chip" style={{ justifyContent: "center" }}>
-              <span className="chip-num">02</span>
-              <span>Alcanzar tu Paz Mental</span>
-            </div>
-            <div className="libro-pillar-chip" style={{ justifyContent: "center" }}>
-              <span className="chip-num">03</span>
-              <span>Equilibrar tus Emociones</span>
-            </div>
-            <div className="libro-pillar-chip" style={{ justifyContent: "center" }}>
-              <span className="chip-num">04</span>
-              <span>Crear Abundancia</span>
+              >
+                «¿Te has detenido a pensar en ti? ¿Cuán valiosa te sientes?»
+              </h3>
+              <button
+                type="button"
+                aria-expanded={mostrarResena}
+                onClick={() => setMostrarResena((prev) => !prev)}
+                style={{
+                  padding: "0.85rem 2rem",
+                  borderRadius: "999px",
+                  background: "#111111",
+                  border: "1.5px solid #D4AF37",
+                  color: "#F7E7CE",
+                  fontWeight: 800,
+                  fontSize: "0.95rem",
+                  cursor: "pointer",
+                  boxShadow: "0 10px 24px rgba(0, 0, 0, 0.35)",
+                }}
+              >
+                {mostrarResena ? "Ocultar reseña del libro" : "Leer reseña del libro"}
+              </button>
             </div>
           </div>
         </div>
 
-        {/* Debajo en UNA SOLA FILA: Feria del Libro de Corrientes 2025 y Feria de Buenos Aires 2026 */}
-        <div style={{
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-          gap: "1.4rem",
-          marginBottom: "3.5rem"
-        }}>
-          <div className="libro-milestone-item">
-            <span className="libro-milestone-icon"></span>
-            <div>
-              <strong>Feria del Libro de Corrientes Capital junto a SADE (2025)</strong>
-              <p>Presentación y firma de ejemplares junto a la Sociedad Argentina de Escritores (SADE Corrientes).</p>
+        {/* Contenido desplegable detrás del botón: Sinopsis y Los 4 Pilares */}
+        {mostrarResena && (
+          <>
+            <div
+              className="libro-content-col"
+              style={{
+                maxWidth: "860px",
+                margin: "0 auto 2rem auto",
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "center",
+              }}
+            >
+              <div className="libro-synopsis-badge">
+                SINOPSIS OFICIAL DE LA OBRA
+              </div>
+
+              <div className="libro-synopsis-text">
+                <p>
+                  A través de una combinación única de <strong>neurociencia, psicología, coaching, narración de historias y técnicas prácticas de autoconocimiento</strong>, este libro brinda una guía paso a paso para ayudarte a descubrir tu verdadero valor personal, reconectar contigo mismo y encender la chispa del amor propio que reside en ti.
+                </p>
+                <p>
+                  La obra explora, con sensibilidad y claridad, los obstáculos más comunes que afectan nuestra autoestima: <strong>el perfeccionismo, la rumiación mental, los bloqueos emocionales, la ansiedad, el trauma, las heridas emocionales, la dependencia emocional y el estrés</strong>, entre otros.
+                </p>
+                <p style={{ marginBottom: 0 }}>
+                  <em>Primero ámate</em> ofrece herramientas respaldadas por la ciencia, como ejercicios de autoconocimiento, formas de autocuidado, técnicas de respiración consciente, prácticas de atención plena y meditación. Herramientas que te ayudarán a comprender y gestionar las situaciones difíciles que puedas estar atravesando.
+                </p>
+              </div>
             </div>
-          </div>
-          <div className="libro-milestone-item">
-            <span className="libro-milestone-icon"></span>
-            <div>
-              <strong>Feria Internacional del Libro de Buenos Aires (2026)</strong>
-              <p>Obra presente con exhibición y venta de ejemplares en el Stand de Tinta Libre Ediciones.</p>
+
+            <div className="libro-pillars-box" style={{ marginBottom: "2.8rem" }}>
+              <h4 className="libro-pillars-title" style={{ textAlign: "center", marginBottom: "1.1rem" }}>
+                Los 4 Pilares que recorre «Primero Ámate»:
+              </h4>
+              <div style={{
+                display: "grid",
+                gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+                gap: "1rem"
+              }}>
+                <div className="libro-pillar-chip" style={{ justifyContent: "center" }}>
+                  <span className="chip-num">01</span>
+                  <span>Abrazar tu Autoestima</span>
+                </div>
+                <div className="libro-pillar-chip" style={{ justifyContent: "center" }}>
+                  <span className="chip-num">02</span>
+                  <span>Alcanzar tu Paz Mental</span>
+                </div>
+                <div className="libro-pillar-chip" style={{ justifyContent: "center" }}>
+                  <span className="chip-num">03</span>
+                  <span>Equilibrar tus Emociones</span>
+                </div>
+                <div className="libro-pillar-chip" style={{ justifyContent: "center" }}>
+                  <span className="chip-num">04</span>
+                  <span>Crear Abundancia</span>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
+          </>
+        )}
 
         {/* Vidriera de Librerías y Plataformas Internacionales */}
         <div className="libro-stores-box" id="comprar-libro" style={{ marginBottom: "3.5rem" }}>
