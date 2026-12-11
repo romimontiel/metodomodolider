@@ -29,7 +29,7 @@ export default function Navbar() {
             <Link href="/biblioteca" className="nav-link-item nav-link-biblioteca">
               Biblioteca Modo Líder
             </Link>
-            <Link href="/libroprimeroamate" className="nav-link-item nav-link-libro">
+            <Link href="/libroprimeroamate" className="nav-link-item nav-link-curso">
               Mi Libro Primero Ámate
             </Link>
           </>

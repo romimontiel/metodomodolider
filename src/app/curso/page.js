@@ -137,10 +137,36 @@ export default function CursoPage() {
             </p>
 
             <div className="curso-pills">
-              <span>4 coachings grupales en vivo</span>
-              <span>8 workbooks para pensar en tu negocio</span>
-              <span>8 horas de videos pregrabados para entenderlo todo</span>
-              <span>1 bonus a elección</span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6405" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+                4 coachings grupales en vivo
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6405" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+                8 workbooks para pensar en tu negocio
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6405" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                </svg>
+                8 horas de videos pregrabados para entenderlo todo
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6405" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+                1 bonus a elección
+              </span>
             </div>
 
             <div className="curso-hero-summary">
@@ -215,6 +241,27 @@ export default function CursoPage() {
             </div>
           </section>
         )}
+
+        {/* Incluido sin cargo - ANTES del formulario de reserva */}
+        <section className="curso-section" style={{ paddingBottom: "1rem" }}>
+          <div className="curso-container">
+            <h2 className="curso-h2">Incluido sin cargo</h2>
+            <div className="curso-grid-3">
+              <div className="curso-card">
+                <h3>Podcasts de mentalidad</h3>
+                <p>Audios para reprogramar tu mente y superar bloqueos.</p>
+              </div>
+              <div className="curso-card">
+                <h3>Profesionales invitadas</h3>
+                <p>Masterclasses con otras miradas y herramientas.</p>
+              </div>
+              <div className="curso-card">
+                <h3>Certificado oficial</h3>
+                <p>De Método Modo Líder®, al completar el recorrido.</p>
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* Formulario Reservar mi lugar SIEMPRE A LA VISTA */}
         <section className="curso-section" id="reservar-lugar">
@@ -295,61 +342,13 @@ export default function CursoPage() {
                 )}
               </form>
             </div>
-
-            <div style={{ textAlign: "center", marginTop: "1.8rem" }}>
-              <button
-                type="button"
-                className="curso-btn-primary"
-                aria-expanded={mostrarInfo}
-                onClick={() => setMostrarInfo((prev) => !prev)}
-              >
-                {mostrarInfo ? "Ocultar descripción completa del curso" : "Saber más sobre el curso"}
-              </button>
-            </div>
           </div>
         </section>
 
         {/* Toda la descripción del curso detrás del botón Saber más */}
         {mostrarInfo && (
           <>
-            {/* Cómo funciona + Incluido sin cargo */}
-        <section className="curso-section">
-          <div className="curso-container">
-            <h2 className="curso-h2">Cómo funciona</h2>
-            <div className="curso-grid-2">
-              <div className="curso-card">
-                <h3>8 clases en video</h3>
-                <p>
-                  Dos por semana, pregrabadas. Las ves cuando quieras desde tu aula virtual, a tu ritmo. Cada clase trae su workbook interactivo e imprimible para llevarla a la acción en tu negocio.
-                </p>
-              </div>
-              <div className="curso-card">
-                <h3>4 coachings grupales en vivo</h3>
-                <p>
-                  Una hora por semana en vivo por Zoom. Es tu espacio para hacer preguntas sobre tu negocio. Son exclusivos para quienes participan y no se graban.
-                </p>
-              </div>
-            </div>
-
-            <h2 className="curso-h2" style={{ marginTop: "3rem" }}>Incluido sin cargo</h2>
-            <div className="curso-grid-3">
-              <div className="curso-card">
-                <h3>Podcasts de mentalidad</h3>
-                <p>Audios para reprogramar tu mente y superar bloqueos.</p>
-              </div>
-              <div className="curso-card">
-                <h3>Profesionales invitadas</h3>
-                <p>Masterclasses con otras miradas y herramientas.</p>
-              </div>
-              <div className="curso-card">
-                <h3>Certificado oficial</h3>
-                <p>De Método Modo Líder®, al completar el recorrido.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Bloque Método Modo Líder */}
+            {/* Bloque Método Modo Líder */}
         <section className="curso-metodo-band">
           <div className="curso-container" style={{ textAlign: "center" }}>
             <h2 className="curso-metodo-title">Método Modo Líder®</h2>
@@ -428,7 +427,7 @@ export default function CursoPage() {
         .curso-h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 900; line-height: 1.1; margin: 0 0 1.2rem; color: #ffffff !important; }
         .curso-hero-lead { font-size: 1.08rem; line-height: 1.72; color: #e2e8f0; max-width: 720px; margin: 0 0 1.6rem; }
         .curso-pills { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.5rem; }
-        .curso-pills span { padding: 0.45rem 1.05rem; border-radius: 999px; border: 1px solid rgba(212, 175, 55, 0.65); color: #f7e7ce; font-size: 0.86rem; font-weight: 700; }
+        .curso-pills span { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 1.05rem; border-radius: 999px; background: #ffffff; border: 1.5px solid #d4af37; color: #111827; font-size: 0.85rem; font-weight: 700; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18); }
         .curso-hero-summary { background: transparent; border: none; border-radius: 0; padding: 0; margin-bottom: 1.8rem; max-width: 780px; }
         .curso-hero-summary-title { font-size: 0.88rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #f9d976; margin: 0 0 0.6rem; }
         .curso-hero-benefits { list-style: none; padding: 0; margin: 0 0 0.85rem; display: flex; flex-direction: column; gap: 0.42rem; font-size: 0.88rem; line-height: 1.5; color: #e2e8f0; }
