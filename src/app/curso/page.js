@@ -74,6 +74,7 @@ const faqs = [
 
 export default function CursoPage() {
   const [mostrarInfo, setMostrarInfo] = useState(false);
+  const [mostrarTestimonios, setMostrarTestimonios] = useState(false);
   const [faqAbierta, setFaqAbierta] = useState(0);
   const [nombre, setNombre] = useState("");
   const [apellido, setApellido] = useState("");
@@ -102,9 +103,13 @@ export default function CursoPage() {
         <section className="curso-cohorte-bar">
           <div className="curso-cohorte-inner">
             <span className="curso-cohorte-tag">COHORTE 1 · 2026 FINALIZADA EL 10 DE DICIEMBRE DE 2026</span>
-            <Link href="/#testimonios-servicios" className="curso-cohorte-link">
-              Ver testimonios del curso →
-            </Link>
+            <button
+              type="button"
+              className="curso-cohorte-link-btn"
+              onClick={() => setMostrarTestimonios((prev) => !prev)}
+            >
+              {mostrarTestimonios ? "Ocultar testimonios" : "Ver testimonios del curso ↓"}
+            </button>
           </div>
         </section>
 
@@ -162,9 +167,14 @@ export default function CursoPage() {
                 >
                   {mostrarInfo ? "Ocultar información del curso" : "Saber más"}
                 </button>
-                <a href="/#testimonios-servicios" className="curso-btn-primary">
-                  Ver testimonios Cohorte 2026
-                </a>
+                <button
+                  type="button"
+                  className="curso-btn-primary"
+                  aria-expanded={mostrarTestimonios}
+                  onClick={() => setMostrarTestimonios((prev) => !prev)}
+                >
+                  {mostrarTestimonios ? "Ocultar testimonios Cohorte 2026" : "Ver testimonios Cohorte 2026"}
+                </button>
               </div>
               <p className="curso-hero-meta">
                 Primer cohorte 2027: <strong>del 12 de abril al 9 de mayo</strong> · Cupos limitados
@@ -172,6 +182,39 @@ export default function CursoPage() {
             </div>
           </div>
         </section>
+
+        {/* Testimonios Cohorte 2026 desplegables SIN salir de la página */}
+        {mostrarTestimonios && (
+          <section className="curso-section curso-section-alt" id="testimonios-cohorte-2026">
+            <div className="curso-container">
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.75rem", marginBottom: "1.4rem" }}>
+                <h2 className="curso-h2" style={{ margin: 0 }}>Testimonios · Cohorte 2026</h2>
+                <button
+                  type="button"
+                  className="curso-btn-secondary"
+                  style={{ padding: "0.55rem 1.2rem", fontSize: "0.85rem" }}
+                  onClick={() => setMostrarTestimonios(false)}
+                >
+                  Cerrar testimonios
+                </button>
+              </div>
+              <div className="curso-grid-3">
+                {testimoniosCurso.map((t, i) => (
+                  <article key={i} className="curso-testimonio">
+                    <p className="curso-testimonio-quote">“{t.quote}”</p>
+                    <strong>{t.author}</strong>
+                    <span>{t.meta}</span>
+                  </article>
+                ))}
+              </div>
+              <div style={{ textAlign: "center", marginTop: "1.8rem" }}>
+                <a href="#reservar-lugar" className="curso-btn-primary">
+                  Reservar mi lugar en el Primer cohorte 2027
+                </a>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* Formulario Reservar mi lugar SIEMPRE A LA VISTA */}
         <section className="curso-section" id="reservar-lugar">
@@ -376,6 +419,8 @@ export default function CursoPage() {
         .curso-cohorte-tag { font-size: 0.78rem; font-weight: 800; letter-spacing: 1.6px; color: #f7e7ce; }
         .curso-cohorte-bar :global(.curso-cohorte-link) { font-size: 0.84rem; font-weight: 800; color: #d4af37; text-decoration: none; }
         .curso-cohorte-bar :global(.curso-cohorte-link:hover) { text-decoration: underline; }
+        .curso-cohorte-link-btn { background: transparent; border: none; padding: 0; font-family: inherit; font-size: 0.84rem; font-weight: 800; color: #d4af37; cursor: pointer; }
+        .curso-cohorte-link-btn:hover { text-decoration: underline; }
 
         .curso-hero { background: linear-gradient(135deg, #161a25 0%, #0e121b 100%); color: #ffffff; padding: clamp(3.2rem, 6vw, 5rem) 1.5rem; border-bottom: 3px solid #d4af37; }
         .curso-hero-inner { max-width: 900px; margin: 0 auto; }
