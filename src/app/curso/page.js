@@ -379,7 +379,7 @@ export default function CursoPage() {
         .curso-hero-lead { font-size: 1.08rem; line-height: 1.72; color: #e2e8f0; max-width: 720px; margin: 0 0 1.6rem; }
         .curso-pills { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.5rem; }
         .curso-pills span { padding: 0.45rem 1.05rem; border-radius: 999px; border: 1px solid rgba(212, 175, 55, 0.65); color: #f7e7ce; font-size: 0.86rem; font-weight: 700; }
-        .curso-hero-summary { background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 16px; padding: 1.15rem 1.35rem; margin-bottom: 1.8rem; max-width: 780px; }
+        .curso-hero-summary { background: transparent; border: none; border-radius: 0; padding: 0; margin-bottom: 1.8rem; max-width: 780px; }
         .curso-hero-summary-title { font-size: 0.88rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #f9d976; margin: 0 0 0.6rem; }
         .curso-hero-benefits { list-style: none; padding: 0; margin: 0 0 0.85rem; display: flex; flex-direction: column; gap: 0.42rem; font-size: 0.88rem; line-height: 1.5; color: #e2e8f0; }
         .curso-hero-benefits li strong { color: #ffffff; }
