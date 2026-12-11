@@ -6,7 +6,7 @@ import Link from "next/link";
 const categorias = [
   {
     id: "curso",
-    label: "Curso Emprender desde Cero",
+    label: "Testimonios Curso Emprender desde Cero",
     eyebrow: "ALUMNAS DEL CURSO • EMPRENDER DE CERO A IMPACTO Y VENTAS",
     subtitle:
       "Emprendedoras que pasaron del caos mental y la improvisación a tener claridad de negocio, propuesta de valor y plan de acción.",
@@ -120,7 +120,7 @@ const categorias = [
   },
   {
     id: "talleres",
-    label: "Talleres Neuroeducativos & Mindfulness",
+    label: "Testimonios Talleres Neuroeducativos & Mindfulness",
     eyebrow: "TALLERES NEUROEDUCATIVOS • EDUCACIÓN EMOCIONAL Y MINDFULNESS",
     subtitle:
       "Más de 6 años de talleres vivenciales y programas grupales combinando neurociencia, gestión emocional, respiración consciente y meditación.",
@@ -192,7 +192,7 @@ const categorias = [
   },
   {
     id: "sesiones",
-    label: "Consultorio & Sesiones 1 a 1",
+    label: "Testimonios Consultorio & Sesiones 1 a 1",
     eyebrow: "ACOMPAÑAMIENTO PERSONALIZADO • CONSULTORIO, HIT MENTAL Y COACHING 1 A 1",
     subtitle:
       "Procesos privados y confidenciales para destrabar bloqueos profundos, transformar hábitos y recuperar claridad personal y profesional.",
@@ -328,7 +328,7 @@ export default function TestimoniosServicios() {
             lineHeight: 1.2,
           }}
         >
-          Lo que opinan mis clientes
+          Lo que opinan mis clientes &ldquo;Testimonios&rdquo;
         </h2>
         <p style={{ color: "#4A3B32", fontSize: "1.02rem", lineHeight: 1.65, margin: 0 }}>
           Elegí una categoría para leer devoluciones reales de quienes pasaron por mis cursos de negocios, talleres de neuropsicoeducación y sesiones 1 a 1.
