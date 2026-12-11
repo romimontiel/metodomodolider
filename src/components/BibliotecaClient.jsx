@@ -72,50 +72,57 @@ export default function BibliotecaClient() {
           </div>
         </section>
 
-        <section id="la-mente-que-construye-resultados" className="bib-wrap">
-          <article className="bib-card">
-            <div className="bib-topbar">PRODUCTO 01 · YA DISPONIBLE</div>
+        <section id="la-mente-que-construye-resultados">
+          <div className="bib-hero-banner">
+            <img
+              src="/banner_inicio_cuaderno_mente.jpg"
+              alt="Cuaderno de Entrenamiento: La Mente que Construye Resultados"
+              className="bib-hero-banner-img"
+            />
+          </div>
 
-            <div className="bib-grid">
-              <div className="bib-media">
-                <div className="bib-cover-wrap">
-                  <img
-                    src="/portada_workbook_la_mente_que_construye_resultados.jpg"
-                    alt="Portada del cuaderno La Mente que Construye Resultados"
-                    className="bib-cover"
-                  />
-                </div>
-                <div className="bib-specs">8 módulos · 30 páginas A4 · PDF imprimible + versión interactiva</div>
-                <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy">
-                  Quiero mi cuaderno ahora
-                </a>
-              </div>
+          <div className="bib-body bib-body-single">
+            <div className="bib-top-cta">
+              <div className="bib-specs">8 módulos · 30 páginas A4 · PDF imprimible + versión interactiva</div>
+              <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-center">
+                Quiero mi cuaderno ahora
+              </a>
+            </div>
 
-              <div className="bib-body">
-                <h2 className="bib-hook">
-                  ¿Hace cuánto que deseás orden, dejar de compararte, salir de las creencias que
-                  bloquean que puedas cobrar acorde a lo que das?
-                </h2>
-                <p>
-                  Dejar de frenarte por miedo y lograr expandir tus ventas o avanzar en tu negocio
-                  comienza por entrenarte en alcanzar la mentalidad que hace que lo logres.
-                </p>
-                <p className="bib-strong">
-                  Tenés el talento, las ganas y el negocio. Lo que te frena no es la falta de
-                  capacidad: es tu mentalidad.
-                </p>
-                <ul className="bib-pains">
-                  {dolores.map((d, i) => (
-                    <li key={i}>{d}</li>
-                  ))}
-                </ul>
-                <p>
-                  <strong>«La Mente que Construye Resultados»</strong> es un cuaderno de
-                  entrenamiento paso a paso para ordenar tu mente, tu energía, tu propuesta de valor,
-                  tus creencias, tus prioridades y tus precios a favor de tu vida y tu negocio.
-                </p>
+            <h2 className="bib-hook">
+              ¿Hace cuánto que deseás orden, dejar de compararte, salir de las creencias que
+              bloquean que puedas cobrar acorde a lo que das?
+            </h2>
+            <p>
+              Dejar de frenarte por miedo y lograr expandir tus ventas o avanzar en tu negocio
+              comienza por entrenarte en alcanzar la mentalidad que hace que lo logres.
+            </p>
+            <p className="bib-strong">
+              Tenés el talento, las ganas y el negocio. Lo que te frena no es la falta de
+              capacidad: es tu mentalidad.
+            </p>
+            <ul className="bib-pains">
+              {dolores.map((d, i) => (
+                <li key={i}>{d}</li>
+              ))}
+            </ul>
+            <p>
+              <strong>«La Mente que Construye Resultados»</strong> es un cuaderno de
+              entrenamiento paso a paso para ordenar tu mente, tu energía, tu propuesta de valor,
+              tus creencias, tus prioridades y tus precios a favor de tu vida y tu negocio.
+            </p>
+          </div>
 
-                <h3 className="bib-h3">Con este cuaderno:</h3>
+          <div className="bib-full-banner">
+            <img
+              src="/portada_workbook_la_mente_que_construye_resultados.jpg"
+              alt="Cuando ordenás tu mente y tu energía, tu negocio deja de sobrevivir y empieza a facturar"
+              className="bib-full-banner-img"
+            />
+          </div>
+
+          <div className="bib-body bib-body-single">
+            <h3 className="bib-h3">Con este cuaderno:</h3>
                 <ul className="bib-checks">
                   {logros.map((l, i) => (
                     <li key={i}>
@@ -153,12 +160,10 @@ export default function BibliotecaClient() {
                   </p>
                 </div>
 
-                <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-inline">
-                  Quiero mi cuaderno ahora
-                </a>
-              </div>
-            </div>
-          </article>
+            <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-inline">
+              Quiero mi cuaderno ahora
+            </a>
+          </div>
         </section>
       </main>
 
@@ -188,7 +193,7 @@ export default function BibliotecaClient() {
           margin: 0 auto;
           padding: 1rem 1.5rem;
         }
-        .bib-header :global(.bib-back) { display: inline-block; color: #111827; text-decoration: none; font-size: 0.86rem; font-weight: 700; background: #fff; padding: 0.42rem 1.05rem; border-radius: 50px; border: 1.5px solid #8a623c; margin-bottom: 1.1rem; }
+        .bib-header :global(.bib-back) { display: inline-block; color: #111827; text-decoration: none; font-size: 0.86rem; font-weight: 700; background: #fff; padding: 0.42rem 1.05rem; border-radius: 50px; border: 1.5px solid #d4af37; margin-bottom: 1.1rem; }
         .bib-kicker { display: block; font-size: 0.8rem; font-weight: 900; letter-spacing: 3px; color: #8a6405; margin-bottom: 0.55rem; }
         .bib-h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 4.8vw, 3.3rem); font-weight: 900; color: #111827 !important; margin: 0 0 0.9rem; line-height: 1.12; }
         .bib-lead { max-width: 580px; margin: 0 auto 1.6rem; color: #1e293b; line-height: 1.7; font-size: 1.04rem; }
@@ -198,17 +203,17 @@ export default function BibliotecaClient() {
           justify-content: center;
           padding: 0.88rem 2.1rem;
           border-radius: 999px;
-          background: linear-gradient(135deg, #c8a27a 0%, #b08458 100%);
-          border: 1.5px solid #8a623c;
-          color: #111111;
+          background: #111111;
+          border: 1.5px solid #d4af37;
+          color: #f7e7ce;
           font-weight: 800;
           font-size: 0.96rem;
           letter-spacing: 0.4px;
           text-decoration: none;
-          box-shadow: 0 10px 24px rgba(138, 98, 60, 0.28);
+          box-shadow: 0 10px 24px rgba(17, 17, 17, 0.22);
           transition: transform 0.2s ease, filter 0.2s ease;
         }
-        .bib-enter-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+        .bib-enter-btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
 
         .bib-float {
           position: absolute;
@@ -237,16 +242,37 @@ export default function BibliotecaClient() {
           text-transform: uppercase;
         }
 
-        .bib-wrap { max-width: 1140px; margin: 2.6rem auto 0; padding: 0 1.25rem; }
-        .bib-card { background: #fff; border: 2px solid #d4af37; border-radius: 22px; overflow: hidden; box-shadow: 0 20px 50px rgba(60, 40, 20, 0.1); }
-        .bib-topbar { background: #161a25; color: #f9d976; font-weight: 900; letter-spacing: 2px; font-size: 0.8rem; padding: 0.85rem 1.75rem; border-bottom: 2px solid #d4af37; }
-        .bib-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2rem; padding: clamp(1.4rem, 3.4vw, 2.4rem); align-items: stretch; }
-        .bib-media { display: flex; flex-direction: column; height: 100%; gap: 1rem; }
-        .bib-cover-wrap { flex: 1; background: #f2f2f2; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 1.5rem; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14); overflow: hidden; }
-        .bib-cover { width: 100%; height: auto; max-height: 100%; object-fit: contain; border-radius: 8px; }
-        .bib-specs { text-align: center; font-size: 0.8rem; font-weight: 700; color: #4a3528; }
-        .bib-buy { display: block; text-align: center; padding: 0.95rem 1.1rem; border-radius: 12px; background: linear-gradient(135deg, #f9d976 0%, #e9b642 50%, #c38b1e 100%); color: #0e121b; font-weight: 900; text-decoration: none; box-shadow: 0 8px 22px rgba(212, 175, 55, 0.35); }
-        .bib-buy-inline { margin: 1.4rem 0; max-width: 360px; }
+        .bib-hero-banner {
+          width: 100%;
+          padding: 0;
+          margin: 0;
+          overflow: hidden;
+          background: #faf6f0;
+        }
+        .bib-hero-banner-img {
+          width: 100%;
+          height: auto;
+          display: block;
+        }
+        .bib-full-banner {
+          width: 100%;
+          background: #efefef;
+          padding: 1.2rem 0;
+          margin: 1rem 0;
+        }
+        .bib-full-banner-img {
+          width: 100%;
+          max-width: 1200px;
+          height: auto;
+          display: block;
+          margin: 0 auto;
+        }
+        .bib-body-single { max-width: 820px; margin: 0 auto; padding: clamp(2rem, 4vw, 3.2rem) 1.5rem; }
+        .bib-top-cta { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; padding-bottom: 1.8rem; margin-bottom: 1.8rem; border-bottom: 1.5px solid #eae3d2; }
+        .bib-specs { text-align: center; font-size: 0.86rem; font-weight: 700; color: #4a3528; }
+        .bib-buy { display: inline-block; text-align: center; padding: 0.95rem 2.2rem; border-radius: 12px; background: linear-gradient(135deg, #f9d976 0%, #e9b642 50%, #c38b1e 100%); color: #0e121b; font-weight: 900; text-decoration: none; box-shadow: 0 8px 22px rgba(212, 175, 55, 0.35); }
+        .bib-buy-center { min-width: 280px; }
+        .bib-buy-inline { margin: 1.4rem 0 0; max-width: 360px; width: 100%; }
         .bib-body p { font-size: 1rem; line-height: 1.72; color: #334155; margin: 0 0 0.9rem; text-align: justify; }
         .bib-hook { font-family: var(--font-display); font-size: clamp(1.4rem, 2.6vw, 1.85rem); line-height: 1.3; color: #0f172a !important; margin: 0 0 1rem; }
         .bib-body .bib-strong { font-weight: 800; color: #0f172a; }

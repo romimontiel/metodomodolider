@@ -553,14 +553,19 @@
             box-shadow: 0 6px 18px rgba(138, 98, 60, 0.16);
         }
 
-        /* 1 y 4: Marrón contorno dorado */
+        /* 1 y 4: Negro contorno oro */
         .hero-side-buttons .nav-link-item:nth-child(3n+1) {
-            background: linear-gradient(135deg, #C8A27A 0%, #B08458 100%);
+            background: #111111;
             border: 1.5px solid #D4AF37;
-            color: #111111;
+            color: #F7E7CE;
         }
 
-        /* 2 y 5: Blanco contorno dorado */
+        .hero-side-buttons .nav-link-item:nth-child(3n+1):hover {
+            background: #1C1F2A;
+            color: #FFFFFF;
+        }
+
+        /* 2 y 5: Blanco contorno oro */
         .hero-side-buttons .nav-link-item:nth-child(3n+2) {
             background: #FFFFFF;
             border: 1.5px solid #D4AF37;
@@ -576,7 +581,6 @@
 
         .hero-side-buttons .nav-link-item:hover {
             filter: brightness(1.04);
-            color: #000000;
         }
 
         .portrait-glow {
