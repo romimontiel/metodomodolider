@@ -48,26 +48,6 @@ export default function Hero() {
                   <span style={{ color: "#0F172A" }}>INTELIGENCIA DE NEGOCIOS</span>
               </div>
 
-              {/* Botones de Acción Hero */}
-              <div className="hero-actions">
-                  <a href="#metodo" className="btn-gold">
-                      <span>Descubre el Método</span>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                  </a>
-                  <Link href="/libroprimeroamate" className="btn-outline-gold">
-                      <span>📖 Libro Primero Amate</span>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                  </Link>
-                  <Link href="/servicios" className="btn-outline-gold">
-                      <span>✨ Productos y Servicios</span>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                  </Link>
-                  <Link href="/historia" className="btn-story">
-                      <span>Mi Historia</span>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
-                  </Link>
-              </div>
-
               {/* Bloque de Romina Lorena Montiel - Nueva Identidad */}
               <div className="hero-author-card">
                   <img 

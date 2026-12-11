@@ -42,12 +42,61 @@ export default function TiendaClient() {
 
         {/* PRODUCTO 01: LA MENTE QUE CONSTRUYE RESULTADOS */}
         <section id="la-mente-que-construye-resultados">
-          <div className="bib-hero-banner">
-            <img
-              src="/banner_inicio_cuaderno_mente.jpg"
-              alt="Cuaderno de Entrenamiento: La Mente que Construye Resultados"
-              className="bib-hero-banner-img"
-            />
+          <div className="tienda-hero-banner">
+            <div className="thb-inner">
+              {/* Columna Izquierda: Tipografía nítida */}
+              <div className="thb-copy">
+                <span className="thb-pill">Método Modo Líder</span>
+                <h2 className="thb-title">Cuaderno de Entrenamiento</h2>
+                <p className="thb-subtitle">&ldquo;La Mente que Construye Resultados&rdquo;</p>
+                <p className="thb-desc">
+                  Ordená tu mente, tu energía, tus prioridades y tus precios.
+                </p>
+              </div>
+
+              {/* Columna Derecha: Órbitas SVG HD + Retrato + Tarjetas */}
+              <div className="thb-visual">
+                <svg className="thb-orbits" viewBox="0 0 460 460" fill="none" aria-hidden="true">
+                  <circle cx="210" cy="230" r="138" stroke="#D4AF37" strokeWidth="1.4" strokeDasharray="6 6" opacity="0.65" />
+                  <circle cx="210" cy="230" r="172" stroke="#D4AF37" strokeWidth="1.2" opacity="0.45" />
+                  <circle cx="210" cy="230" r="208" stroke="#E5C76B" strokeWidth="1" opacity="0.35" />
+                </svg>
+
+                <div className="thb-portrait-ring">
+                  <img
+                    src="/romina_cuaderno_hd.png"
+                    alt="Lic. Romina Lorena Montiel — Cuaderno de Entrenamiento"
+                    className="thb-portrait"
+                  />
+                </div>
+
+                <div className="thb-badge-top">Entrena tu mente</div>
+
+                <div className="thb-card thb-card-1">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11.5 14.5 16 9.5"/></svg>
+                  <span>Impacto directo en tu negocio</span>
+                </div>
+
+                <div className="thb-card thb-card-2">
+                  <strong>+10 Años</strong>
+                  <span>Mentora de Mentes y Negocios</span>
+                </div>
+
+                <div className="thb-card thb-card-3">
+                  <strong>7 Pilares</strong>
+                  <span>para impactar en tu Mentalidad</span>
+                  <div className="thb-stars" aria-label="5 estrellas">
+                    {[...Array(5)].map((_, i) => (
+                      <svg key={i} width="13" height="13" viewBox="0 0 24 24" fill="#D4AF37"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="thb-card thb-card-4">
+                  Incluye <strong>Calendario Mensual</strong> + <strong>Test de Mentalidad</strong> de regalo
+                </div>
+              </div>
+            </div>
           </div>
 
           <div className="bib-body bib-body-single">
@@ -162,17 +211,215 @@ export default function TiendaClient() {
         .tienda-kicker { display: block; font-size: 0.78rem; font-weight: 900; letter-spacing: 3px; color: #8a6405; margin-bottom: 0.4rem; }
         .tienda-h1 { font-family: var(--font-display); font-size: clamp(2rem, 4.2vw, 2.9rem); font-weight: 900; color: #111827 !important; margin: 0; line-height: 1.15; }
 
-        .bib-hero-banner {
+        .tienda-hero-banner {
           width: 100%;
-          padding: 0;
-          margin: 0;
+          background: radial-gradient(circle at 70% 50%, #f6efe0 0%, #fdfbf7 62%, #ffffff 100%);
+          border-bottom: 1.5px solid #eae3d2;
+          padding: clamp(2.4rem, 5vw, 4rem) 1.5rem;
           overflow: hidden;
-          background: #faf6f0;
         }
-        .bib-hero-banner-img {
+        .thb-inner {
+          max-width: 1180px;
+          margin: 0 auto;
+          display: grid;
+          grid-template-columns: 1fr 1.1fr;
+          align-items: center;
+          gap: 2.5rem;
+        }
+        .thb-copy {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .thb-pill {
+          display: inline-block;
+          padding: 0.38rem 1rem;
+          border-radius: 999px;
+          border: 1.5px solid #1e293b;
+          color: #111827;
+          font-size: 0.82rem;
+          font-weight: 700;
+          margin-bottom: 1.2rem;
+          background: #ffffff;
+        }
+        .thb-title {
+          font-family: var(--font-heading);
+          font-size: clamp(2.1rem, 4.2vw, 3.3rem);
+          font-weight: 800;
+          color: #111827 !important;
+          line-height: 1.08;
+          margin: 0 0 0.9rem;
+        }
+        .thb-subtitle {
+          font-family: var(--font-heading);
+          font-size: clamp(1.2rem, 2.1vw, 1.55rem);
+          font-weight: 600;
+          color: #1e293b;
+          line-height: 1.3;
+          margin: 0 0 0.9rem;
+        }
+        .thb-desc {
+          font-size: 1.04rem;
+          color: #475569;
+          line-height: 1.55;
+          max-width: 440px;
+          margin: 0;
+        }
+
+        .thb-visual {
+          position: relative;
+          min-height: 410px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+        .thb-orbits {
+          position: absolute;
+          width: 440px;
+          height: 440px;
+          left: 50%;
+          top: 50%;
+          transform: translate(-54%, -50%);
+          pointer-events: none;
+        }
+        .thb-portrait-ring {
+          position: relative;
+          width: 245px;
+          height: 245px;
+          border-radius: 50%;
+          overflow: hidden;
+          border: 3px solid #d4af37;
+          background: #faf6f0;
+          box-shadow: 0 18px 40px rgba(138, 98, 60, 0.22);
+          z-index: 2;
+          margin-right: 4.5rem;
+        }
+        .thb-portrait {
           width: 100%;
-          height: auto;
+          height: 100%;
+          object-fit: cover;
+          object-position: center 15%;
           display: block;
+        }
+        .thb-badge-top {
+          position: absolute;
+          top: 12px;
+          left: 44%;
+          transform: translateX(-50%);
+          background: linear-gradient(135deg, #e9b642 0%, #c8962e 100%);
+          color: #111827;
+          font-weight: 800;
+          font-size: 0.85rem;
+          padding: 0.48rem 1.25rem;
+          border-radius: 10px;
+          box-shadow: 0 8px 20px rgba(212, 175, 55, 0.35);
+          z-index: 4;
+          white-space: nowrap;
+        }
+        .thb-card {
+          position: absolute;
+          background: #ffffff;
+          border: 1px solid rgba(212, 175, 55, 0.35);
+          border-radius: 14px;
+          box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+          color: #111827;
+          z-index: 4;
+        }
+        .thb-card-1 {
+          top: 70px;
+          right: 4px;
+          display: inline-flex;
+          align-items: center;
+          gap: 0.45rem;
+          padding: 0.5rem 0.9rem;
+          font-size: 0.82rem;
+          font-weight: 700;
+        }
+        .thb-card-2 {
+          top: 132px;
+          right: 20px;
+          padding: 0.75rem 1rem;
+          text-align: center;
+          max-width: 165px;
+        }
+        .thb-card-2 strong {
+          display: block;
+          font-size: 1.15rem;
+          font-weight: 800;
+          color: #111827;
+        }
+        .thb-card-2 span {
+          display: block;
+          font-size: 0.76rem;
+          color: #475569;
+          line-height: 1.3;
+        }
+        .thb-card-3 {
+          bottom: 72px;
+          right: 22px;
+          padding: 0.75rem 1rem;
+          text-align: center;
+          max-width: 165px;
+        }
+        .thb-card-3 strong {
+          display: block;
+          font-size: 1.1rem;
+          font-weight: 800;
+          color: #111827;
+        }
+        .thb-card-3 span {
+          display: block;
+          font-size: 0.75rem;
+          color: #475569;
+          line-height: 1.3;
+          margin-bottom: 0.35rem;
+        }
+        .thb-stars {
+          display: flex;
+          justify-content: center;
+          gap: 2px;
+        }
+        .thb-card-4 {
+          bottom: 8px;
+          right: 12px;
+          padding: 0.65rem 1rem;
+          font-size: 0.8rem;
+          color: #1e293b;
+          max-width: 260px;
+          text-align: center;
+          line-height: 1.35;
+        }
+        @media (max-width: 960px) {
+          .thb-inner {
+            grid-template-columns: 1fr;
+            text-align: center;
+          }
+          .thb-copy {
+            align-items: center;
+          }
+          .thb-portrait-ring {
+            margin-right: 0;
+            width: 210px;
+            height: 210px;
+          }
+          .thb-visual {
+            min-height: 360px;
+            flex-direction: column;
+            gap: 0.8rem;
+            padding-top: 2.2rem;
+          }
+          .thb-orbits {
+            display: none;
+          }
+          .thb-badge-top {
+            top: 0;
+            left: 50%;
+          }
+          .thb-card {
+            position: static;
+            max-width: 320px;
+            width: 100%;
+          }
         }
         .bib-full-banner {
           width: 100%;
