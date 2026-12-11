@@ -124,16 +124,16 @@ export default function CursoPage() {
             </div>
 
             <div className="curso-hero-summary">
-              <p className="curso-hero-summary-title">En 4 semanas te llevás:</p>
+              <p className="curso-hero-summary-title">¿Al final del curso qué te llevás?</p>
               <ul className="curso-hero-benefits">
-                <li><strong>Tu propósito definido:</strong> puesto en palabras claras, para que todas tus decisiones tengan dirección.</li>
-                <li><strong>Tu nicho elegido:</strong> sabés a quién le hablás y por qué.</li>
-                <li><strong>Tu paquete de productos valiosos:</strong> armado y listo para ofrecer.</li>
-                <li><strong>Comunicación y ventas:</strong> cómo hablarle a tu nicho en el idioma que necesita para que te preste atención y después te compre.</li>
-                <li><strong>Mentalidad y autoliderazgo:</strong> soltás los patrones que te frenan y decidís con conciencia sobre tu dinero y tu crecimiento.</li>
+                <li><span style={{ color: "#F9D976", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu propósito definido</strong></li>
+                <li><span style={{ color: "#F9D976", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu nicho elegido</strong></li>
+                <li><span style={{ color: "#F9D976", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu paquete de productos valiosos</strong> armado y listo para ofrecer.</li>
+                <li><span style={{ color: "#F9D976", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu comunicación que conecta y vende</strong>, cómo hablarle a tu nicho en el idioma que necesita para que te preste atención y después te compre.</li>
+                <li><span style={{ color: "#F9D976", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Mentalidad y autoliderazgo:</strong> soltás los patrones que te frenan y decidís con conciencia sobre tu dinero y tu crecimiento.</li>
               </ul>
               <p className="curso-hero-esparavos">
-                <strong>¿Es para vos?</strong> Sí, si querés empezar un negocio y no sabés por dónde, o si ya emprendés pero sentís que no vendés lo que podrías.
+                <strong>¿Es para vos?</strong> Sí, si querés empezar un negocio y no sabés por dónde, o si ya emprendés pero sentís que no vendés o no vendés lo que podrías.
               </p>
             </div>
 
