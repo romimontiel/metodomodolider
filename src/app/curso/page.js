@@ -199,25 +199,14 @@ export default function CursoPage() {
             </div>
 
             <div className="curso-hero-incluido">
-              <div className="curso-grid-2">
-                <div className="curso-card">
-                  <h3>¿A quién va dirigido?</h3>
-                  <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.35rem", fontSize: "0.9rem", color: "#334155" }}>
-                    <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Emprendedores</li>
-                    <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Empresarios que no logran crecer</li>
-                    <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Profesionales que desean crear su Marca</li>
-                    <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Negocios en general</li>
-                  </ul>
-                </div>
-                <div className="curso-card">
-                  <h3>Acompañamiento &amp; Certificado de participación</h3>
-                  <p style={{ marginBottom: "0.65rem" }}>
-                    <strong>Guía directa con Método Modo Líder®:</strong> herramientas prácticas, criterio comercial y seguimiento en vivo para tomar decisiones conscientes sobre tu negocio.
-                  </p>
-                  <p>
-                    <strong>Certificado de participación:</strong> emitido por Método Modo Líder® al completar el recorrido.
-                  </p>
-                </div>
+              <div className="curso-card">
+                <h3>¿A quién va dirigido?</h3>
+                <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.35rem", fontSize: "0.9rem", color: "#334155" }}>
+                  <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Emprendedores</li>
+                  <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Empresarios que no logran crecer</li>
+                  <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Profesionales que desean crear su Marca</li>
+                  <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Negocios en general</li>
+                </ul>
               </div>
             </div>
           </div>
