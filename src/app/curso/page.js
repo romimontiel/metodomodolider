@@ -109,7 +109,7 @@ export default function CursoPage() {
         {/* Hero Principal - Próxima Cohorte 15 de Marzo */}
         <section className="curso-hero">
           <div className="curso-hero-inner">
-            <span className="curso-hero-kicker">PRÓXIMA COHORTE · INICIO 15 DE MARZO DE 2027</span>
+            <span className="curso-hero-kicker">COHORTE 2 · EDICIÓN 2027 · INICIA 15 DE MARZO · UNITE A LA LISTA DE ESPERA</span>
             <h1 className="curso-h1">Emprender de Cero a Impacto y Ventas</h1>
             <p className="curso-hero-lead">
               Construí tu negocio desde cero: que nazca de tu propósito, que te represente y que además genere ingresos que sostengan tu vida. No vamos a romantizar el emprender: tu negocio tiene que nutrir el alma, pero también tiene que pagar las cuentas.
@@ -123,7 +123,7 @@ export default function CursoPage() {
 
             <div className="curso-hero-cta">
               <a href="#lista-de-espera" className="curso-btn-primary">
-                Anotarme a la lista de espera
+                Unite a la lista de espera
               </a>
               <p className="curso-hero-meta">
                 Inicio: <strong>15 de marzo de 2027</strong> · Cupos limitados
@@ -300,7 +300,7 @@ export default function CursoPage() {
         <section className="curso-section" id="lista-de-espera">
           <div className="curso-container">
             <div className="curso-waitlist-box">
-              <span className="curso-waitlist-kicker">LISTA DE ESPERA · COHORTE 15 DE MARZO DE 2027</span>
+              <span className="curso-waitlist-kicker">COHORTE 2 · EDICIÓN 2027 · INICIA 15 DE MARZO · UNITE A LA LISTA DE ESPERA</span>
               <h2 className="curso-waitlist-title">
                 Son 4 semanas. Tu negocio puede empezar a tener forma desde ya.
               </h2>
