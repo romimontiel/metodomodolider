@@ -120,15 +120,21 @@ export default function CursoPage() {
               </a>
             </div>
 
-            {/* Próximamente: nuevo cohorte 12 de abril 2027 */}
-            <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "0.75rem" }}>
+            {/* Próximamente: nueva edición 2027 */}
+            <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "0.65rem" }}>
               <span className="curso-hero-kicker" style={{ marginBottom: 0 }}>
-                PRÓXIMAMENTE · NUEVO COHORTE 2027
+                PRÓXIMAMENTE · NUEVA EDICIÓN 2027
               </span>
               <p style={{ margin: 0, fontSize: "1.05rem", lineHeight: 1.6, color: "#FFFFFF", maxWidth: "780px" }}>
-                Tendrás la oportunidad de experimentar este curso: <strong style={{ color: "#F9D976" }}>el 12 de abril de 2027 se abre un nuevo cohorte</strong> (del 12 de abril al 9 de mayo) y ya hay <strong style={{ color: "#F9D976" }}>lista de espera</strong>. ¡Ya podés reservar tu lugar!
+                El <strong style={{ color: "#F9D976" }}>12 de abril</strong> comienza una nueva edición de Emprender de Cero a Impacto y Ventas.
               </p>
-              <a href="#reservar-lugar" className="curso-btn-primary" style={{ marginTop: "0.25rem" }}>
+              <p style={{ margin: 0, fontSize: "1.02rem", lineHeight: 1.6, color: "#E2E8F0", maxWidth: "780px" }}>
+                Del <strong style={{ color: "#F9D976" }}>12 de abril al 9 de mayo</strong> vas a poder vivir esta experiencia de aprendizaje y crecimiento.
+              </p>
+              <p style={{ margin: 0, fontSize: "1.02rem", lineHeight: 1.6, color: "#F7E7CE", fontWeight: 700, maxWidth: "780px" }}>
+                Ya está abierta la lista de espera. ¡Reservá tu lugar!
+              </p>
+              <a href="#reservar-lugar" className="curso-btn-primary" style={{ marginTop: "0.35rem" }}>
                 Reservá tu lugar
               </a>
             </div>
@@ -138,9 +144,23 @@ export default function CursoPage() {
         {/* Presentación sobre fondo crema */}
         <section className="curso-section" style={{ paddingBottom: "1rem" }}>
           <div className="curso-container">
-            <p className="curso-hero-lead">
-              <strong>Tu talento merece convertirse en un negocio que genere resultados.</strong> Esto no es un curso más: es un entrenamiento focalizado en <strong>producto, mercado y estrategias de negocios</strong>. Durante el proceso te convertís en una emprendedora o empresaria que sabe gestionar las bases de su negocio para comenzar a comunicar, vender e impactar fuerte en el mercado. Porque no alcanza con tener un propósito: necesitás convertirlo en un negocio que funcione, genere ingresos y sostenga la vida que querés construir.
-            </p>
+            <div className="curso-hero-lead" style={{ display: "flex", flexDirection: "column", gap: "0.85rem" }}>
+              <p style={{ margin: 0, fontWeight: 800, fontSize: "1.18rem", color: "#0F172A" }}>
+                Tu talento merece convertirse en un negocio que genere resultados.
+              </p>
+              <p style={{ margin: 0 }}>
+                No alcanza con tener una buena idea, amar lo que hacés o tener un propósito. Necesitás saber qué ofrecer, a quién venderle y cómo posicionarte para crecer.
+              </p>
+              <p style={{ margin: 0 }}>
+                <strong>Emprender de Cero a Impacto y Ventas</strong> es un entrenamiento estratégico para aprender a construir las bases de un negocio: desarrollar una propuesta de valor, comprender tu mercado, diseñar productos y servicios atractivos y aplicar estrategias para comunicar, vender y generar ingresos.
+              </p>
+              <p style={{ margin: 0 }}>
+                Durante el proceso vas a desarrollar una mirada empresarial, fortalecer tu mentalidad y adquirir herramientas para gestionar tu negocio con mayor claridad, autonomía y dirección.
+              </p>
+              <p style={{ margin: 0, fontWeight: 700, color: "#0F172A" }}>
+                Porque tu talento tiene valor. Y ese valor necesita convertirse en una propuesta que el mercado comprenda, elija y esté dispuesto a pagar.
+              </p>
+            </div>
 
             <div className="curso-pills">
               <span>
