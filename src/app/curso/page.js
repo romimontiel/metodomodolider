@@ -148,7 +148,7 @@ export default function CursoPage() {
         <section className="curso-section" style={{ paddingBottom: "1rem" }}>
           <div className="curso-container">
             <p className="curso-hero-lead">
-              <strong>Tu talento merece convertirse en un negocio que genere resultados.</strong> Tenés conocimientos, habilidades, ideas y ganas de crecer. Pero tener talento no garantiza saber cómo convertirlo en una propuesta de valor, atraer clientes, comunicar lo que hacés y generar ingresos. Porque no alcanza con tener un propósito: necesitás convertirlo en un negocio que funcione, genere ingresos y sostenga la vida que querés construir.
+              <strong>Tu talento merece convertirse en un negocio que genere resultados.</strong> Esto no es un curso más: es un entrenamiento focalizado en <strong>producto, mercado y estrategias de negocios</strong>. Durante el proceso te convertís en una emprendedora o empresaria que sabe gestionar las bases de su negocio para comenzar a comunicar, vender e impactar fuerte en el mercado. Porque no alcanza con tener un propósito: necesitás convertirlo en un negocio que funcione, genere ingresos y sostenga la vida que querés construir.
             </p>
 
             <div className="curso-pills">
@@ -182,6 +182,14 @@ export default function CursoPage() {
                 </svg>
                 1 bonus a elección
               </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6405" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="9" y1="15" x2="15" y2="15"></line>
+                </svg>
+                Y además podés pedir tu Certificado de participación en este entrenamiento Método Modo Líder®
+              </span>
             </div>
 
             <div className="curso-hero-summary">
@@ -208,6 +216,38 @@ export default function CursoPage() {
                   <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Profesionales que desean crear su Marca</li>
                   <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Negocios en general</li>
                 </ul>
+              </div>
+
+              <div className="curso-close-banner" style={{ marginTop: "1.4rem" }}>
+                <div className="curso-close-copy">
+                  <h2 className="curso-close-title">
+                    ASEGURÁ TU LUGAR EN EL <span>PRIMER COHORTE 2027</span>
+                  </h2>
+                  <div className="curso-close-pill">
+                    Del 12 de abril al 9 de mayo · Cupos limitados
+                  </div>
+                  <p className="curso-close-line">
+                    <strong>BENEFICIO LISTA DE ESPERA:</strong> Acceso prioritario y valor preferencial antes del 15 de marzo
+                  </p>
+                  <p className="curso-close-line">
+                    <strong>INCLUYE:</strong> 4 coachings grupales en vivo · 8 workbooks para pensar en tu negocio · 8 horas de videos pregrabados para entenderlo todo · 1 bonus a elección · Y además podés pedir tu Certificado de participación en este entrenamiento Método Modo Líder®
+                  </p>
+                  <div style={{ marginTop: "1.35rem" }}>
+                    <a href="#reservar-lugar" className="curso-btn-primary">
+                      Reservar mi lugar ahora
+                    </a>
+                  </div>
+                </div>
+                <div className="curso-close-icon" aria-hidden="true">
+                  <svg width="132" height="132" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="18" y="28" width="76" height="68" rx="12" stroke="#F6D87A" strokeWidth="5" />
+                    <line x1="18" y1="48" x2="94" y2="48" stroke="#F6D87A" strokeWidth="4.5" />
+                    <line x1="38" y1="18" x2="38" y2="34" stroke="#F6D87A" strokeWidth="5" strokeLinecap="round" />
+                    <line x1="74" y1="18" x2="74" y2="34" stroke="#F6D87A" strokeWidth="5" strokeLinecap="round" />
+                    <circle cx="88" cy="84" r="19" fill="#18120C" stroke="#F6D87A" strokeWidth="4.5" />
+                    <path d="M80 84.5L85.5 90L97 78.5" stroke="#F6D87A" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </div>
               </div>
             </div>
           </div>
@@ -339,7 +379,7 @@ export default function CursoPage() {
                   <strong>BENEFICIO LISTA DE ESPERA:</strong> Acceso prioritario y valor preferencial antes del 15 de marzo
                 </p>
                 <p className="curso-close-line">
-                  <strong>INCLUYE:</strong> 4 coachings en vivo · 8 horas de clases · 8 workbooks · 1 bonus a elección · Certificado de participación de Método Modo Líder®
+                  <strong>INCLUYE:</strong> 4 coachings grupales en vivo · 8 workbooks para pensar en tu negocio · 8 horas de videos pregrabados para entenderlo todo · 1 bonus a elección · Y además podés pedir tu Certificado de participación en este entrenamiento Método Modo Líder®
                 </p>
                 <div style={{ marginTop: "1.35rem" }}>
                   <a href="#reservar-lugar" className="curso-btn-primary">
