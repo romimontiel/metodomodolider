@@ -190,7 +190,8 @@ export default function TiendaClient() {
         .bib-body-single { max-width: 820px; margin: 0 auto; padding: clamp(2rem, 4vw, 3.2rem) 1.5rem; }
         .bib-top-cta { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; padding-bottom: 1.8rem; margin-bottom: 1.8rem; border-bottom: 1.5px solid #eae3d2; }
         .bib-specs { text-align: center; font-size: 0.86rem; font-weight: 700; color: #4a3528; }
-        .bib-buy { display: inline-block; text-align: center; padding: 0.95rem 2.2rem; border-radius: 12px; background: linear-gradient(135deg, #f9d976 0%, #e9b642 50%, #c38b1e 100%); color: #0e121b; font-weight: 900; text-decoration: none; box-shadow: 0 8px 22px rgba(212, 175, 55, 0.35); }
+        .bib-buy { display: inline-block; text-align: center; padding: 0.92rem 2.2rem; border-radius: 999px; background: #111111; border: 1.5px solid #d4af37; color: #f7e7ce; font-weight: 800; text-decoration: none; box-shadow: 0 10px 24px rgba(17, 17, 17, 0.22); transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease; }
+        .bib-buy:hover { background: #1c1f2a; color: #ffffff; transform: translateY(-2px); }
         .bib-buy-center { min-width: 280px; }
         .bib-buy-inline { margin: 1.4rem 0 0; max-width: 360px; width: 100%; }
         .bib-body p { font-size: 1rem; line-height: 1.72; color: #334155; margin: 0 0 0.9rem; text-align: justify; }

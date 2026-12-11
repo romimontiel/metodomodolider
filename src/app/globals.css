@@ -108,46 +108,32 @@
         .nav-link-item {
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 0.35rem;
             text-decoration: none;
-            padding: 0.5rem 0.9rem;
-            border-radius: 8px;
-            font-weight: 700;
+            padding: 0.58rem 1.15rem;
+            border-radius: 999px;
+            font-weight: 800;
             font-size: 0.84rem;
-            transition: all 0.2s ease;
+            transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
             white-space: nowrap;
         }
 
-        .nav-link-servicios {
-            background: rgba(212, 175, 55, 0.12);
-            border: 1.5px solid rgba(212, 175, 55, 0.4);
-            color: #ECC369;
-        }
-
-        .nav-link-biblioteca {
-            background: linear-gradient(135deg, rgba(249, 217, 118, 0.24) 0%, rgba(195, 139, 30, 0.28) 100%);
-            border: 1.5px solid #D4AF37;
-            color: #FFF6E5;
-            font-weight: 800;
-            box-shadow: 0 4px 14px rgba(212, 175, 55, 0.2);
-        }
-
-        .nav-link-curso {
-            background: rgba(255, 255, 255, 0.06);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            color: #F7E7CE;
-        }
-
+        .nav-link-servicios,
+        .nav-link-biblioteca,
+        .nav-link-curso,
         .nav-link-campus {
-            background: linear-gradient(135deg, #F9D976 0%, #E9B642 50%, #C38B1E 100%);
-            color: #0E121B;
+            background: #111111;
+            border: 1.5px solid #D4AF37;
+            color: #F7E7CE;
             font-weight: 800;
-            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.35);
+            box-shadow: 0 10px 24px rgba(17, 17, 17, 0.22);
         }
 
         .nav-link-item:hover {
-            transform: translateY(-1px);
-            filter: brightness(1.1);
+            transform: translateY(-2px);
+            background: #1C1F2A;
+            color: #FFFFFF;
         }
 
         /* --- HERO SECTION NATIVA INTEGRADA (FONDO CREMA EDITORIAL) --- */
@@ -256,29 +242,18 @@
             text-underline-offset: 4px;
         }
 
-        .hero-section .btn-outline-gold {
-            background: #FFFDF5;
-            color: #8A6405;
-            border: 1.5px solid #D4AF37;
-            box-shadow: 0 4px 14px rgba(212, 175, 55, 0.15);
-        }
-        .hero-section .btn-outline-gold:hover {
-            background: #FFF7DF;
-            color: #6B4E04;
-            border-color: #B4871E;
-            transform: translateY(-2px);
-        }
-
+        .hero-section .btn-outline-gold,
         .hero-section .btn-story {
-            background: #F8FAFC;
-            color: #334155;
-            border: 1.5px solid #CBD5E1;
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+            background: #111111;
+            color: #F7E7CE;
+            border: 1.5px solid #D4AF37;
+            box-shadow: 0 10px 24px rgba(17, 17, 17, 0.22);
         }
+        .hero-section .btn-outline-gold:hover,
         .hero-section .btn-story:hover {
-            background: #F1F5F9;
-            color: #0F172A;
-            border-color: #94A3B8;
+            background: #1C1F2A;
+            color: #FFFFFF;
+            border-color: #D4AF37;
             transform: translateY(-2px);
         }
 
@@ -343,84 +318,36 @@
             flex-wrap: wrap;
         }
 
-        .btn-gold {
+        .btn-gold,
+        .btn-outline-gold,
+        .btn-story {
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 6px;
-            padding: 0.54rem 1.15rem;
-            background: var(--gold-gradient);
-            color: #0A0D14;
+            padding: 0.68rem 1.35rem;
+            background: #111111;
+            color: #F7E7CE;
             font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 0.82rem;
+            font-weight: 800;
+            font-size: 0.86rem;
             letter-spacing: 0.3px;
             text-decoration: none;
-            border-radius: 40px;
-            box-shadow: 0 6px 18px rgba(233, 182, 66, 0.28);
-            transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
+            border-radius: 999px;
+            border: 1.5px solid #D4AF37;
+            box-shadow: 0 10px 24px rgba(17, 17, 17, 0.22);
+            transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
             position: relative;
             white-space: nowrap;
         }
 
-        .btn-gold:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 24px rgba(233, 182, 66, 0.42);
-            filter: brightness(1.08);
-        }
-
-        .btn-outline-gold {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 0.52rem 1.1rem;
-            background: rgba(212, 175, 55, 0.12);
-            color: #F7E7CE;
-            font-family: var(--font-heading);
-            font-weight: 650;
-            font-size: 0.82rem;
-            letter-spacing: 0.3px;
-            text-decoration: none;
-            border-radius: 40px;
-            border: 1.5px solid rgba(212, 175, 55, 0.6);
-            box-shadow: 0 4px 16px rgba(212, 175, 55, 0.14);
-            transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
-            white-space: nowrap;
-        }
-
-        .btn-outline-gold:hover {
-            background: rgba(212, 175, 55, 0.22);
-            border-color: #ECC369;
+        .btn-gold:hover,
+        .btn-outline-gold:hover,
+        .btn-story:hover {
+            background: #1C1F2A;
+            border-color: #D4AF37;
             color: #FFFFFF;
             transform: translateY(-2px);
-            box-shadow: 0 8px 22px rgba(212, 175, 55, 0.28);
-        }
-
-        .btn-story {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 0.52rem 1.1rem;
-            background: rgba(255, 255, 255, 0.06);
-            color: #F1F5F9;
-            font-family: var(--font-heading);
-            font-weight: 600;
-            font-size: 0.82rem;
-            letter-spacing: 0.3px;
-            text-decoration: none;
-            border-radius: 40px;
-            border: 1.5px solid rgba(255, 255, 255, 0.22);
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-            backdrop-filter: blur(10px);
-            transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
-            white-space: nowrap;
-        }
-
-        .btn-story:hover {
-            background: rgba(212, 175, 55, 0.14);
-            border-color: rgba(212, 175, 55, 0.7);
-            color: #F6C85F;
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.22);
         }
 
         .btn-secondary-link {
@@ -545,42 +472,21 @@
 
         .hero-side-buttons .nav-link-item {
             width: 100%;
-            justify-content: flex-start;
-            padding: 0.78rem 1.1rem;
-            font-size: 0.88rem;
-            color: #111111;
-            font-weight: 700;
-            box-shadow: 0 6px 18px rgba(138, 98, 60, 0.16);
-        }
-
-        /* 1 y 4: Negro contorno oro */
-        .hero-side-buttons .nav-link-item:nth-child(3n+1) {
+            justify-content: center;
+            padding: 0.85rem 1.4rem;
+            font-size: 0.92rem;
+            border-radius: 999px;
             background: #111111;
             border: 1.5px solid #D4AF37;
             color: #F7E7CE;
-        }
-
-        .hero-side-buttons .nav-link-item:nth-child(3n+1):hover {
-            background: #1C1F2A;
-            color: #FFFFFF;
-        }
-
-        /* 2 y 5: Blanco contorno oro */
-        .hero-side-buttons .nav-link-item:nth-child(3n+2) {
-            background: #FFFFFF;
-            border: 1.5px solid #D4AF37;
-            color: #111111;
-        }
-
-        /* 3: Dorado */
-        .hero-side-buttons .nav-link-item:nth-child(3n+3) {
-            background: linear-gradient(135deg, #F9D976 0%, #E9B642 50%, #C38B1E 100%);
-            border: 1.5px solid #B4871E;
-            color: #111111;
+            font-weight: 800;
+            box-shadow: 0 10px 24px rgba(17, 17, 17, 0.22);
         }
 
         .hero-side-buttons .nav-link-item:hover {
-            filter: brightness(1.04);
+            background: #1C1F2A;
+            color: #FFFFFF;
+            transform: translateY(-2px);
         }
 
         .portrait-glow {
