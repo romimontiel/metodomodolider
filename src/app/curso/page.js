@@ -68,23 +68,25 @@ const faqs = [
   },
   {
     q: "¿Cómo me inscribo?",
-    a: "La Cohorte 1 (2026) finalizó el 10 de diciembre de 2026. La próxima cohorte comienza el 15 de marzo de 2027. Anotate ahora en la lista de espera más abajo para recibir prioridad de cupo, horarios y valor antes de la apertura general.",
+    a: "La Cohorte 1 (2026) finalizó el 10 de diciembre de 2026. La próxima cohorte se cursa del 12 de abril al 9 de mayo de 2027. Completá el formulario de reserva para asegurar tu lugar en la lista de espera y recibir prioridad antes de la apertura general.",
   },
 ];
 
 export default function CursoPage() {
+  const [mostrarInfo, setMostrarInfo] = useState(false);
   const [faqAbierta, setFaqAbierta] = useState(0);
   const [nombre, setNombre] = useState("");
+  const [apellido, setApellido] = useState("");
   const [email, setEmail] = useState("");
-  const [whatsapp, setWhatsapp] = useState("");
-  const [etapa, setEtapa] = useState("Quiero empezar desde cero");
+  const [profesionMarca, setProfesionMarca] = useState("");
+  const [tipoNegocio, setTipoNegocio] = useState("");
   const [enviado, setEnviado] = useState(false);
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (!nombre.trim() || !email.trim()) return;
+    if (!nombre.trim() || !apellido.trim() || !email.trim()) return;
     setEnviado(true);
-    const msg = `Hola Romina! Quiero anotarme en la LISTA DE ESPERA para la próxima cohorte del Curso «Emprender de Cero a Impacto y Ventas» (inicio 15 de marzo de 2027).\n\nNombre: ${nombre.trim()}\nEmail: ${email.trim()}\nWhatsApp: ${whatsapp.trim() || "No indicado"}\nEtapa actual: ${etapa}`;
+    const msg = `Hola Romina! Quiero RESERVAR MI LUGAR en la Cohorte 2 (12 de abril al 9 de mayo de 2027) del Curso «Emprender de Cero a Impacto y Ventas».\n\nNombre: ${nombre.trim()}\nApellido: ${apellido.trim()}\nEmail: ${email.trim()}\nProfesión / Actividad o Marca: ${profesionMarca.trim() || "No indicado"}\nTipo de negocio: ${tipoNegocio.trim() || "No indicado"}`;
     window.open(
       `https://wa.me/543794322272?text=${encodeURIComponent(msg)}`,
       "_blank",
@@ -106,10 +108,10 @@ export default function CursoPage() {
           </div>
         </section>
 
-        {/* Hero Principal - Próxima Cohorte 15 de Marzo */}
+        {/* Hero Principal - Próxima Cohorte 12 de Abril al 9 de Mayo 2027 */}
         <section className="curso-hero">
           <div className="curso-hero-inner">
-            <span className="curso-hero-kicker">COHORTE 2 · EDICIÓN 2027 · INICIA 15 DE MARZO · UNITE A LA LISTA DE ESPERA</span>
+            <span className="curso-hero-kicker">COHORTE 2 · EDICIÓN 2027 · 12 DE ABRIL AL 9 DE MAYO 2027</span>
             <h1 className="curso-h1">Emprender de Cero a Impacto y Ventas</h1>
             <p className="curso-hero-lead">
               Construí tu negocio desde cero: que nazca de tu propósito, que te represente y que además genere ingresos que sostengan tu vida. No vamos a romantizar el emprender: tu negocio tiene que nutrir el alma, pero también tiene que pagar las cuentas.
@@ -121,66 +123,138 @@ export default function CursoPage() {
               <span>4 coachings en vivo</span>
             </div>
 
+            <div className="curso-hero-summary">
+              <p className="curso-hero-summary-title">En 4 semanas te llevás:</p>
+              <ul className="curso-hero-benefits">
+                <li><strong>Tu propósito definido:</strong> puesto en palabras claras, para que todas tus decisiones tengan dirección.</li>
+                <li><strong>Tu nicho elegido:</strong> sabés a quién le hablás y por qué.</li>
+                <li><strong>Tu paquete de productos valiosos:</strong> armado y listo para ofrecer.</li>
+                <li><strong>Comunicación y ventas:</strong> cómo hablarle a tu nicho en el idioma que necesita para que te preste atención y después te compre.</li>
+                <li><strong>Mentalidad y autoliderazgo:</strong> soltás los patrones que te frenan y decidís con conciencia sobre tu dinero y tu crecimiento.</li>
+              </ul>
+              <p className="curso-hero-esparavos">
+                <strong>¿Es para vos?</strong> Sí, si querés empezar un negocio y no sabés por dónde, o si ya emprendés pero sentís que no vendés lo que podrías.
+              </p>
+            </div>
+
             <div className="curso-hero-cta">
-              <a href="#lista-de-espera" className="curso-btn-primary">
-                Unite a la lista de espera
-              </a>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: "0.85rem", alignItems: "center" }}>
+                <a href="#reservar-lugar" className="curso-btn-primary">
+                  Reservar mi lugar
+                </a>
+                <button
+                  type="button"
+                  className="curso-btn-secondary"
+                  aria-expanded={mostrarInfo}
+                  onClick={() => setMostrarInfo((prev) => !prev)}
+                >
+                  {mostrarInfo ? "Ocultar información del curso" : "Saber más"}
+                </button>
+              </div>
               <p className="curso-hero-meta">
-                Inicio: <strong>15 de marzo de 2027</strong> · Cupos limitados
+                Cohorte 2: <strong>12 de abril al 9 de mayo de 2027</strong> · Cupos limitados
               </p>
             </div>
           </div>
         </section>
 
-        {/* En 4 semanas te llevás */}
-        <section className="curso-section">
+        {/* Formulario Reservar mi lugar SIEMPRE A LA VISTA */}
+        <section className="curso-section" id="reservar-lugar">
           <div className="curso-container">
-            <h2 className="curso-h2">En 4 semanas te llevás</h2>
-            <ul className="curso-benefits">
-              <li>
-                <span className="curso-dot" aria-hidden="true"></span>
-                <div>
-                  <strong>Tu propósito definido</strong>
-                  <p>Puesto en palabras claras, para que todas tus decisiones tengan dirección.</p>
-                </div>
-              </li>
-              <li>
-                <span className="curso-dot" aria-hidden="true"></span>
-                <div>
-                  <strong>Tu nicho elegido</strong>
-                  <p>Sabés a quién le hablás y por qué.</p>
-                </div>
-              </li>
-              <li>
-                <span className="curso-dot" aria-hidden="true"></span>
-                <div>
-                  <strong>Tu paquete de productos valiosos</strong>
-                  <p>Armado y listo para ofrecer.</p>
-                </div>
-              </li>
-              <li>
-                <span className="curso-dot" aria-hidden="true"></span>
-                <div>
-                  <strong>Comunicación y ventas</strong>
-                  <p>Cómo hablarle a tu nicho en el idioma que necesita para que te preste atención y después te compre.</p>
-                </div>
-              </li>
-              <li>
-                <span className="curso-dot" aria-hidden="true"></span>
-                <div>
-                  <strong>Mentalidad y autoliderazgo</strong>
-                  <p>Soltás los patrones que te frenan y decidís con conciencia sobre tu dinero y tu crecimiento.</p>
-                </div>
-              </li>
-            </ul>
+            <div className="curso-waitlist-box">
+              <span className="curso-waitlist-kicker">COHORTE 12 DE ABRIL AL 9 DE MAYO 2027</span>
+              <h2 className="curso-waitlist-title">
+                Reservar mi lugar
+              </h2>
+              <p className="curso-waitlist-desc">
+                Completá tus datos para reservar tu lugar en la Cohorte del 12 de abril al 9 de mayo de 2027 y recibir prioridad de inscripción.
+              </p>
 
-            <p className="curso-es-para-vos">
-              <strong>¿Es para vos?</strong> Sí, si querés empezar un negocio y no sabés por dónde, o si ya emprendés pero sentís que no vendés lo que podrías.
-            </p>
+              <form onSubmit={handleSubmit} className="curso-form">
+                <div className="curso-form-row">
+                  <label>
+                    <span>Nombre *</span>
+                    <input
+                      type="text"
+                      required
+                      value={nombre}
+                      onChange={(e) => setNombre(e.target.value)}
+                      placeholder="Tu nombre"
+                    />
+                  </label>
+                  <label>
+                    <span>Apellido *</span>
+                    <input
+                      type="text"
+                      required
+                      value={apellido}
+                      onChange={(e) => setApellido(e.target.value)}
+                      placeholder="Tu apellido"
+                    />
+                  </label>
+                </div>
+
+                <div className="curso-form-row">
+                  <label>
+                    <span>Email *</span>
+                    <input
+                      type="email"
+                      required
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                      placeholder="tu@email.com"
+                    />
+                  </label>
+                  <label>
+                    <span>Profesión, actividad o marca</span>
+                    <input
+                      type="text"
+                      value={profesionMarca}
+                      onChange={(e) => setProfesionMarca(e.target.value)}
+                      placeholder="Ej: Psicóloga, Coach, Estética, Marca personal..."
+                    />
+                  </label>
+                </div>
+
+                <label>
+                  <span>Tipo de negocio</span>
+                  <input
+                    type="text"
+                    value={tipoNegocio}
+                    onChange={(e) => setTipoNegocio(e.target.value)}
+                    placeholder="Ej: Servicios 1 a 1, tienda online, emprendimiento desde cero..."
+                  />
+                </label>
+
+                <button type="submit" className="curso-btn-primary curso-btn-submit">
+                  Reservar mi lugar
+                </button>
+
+                {enviado && (
+                  <p className="curso-form-ok">
+                    ¡Listo, {nombre}! Se abrió WhatsApp con tus datos precargados para confirmar tu reserva en la Cohorte del 12 de abril al 9 de mayo de 2027.
+                  </p>
+                )}
+              </form>
+            </div>
+
+            <div style={{ textAlign: "center", marginTop: "1.8rem" }}>
+              <button
+                type="button"
+                className="curso-btn-primary"
+                aria-expanded={mostrarInfo}
+                onClick={() => setMostrarInfo((prev) => !prev)}
+              >
+                {mostrarInfo ? "Ocultar descripción completa del curso" : "Saber más sobre el curso"}
+              </button>
+            </div>
           </div>
         </section>
 
-        {/* Cuatro semanas, paso a paso */}
+        {/* Toda la descripción del curso detrás del botón Saber más */}
+        {mostrarInfo && (
+          <>
+            {/* Cuatro semanas, paso a paso */}
         <section className="curso-section curso-section-alt">
           <div className="curso-container">
             <h2 className="curso-h2">Cuatro semanas, paso a paso</h2>
@@ -295,76 +369,8 @@ export default function CursoPage() {
             </div>
           </div>
         </section>
-
-        {/* Formulario Lista de Espera */}
-        <section className="curso-section" id="lista-de-espera">
-          <div className="curso-container">
-            <div className="curso-waitlist-box">
-              <span className="curso-waitlist-kicker">COHORTE 2 · EDICIÓN 2027 · INICIA 15 DE MARZO · UNITE A LA LISTA DE ESPERA</span>
-              <h2 className="curso-waitlist-title">
-                Son 4 semanas. Tu negocio puede empezar a tener forma desde ya.
-              </h2>
-              <p className="curso-waitlist-desc">
-                Dejanos tus datos para sumarte a la lista de espera de la próxima edición (inicio 15 de marzo de 2027) y recibir prioridad de inscripción antes de la apertura general.
-              </p>
-
-              <form onSubmit={handleSubmit} className="curso-form">
-                <div className="curso-form-row">
-                  <label>
-                    <span>Nombre y apellido *</span>
-                    <input
-                      type="text"
-                      required
-                      value={nombre}
-                      onChange={(e) => setNombre(e.target.value)}
-                      placeholder="Tu nombre completo"
-                    />
-                  </label>
-                  <label>
-                    <span>Email *</span>
-                    <input
-                      type="email"
-                      required
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      placeholder="tu@email.com"
-                    />
-                  </label>
-                </div>
-
-                <div className="curso-form-row">
-                  <label>
-                    <span>WhatsApp</span>
-                    <input
-                      type="tel"
-                      value={whatsapp}
-                      onChange={(e) => setWhatsapp(e.target.value)}
-                      placeholder="Ej: +54 9 ..."
-                    />
-                  </label>
-                  <label>
-                    <span>¿En qué etapa estás hoy?</span>
-                    <select value={etapa} onChange={(e) => setEtapa(e.target.value)}>
-                      <option value="Quiero empezar desde cero">Quiero empezar desde cero</option>
-                      <option value="Ya emprendo y quiero ordenar mis ventas">Ya emprendo y quiero ordenar mis ventas</option>
-                      <option value="Quiero potenciar mi marca personal">Quiero potenciar mi marca personal</option>
-                    </select>
-                  </label>
-                </div>
-
-                <button type="submit" className="curso-btn-primary curso-btn-submit">
-                  Sumarme a la lista de espera
-                </button>
-
-                {enviado && (
-                  <p className="curso-form-ok">
-                    ¡Listo, {nombre}! Se abrió WhatsApp con tus datos precargados para confirmar tu lugar en la lista de espera del 15 de marzo de 2027.
-                  </p>
-                )}
-              </form>
-            </div>
-          </div>
-        </section>
+          </>
+        )}
       </main>
 
       <style jsx>{`
@@ -380,11 +386,18 @@ export default function CursoPage() {
         .curso-hero-kicker { display: inline-block; font-size: 0.78rem; font-weight: 800; letter-spacing: 2.5px; color: #f9d976; margin-bottom: 0.85rem; }
         .curso-h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 900; line-height: 1.1; margin: 0 0 1.2rem; color: #ffffff !important; }
         .curso-hero-lead { font-size: 1.08rem; line-height: 1.72; color: #e2e8f0; max-width: 720px; margin: 0 0 1.6rem; }
-        .curso-pills { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 2rem; }
+        .curso-pills { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.5rem; }
         .curso-pills span { padding: 0.45rem 1.05rem; border-radius: 999px; border: 1px solid rgba(212, 175, 55, 0.65); color: #f7e7ce; font-size: 0.86rem; font-weight: 700; }
+        .curso-hero-summary { background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 16px; padding: 1.15rem 1.35rem; margin-bottom: 1.8rem; max-width: 780px; }
+        .curso-hero-summary-title { font-size: 0.88rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #f9d976; margin: 0 0 0.6rem; }
+        .curso-hero-benefits { list-style: none; padding: 0; margin: 0 0 0.85rem; display: flex; flex-direction: column; gap: 0.42rem; font-size: 0.88rem; line-height: 1.5; color: #e2e8f0; }
+        .curso-hero-benefits li strong { color: #ffffff; }
+        .curso-hero-esparavos { font-size: 0.86rem; line-height: 1.55; color: #f7e7ce; margin: 0; padding-top: 0.65rem; border-top: 1px solid rgba(212, 175, 55, 0.25); }
         .curso-hero-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 0.8rem; }
-        .curso-btn-primary { display: inline-block; padding: 0.95rem 2.2rem; border-radius: 999px; background: #111111; border: 1.5px solid #d4af37; color: #f7e7ce; font-weight: 800; font-size: 0.98rem; text-decoration: none; cursor: pointer; box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35); transition: transform 0.2s ease, background 0.2s ease; }
+        .curso-btn-primary { display: inline-block; padding: 0.95rem 2.2rem; border-radius: 999px; background: #111111; border: 1.5px solid #d4af37; color: #f7e7ce; font-weight: 800; font-size: 0.98rem; text-decoration: none; cursor: pointer; font-family: inherit; box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35); transition: transform 0.2s ease, background 0.2s ease; }
         .curso-btn-primary:hover { background: #1e2433; transform: translateY(-2px); }
+        .curso-btn-secondary { display: inline-block; padding: 0.95rem 2rem; border-radius: 999px; background: #ffffff; border: 1.5px solid #d4af37; color: #111111; font-weight: 800; font-size: 0.96rem; cursor: pointer; font-family: inherit; transition: transform 0.2s ease, background 0.2s ease; }
+        .curso-btn-secondary:hover { background: #faf6f0; transform: translateY(-2px); }
         .curso-hero-meta { font-size: 0.92rem; color: #cbd5e1; margin: 0; }
         .curso-hero-meta strong { color: #f9d976; }
 
