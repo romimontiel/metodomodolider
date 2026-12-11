@@ -196,6 +196,12 @@ export default function CursoPage() {
               <p className="curso-hero-esparavos">
                 <strong>¿Es para vos?</strong> Sí, si querés empezar un negocio y no sabés por dónde, o si ya emprendés pero sentís que no vendés o no vendés lo que podrías.
               </p>
+              <ul className="curso-hero-benefits" style={{ marginTop: "0.65rem", marginBottom: 0 }}>
+                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Emprendedores</strong></li>
+                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Empresarios que no logran crecer</strong></li>
+                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Profesionales que desean crear su Marca</strong></li>
+                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Negocios en general</strong></li>
+              </ul>
             </div>
 
             <div className="curso-hero-incluido">
