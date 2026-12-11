@@ -69,14 +69,14 @@ export default function RoadmapPage() {
               <li style={{ fontSize: "0.9rem", color: "#E2E8F0" }}><span style={{ color: "#34D399", fontWeight: "bold", marginRight: "0.5rem" }}>✓</span> Navega carpeta por carpeta para ver cada clase y material.</li>
             </ul>
             <a href="/campus#carpetas" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", background: "linear-gradient(135deg, #FFD700 0%, #D4AF37 100%)", color: "#000000", fontWeight: "900", padding: "0.85rem 1.8rem", borderRadius: "50px", textDecoration: "none", fontSize: "0.92rem", boxShadow: "0 4px 15px rgba(212, 175, 55, 0.3)" }}>
-              📂 Ir a las Carpetas de Estudio ↓
+               Ir a las Carpetas de Estudio ↓
             </a>
           </div>
 
           {/* 2. TU HOJA DE RUTA DE 3 PASOS PARA EMPEZAR */}
           <div style={{ background: "#FFFFFF", borderRadius: "16px", padding: "2.2rem", boxShadow: "0 10px 30px rgba(0, 0, 0, 0.15)", border: "1px solid rgba(212, 175, 55, 0.3)" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "0.6rem", marginBottom: "1.5rem" }}>
-              <span style={{ fontSize: "1.6rem" }}>🗺️</span>
+              <span style={{ fontSize: "1.6rem"}}></span>
               <h2 style={{ fontSize: "1.45rem", fontWeight: "900", color: "#0E121B", margin: 0 }}>Tu Hoja de Ruta de 3 Pasos para Empezar</h2>
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "1.5rem" }}>
@@ -107,7 +107,7 @@ export default function RoadmapPage() {
           {/* 3. METODOLOGÍA DEL CURSO: ¿CÓMO TRABAJAMOS EN ESTE PROGRAMA? */}
           <div style={{ background: "#FFFFFF", borderRadius: "16px", padding: "2.2rem", boxShadow: "0 10px 30px rgba(0, 0, 0, 0.15)", border: "1px solid rgba(212, 175, 55, 0.3)" }}>
             <div style={{ display: "inline-block", background: "rgba(212, 175, 55, 0.15)", border: "1px solid #D4AF37", padding: "0.25rem 0.8rem", borderRadius: "20px", fontSize: "0.75rem", fontWeight: "900", color: "#8A6D1C", marginBottom: "0.8rem", letterSpacing: "0.5px" }}>
-              ⚡ METODOLOGÍA DEL CURSO
+               METODOLOGÍA DEL CURSO
             </div>
             <h3 style={{ fontSize: "1.5rem", fontWeight: "900", color: "#0E121B", margin: "0 0 0.6rem" }}>¿Cómo trabajamos en este programa?</h3>
             <p style={{ color: "#475569", fontSize: "0.95rem", lineHeight: "1.6", margin: "0 0 1.6rem" }}>
@@ -116,7 +116,7 @@ export default function RoadmapPage() {
 
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "1.2rem" }}>
               <div style={{ background: "#F8FAFC", padding: "1.4rem", borderRadius: "12px", border: "1px solid #E2E8F0" }}>
-                <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem" }}>🎬</div>
+                <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem"}}></div>
                 <strong style={{ fontSize: "0.98rem", color: "#0E121B", display: "block", marginBottom: "0.4rem" }}>Videos, Podcasts y Workbooks precisos:</strong>
                 <p style={{ fontSize: "0.86rem", color: "#475569", lineHeight: "1.55", margin: 0 }}>
                   Videos, podcasts y workbook precisos que impulsan tu formación en mentalidad de empresaria, conducen y apoyan en tus reflexiones diarias sobre tu negocio y te guían durante tu participación en el coaching grupal semanal online.
@@ -124,7 +124,7 @@ export default function RoadmapPage() {
               </div>
 
               <div style={{ background: "#F8FAFC", padding: "1.4rem", borderRadius: "12px", border: "1px solid #E2E8F0" }}>
-                <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem" }}>🧠</div>
+                <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem"}}></div>
                 <strong style={{ fontSize: "0.98rem", color: "#0E121B", display: "block", marginBottom: "0.4rem" }}>Coaching Grupal Online Semanal:</strong>
                 <p style={{ fontSize: "0.86rem", color: "#475569", lineHeight: "1.55", margin: 0 }}>
                   Un espacio en vivo que te reúne con otras emprendedoras y junto a la mentora <strong>Romina Lorena Montiel</strong> se crea un espacio de coaching de mentalidad, autoliderazgo y desarrollo de negocios.
@@ -132,7 +132,7 @@ export default function RoadmapPage() {
               </div>
 
               <div style={{ background: "#F8FAFC", padding: "1.4rem", borderRadius: "12px", border: "1px solid #E2E8F0" }}>
-                <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem" }}>👥</div>
+                <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem"}}></div>
                 <strong style={{ fontSize: "0.98rem", color: "#0E121B", display: "block", marginBottom: "0.4rem" }}>El Poder del Movimiento Grupal:</strong>
                 <p style={{ fontSize: "0.86rem", color: "#475569", lineHeight: "1.55", margin: 0 }}>
                   Apertura mental al vincularte con otras emprendedoras, escuchando y compartiendo problemáticas, retos, aprendizajes y éxitos colectivos.
@@ -144,7 +144,7 @@ export default function RoadmapPage() {
           {/* 4. MATERIAL OFICIAL: ARQUITECTURA DE MARCA MODO LÍDER */}
           <div style={{ background: "#FFFFFF", borderRadius: "16px", padding: "2.2rem", boxShadow: "0 10px 30px rgba(0, 0, 0, 0.15)", border: "1px solid rgba(212, 175, 55, 0.3)" }}>
             <div style={{ display: "inline-block", background: "rgba(233, 69, 96, 0.15)", border: "1px solid #E94560", padding: "0.25rem 0.8rem", borderRadius: "20px", fontSize: "0.75rem", fontWeight: "900", color: "#E94560", marginBottom: "0.8rem", letterSpacing: "0.5px" }}>
-              📄 DOCUMENTO INSTITUCIONAL OFICIAL
+               DOCUMENTO INSTITUCIONAL OFICIAL
             </div>
             <h3 style={{ fontSize: "1.5rem", fontWeight: "900", color: "#0E121B", margin: "0 0 0.6rem" }}>Arquitectura de Marca Modo Líder</h3>
             <p style={{ color: "#475569", fontSize: "0.95rem", lineHeight: "1.6", margin: "0 0 1.6rem" }}>
@@ -164,10 +164,10 @@ export default function RoadmapPage() {
               </p>
               <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
                 <a href="/Modo-Lider-Arquitectura-de-Marca.pdf" target="_blank" rel="noopener noreferrer" style={{ flex: 1, minWidth: "140px", justifyContent: "center", background: "#0F172A", color: "#FFFFFF", border: "1.5px solid #0F172A", fontWeight: "700", padding: "0.75rem 1.4rem", borderRadius: "8px", textDecoration: "none", display: "flex", alignItems: "center", gap: "0.5rem" }}>
-                  <span>👁️ Ver Online</span>
+                  <span>Ver Online</span>
                 </a>
                 <a href="/Modo-Lider-Arquitectura-de-Marca.pdf" download="Modo_Lider_Arquitectura_de_Marca.pdf" style={{ flex: 1, minWidth: "140px", justifyContent: "center", background: "linear-gradient(135deg, #FFD700 0%, #D4AF37 100%)", color: "#000000", fontWeight: "900", padding: "0.75rem 1.4rem", borderRadius: "8px", textDecoration: "none", display: "flex", alignItems: "center", gap: "0.5rem", boxShadow: "0 4px 15px rgba(212, 175, 55, 0.3)" }}>
-                  <span>⬇️ Descargar</span>
+                  <span>⬇ Descargar</span>
                 </a>
               </div>
             </div>
@@ -196,7 +196,7 @@ export default function RoadmapPage() {
             {/* Pilar 1 */}
             <div className="roadmap-pilar-card roadmap-animate roadmap-delay-1" style={{ backgroundColor: '#ffffff' }}>
               <span className="roadmap-pilar-number">01</span>
-              <span className="roadmap-pilar-emoji">❤️</span>
+              <span className="roadmap-pilar-emoji"></span>
               <h3 className="roadmap-pilar-title">Propósito</h3>
               <p className="roadmap-pilar-desc">Sé para qué hago lo que hago.</p>
             </div>
@@ -204,7 +204,7 @@ export default function RoadmapPage() {
             {/* Pilar 2 */}
             <div className="roadmap-pilar-card roadmap-animate roadmap-delay-2" style={{ backgroundColor: '#ffffff' }}>
               <span className="roadmap-pilar-number">02</span>
-              <span className="roadmap-pilar-emoji">🧭</span>
+              <span className="roadmap-pilar-emoji"></span>
               <h3 className="roadmap-pilar-title">Dirección</h3>
               <p className="roadmap-pilar-desc">Sé hacia dónde voy y qué quiero construir.</p>
             </div>
@@ -212,7 +212,7 @@ export default function RoadmapPage() {
             {/* Pilar 3 */}
             <div className="roadmap-pilar-card roadmap-animate roadmap-delay-3" style={{ backgroundColor: '#ffffff' }}>
               <span className="roadmap-pilar-number">03</span>
-              <span className="roadmap-pilar-emoji">🧠</span>
+              <span className="roadmap-pilar-emoji"></span>
               <h3 className="roadmap-pilar-title">Mente</h3>
               <p className="roadmap-pilar-desc">Transformo mi manera de pensar para lograr lo que deseo para mí y para mi negocio.</p>
             </div>
@@ -220,7 +220,7 @@ export default function RoadmapPage() {
             {/* Pilar 4 */}
             <div className="roadmap-pilar-card roadmap-animate roadmap-delay-4" style={{ backgroundColor: '#ffffff' }}>
               <span className="roadmap-pilar-number">04</span>
-              <span className="roadmap-pilar-emoji">💡</span>
+              <span className="roadmap-pilar-emoji"></span>
               <h3 className="roadmap-pilar-title">Claridad</h3>
               <p className="roadmap-pilar-desc">Entiendo lo que doy y quiénes son mis clientes, y desde este lugar de claridad acciono hacia donde quiero ir.</p>
             </div>
@@ -228,7 +228,7 @@ export default function RoadmapPage() {
             {/* Pilar 5: Propuestas de Valor y Ventas */}
             <div className="roadmap-pilar-card roadmap-animate roadmap-delay-5" style={{ backgroundColor: '#ffffff' }}>
               <span className="roadmap-pilar-number">05</span>
-              <span className="roadmap-pilar-emoji">💰</span>
+              <span className="roadmap-pilar-emoji"></span>
               <h3 className="roadmap-pilar-title">Propuestas de Valor y Ventas</h3>
               <p className="roadmap-pilar-desc">Convierto el valor que aporto en propuestas que puedo vender, comunicándolas con claridad y sencillez.</p>
             </div>
@@ -236,7 +236,7 @@ export default function RoadmapPage() {
             {/* Pilar 6: Estrategia */}
             <div className="roadmap-pilar-card roadmap-animate roadmap-delay-6" style={{ backgroundColor: '#ffffff' }}>
               <span className="roadmap-pilar-number">06</span>
-              <span className="roadmap-pilar-emoji">🎯</span>
+              <span className="roadmap-pilar-emoji"></span>
               <h3 className="roadmap-pilar-title">Estrategia</h3>
               <p className="roadmap-pilar-desc">Avanzo de manera equilibrada en los diferentes aspectos que mi negocio necesita: producto, procesos, calidad, comunicación, marca, ventas y finanzas sostenibles.</p>
             </div>
@@ -245,11 +245,11 @@ export default function RoadmapPage() {
             <div className="roadmap-pilar-card roadmap-pilar-transversal roadmap-animate roadmap-delay-7" style={{ background: 'linear-gradient(135deg, #FFFFFF 0%, #FAF6EE 100%)' }}>
               <span className="roadmap-pilar-number">07</span>
               <div className="roadmap-transversal-badge">
-                <span>⚡ EJE TRANSVERSAL A TODO EL MÉTODO</span>
+                <span>EJE TRANSVERSAL A TODO EL MÉTODO</span>
               </div>
               <div className="roadmap-transversal-content">
                 <div className="roadmap-transversal-icon-wrap">
-                  <span className="roadmap-pilar-emoji" style={{ marginBottom: 0 }}>⚡</span>
+                  <span className="roadmap-pilar-emoji"style={{ marginBottom: 0 }}></span>
                   <h3 className="roadmap-transversal-title">Acción</h3>
                 </div>
                 <p className="roadmap-transversal-desc">
@@ -309,7 +309,7 @@ export default function RoadmapPage() {
             {/* ═══ BLOQUE 1 — ME LIDERO ═══ */}
             <div className="roadmap-bloque">
               <div className="roadmap-bloque-header">
-                <span className="roadmap-bloque-emoji">🌱</span>
+                <span className="roadmap-bloque-emoji"></span>
                 <div style={{ flex: 1 }}>
                   <div className="roadmap-bloque-number">Bloque 1</div>
                   <h3 className="roadmap-bloque-name">Me Lidero</h3>
@@ -325,7 +325,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">¿Qué es ser una emprendedora consciente?</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;Dejo de esperar que mi negocio me transforme y empiezo a transformarme para liderarlo. Mientras construyo mi negocio, preparo y transformo mi mente para convertirme en una emprendedora con mentalidad de empresaria.&rdquo;
                       </p>
@@ -338,7 +338,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Mi negocio con propósito</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;Mi propósito no es solo lo que quiero hacer; es el valor que decido aportar.&rdquo;
                       </p>
@@ -351,7 +351,7 @@ export default function RoadmapPage() {
                       borderRadius: '0 10px 10px 0',
                     }}>
                       <p style={{ fontWeight: 800, fontSize: '0.82rem', color: '#B47C13', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '0.5rem' }}>
-                        🎯 Enfoque de Valor: Las 3 preguntas que definen tu propósito real
+                         Enfoque de Valor: Las 3 preguntas que definen tu propósito real
                       </p>
                       <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
                         <li style={{ fontSize: '0.86rem', color: '#4A3B32', fontWeight: 600, display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}>
@@ -376,7 +376,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Salir de las limitaciones mentales y la procrastinación y generar una mentalidad de autoliderazgo interno</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;No necesito sentirme preparada para actuar; necesito aprender a actuar aun cuando aparezca el miedo.&rdquo;
                       </p>
@@ -389,7 +389,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Creencias limitantes: las historias que bloquean mi negocio</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;No todo lo que pienso sobre mí, el dinero o las ventas es verdad.&rdquo;
                       </p>
@@ -402,7 +402,7 @@ export default function RoadmapPage() {
             {/* ═══ BLOQUE 2 — CONSTRUYO ═══ */}
             <div className="roadmap-bloque">
               <div className="roadmap-bloque-header">
-                <span className="roadmap-bloque-emoji">🎯</span>
+                <span className="roadmap-bloque-emoji"></span>
                 <div>
                   <div className="roadmap-bloque-number">Bloque 2</div>
                   <h3 className="roadmap-bloque-name">Construyo</h3>
@@ -415,7 +415,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">De la idea al negocio: ¿qué problema estoy resolviendo?</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;No construyo un negocio alrededor de lo que quiero vender, sino del valor que puedo resolver.&rdquo;
                       </p>
@@ -428,7 +428,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Mi cliente ideal: dejar de querer venderle a todo el mundo</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;Elegir a quién sirvo no limita mi negocio: lo hace más claro.&rdquo;
                       </p>
@@ -441,7 +441,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Propuesta de valor: ¿por qué deberían elegirme?</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;No necesito convencer; necesito comunicar claramente el valor que aporto.&rdquo;
                       </p>
@@ -454,7 +454,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Mi oferta: qué vendo realmente y cómo la construyo</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;Una oferta clara facilita que el cliente comprenda y decida.&rdquo;
                       </p>
@@ -467,7 +467,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Modelo de negocio: transformar una idea en ingresos</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;Tener propósito y generar dinero pueden —y deben— convivir.&rdquo;
                       </p>
@@ -480,7 +480,7 @@ export default function RoadmapPage() {
             {/* ═══ BLOQUE 3 — ME HAGO VISIBLE ═══ */}
             <div className="roadmap-bloque">
               <div className="roadmap-bloque-header">
-                <span className="roadmap-bloque-emoji">📣</span>
+                <span className="roadmap-bloque-emoji"></span>
                 <div>
                   <div className="roadmap-bloque-number">Bloque 3</div>
                   <h3 className="roadmap-bloque-name">Me Hago Visible</h3>
@@ -493,7 +493,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Marca y posicionamiento: cómo quiero ser reconocida</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;No necesito parecerme a otros; necesito ser reconocible por lo que hago diferente.&rdquo;
                       </p>
@@ -506,7 +506,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Comunicar para conectar: el mensaje de mi negocio</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;Comunicar no es hablar de mí: es ayudar a mi cliente a comprender por qué puedo ayudarlo.&rdquo;
                       </p>
@@ -519,7 +519,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Contenido que atrae: dejar de publicar por publicar</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;No creo contenido para estar presente; creo contenido para generar conexión, confianza y acción.&rdquo;
                       </p>
@@ -532,7 +532,7 @@ export default function RoadmapPage() {
             {/* ═══ BLOQUE 4 — DINERO Y VENTAS ═══ */}
             <div className="roadmap-bloque">
               <div className="roadmap-bloque-header">
-                <span className="roadmap-bloque-emoji">💰</span>
+                <span className="roadmap-bloque-emoji"></span>
                 <div>
                   <div className="roadmap-bloque-number">Bloque 4</div>
                   <h3 className="roadmap-bloque-name">Dinero y Ventas</h3>
@@ -545,7 +545,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Dinero, precios y rentabilidad: hacer sostenible mi negocio</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;El dinero no contradice mi propósito: permite que mi proyecto exista y crezca.&rdquo;
                       </p>
@@ -558,7 +558,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Mentalidad de ventas: vender sin miedo ni culpa</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;Vender no es molestar; es ofrecer una solución a quien la necesita.&rdquo;
                       </p>
@@ -571,7 +571,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">Vender conectando: conversación, objeciones y cierre</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;No tengo que perseguir clientes; tengo que aprender a acompañarlos a decidir.&rdquo;
                       </p>
@@ -584,7 +584,7 @@ export default function RoadmapPage() {
             {/* ═══ BLOQUE 5 — ME CONVIERTO EN MODO LÍDER ═══ */}
             <div className="roadmap-bloque">
               <div className="roadmap-bloque-header">
-                <span className="roadmap-bloque-emoji">👑</span>
+                <span className="roadmap-bloque-emoji"></span>
                 <div>
                   <div className="roadmap-bloque-number">Bloque 5</div>
                   <h3 className="roadmap-bloque-name">Me Convierto en Modo Líder</h3>
@@ -597,7 +597,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">De emprendedora a empresaria: orden, procesos y Modo Líder</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;Mi negocio no puede depender permanentemente de mi esfuerzo: tengo que aprender a liderarlo.&rdquo;
                       </p>
@@ -610,7 +610,7 @@ export default function RoadmapPage() {
                   <div className="roadmap-clase-content">
                     <h4 className="roadmap-clase-title">De cero a impacto y ventas: mi plan de acción</h4>
                     <div className="roadmap-clase-mentalidad">
-                      <span className="roadmap-clase-mentalidad-icon">🧠</span>
+                      <span className="roadmap-clase-mentalidad-icon"></span>
                       <p className="roadmap-clase-mentalidad-text">
                         &ldquo;Dejo de acumular información y empiezo a convertir claridad en decisiones y decisiones en resultados.&rdquo;
                       </p>

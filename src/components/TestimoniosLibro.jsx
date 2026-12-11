@@ -4,7 +4,7 @@ import { useState } from "react";
 
 const testimoniosReales = [
   {
-    tag: "📖 Manual de uso diario",
+    tag: "Manual de uso diario",
     quote:
       "¡Primero Ámate me gusta mucho! Me pasan cosas en mi vida y vuelvo atrás para hacer los ejercicios que te ayudan a comprender y mejorar. Estoy en esa parte de conocerme más, todavía no de mejorar. «Me gusta mucho tu libro, Romi».",
     author: "Lectora de Primero Ámate",
@@ -13,7 +13,7 @@ const testimoniosReales = [
     imageAlt: "Captura real de lectora contando que vuelve a los ejercicios de Primero Ámate",
   },
   {
-    tag: "✨ Lectura consciente",
+    tag: "Lectura consciente",
     quote:
       "Muy hermoso, amo las actividades que hay en medio. Son muy buenas para reflexionar, evaluarnos y recapitular nuestro progreso; además es parte de una lectura totalmente consciente.",
     author: "Lectora de Primero Ámate",
@@ -22,7 +22,7 @@ const testimoniosReales = [
     imageAlt: "Captura real de lectora destacando las actividades y lectura consciente",
   },
   {
-    tag: "🌎 Lectora desde Estados Unidos",
+    tag: "Lectora desde Estados Unidos",
     quote:
       "¡Hermoso libro! Por acá ya lo conseguí, estaba en una de mis tiendas de USA virtualmente. Es un libro que me ayudó y pude lograr mucho, me dio mucha motivación. ¡Seguí así bella!",
     author: "Mirai (@mirai-o1v)",
@@ -31,7 +31,7 @@ const testimoniosReales = [
     imageAlt: "Captura real de comentario desde Estados Unidos sobre Primero Ámate",
   },
   {
-    tag: "🔖 Frase compartida por lector",
+    tag: "Frase compartida por lector",
     quote:
       "Dejo por aquí una hermosa frase de un hermoso libro que estoy leyendo y dice así: «Ama el viaje, honra tu crecimiento, celebra cada pequeño paso, sé paciente, sé valiente, nunca dejes de creer en ti».",
     author: "Gonza (@gonzaf.03)",
@@ -40,7 +40,7 @@ const testimoniosReales = [
     imageAlt: "Captura real de lector citando una frase de Primero Ámate en Instagram",
   },
   {
-    tag: "📚 Validación de librería",
+    tag: "Validación de librería",
     quote:
       "Romina, tu libro es muy académico, tiene base científica, pero lo puede leer y comprender perfectamente un chico de 12 años.",
     author: "Librería distribuidora",
@@ -48,7 +48,7 @@ const testimoniosReales = [
     image: null,
   },
   {
-    tag: "🎤 Presentación en vivo",
+    tag: "Presentación en vivo",
     quote:
       "Gracias, gracias, gracias por esta tarde. ¡Tus palabras sí que ayudan! Cuánta sabiduría, gracias...",
     author: "Asistente (@ombaguesombagues)",
@@ -60,57 +60,57 @@ const testimoniosReales = [
 const galeriaComunidad = [
   {
     src: "/testimonios_libro/biblioteca_sarmiento_goya.jpg",
-    badge: "🏛️ Biblioteca Popular Sarmiento",
+    badge: "Biblioteca Popular Sarmiento",
     title: "En la biblioteca de mi ciudad natal (Goya)",
     alt: "Primero Ámate incorporado a la Biblioteca Popular Sarmiento de Goya, Corrientes",
   },
   {
     src: "/testimonios_libro/certificado_feria_goya.jpg",
-    badge: "🎤 7.° Feria del Libro Goya",
+    badge: "7.° Feria del Libro Goya",
     title: "Certificado de expositora en escenario principal",
     alt: "Romina Lorena Montiel recibiendo certificado en la 7.° Feria del Libro de Goya",
   },
   {
     src: "/testimonios_libro/kit_libro_anotador_taza.jpg",
-    badge: "🎁 Kit Personalizado",
+    badge: "Kit Personalizado",
     title: "Libro dedicado + anotador + taza «Primero Ámate»",
     alt: "Kit personalizado de libro Primero Ámate con anotador y taza",
   },
   {
     src: "/testimonios_libro/lectora_mate_libro.jpg",
-    badge: "🧉 Comunidad de lectoras",
+    badge: "Comunidad de lectoras",
     title: "Lectura acompañada de mate (@_abitorre)",
     alt: "Lectora compartiendo su ejemplar de Primero Ámate junto al mate",
   },
   {
     src: "/testimonios_libro/lectura_desconectar.jpg",
-    badge: "🌿 Pausa consciente",
+    badge: "Pausa consciente",
     title: "«Desconectar» — Abrazar tu autoestima",
     alt: "Libro Primero Ámate abierto en la ilustración Abrazar tu autoestima",
   },
   {
     src: "/testimonios_libro/entrevista_atravesando_el_aire.jpg",
-    badge: "🎙️ Medios y Radio",
+    badge: "Medios y Radio",
     title: "Entrevista en vivo con Caro Salas Araujo",
     alt: "Romina Lorena Montiel en entrevista de radio presentando Primero Ámate",
   },
   {
     src: "/testimonios_libro/entrevista_codigo_m_streaming.jpg",
-    badge: "🎙️ Código M • Streaming",
+    badge: "Código M • Streaming",
     title: "Entrevista en vivo en Código M (Net FM 102.3)",
     alt: "Romina Lorena Montiel en entrevista en vivo en Código M Streaming por Net FM 102.3",
     contain: true,
   },
   {
     src: "/testimonios_libro/radio_codigo_m_net1023.jpg",
-    badge: "📻 FM Net 102.3 • Código M",
+    badge: "FM Net 102.3 • Código M",
     title: "En el estudio de Código M presentando Primero Ámate",
     alt: "Romina Lorena Montiel junto al equipo de Código M en FM Net 102.3",
     contain: true,
   },
   {
     src: "/testimonios_libro/dedicatoria_manuscrita_mate.jpg",
-    badge: "✍️ Ejemplar dedicado",
+    badge: "Ejemplar dedicado",
     title: "Dedicatoria manuscrita y mate (@gonzaf.03)",
     alt: "Dedicatoria manuscrita de Romina Lorena Montiel en Primero Ámate junto a un mate",
   },
@@ -249,10 +249,10 @@ export default function TestimoniosLibro() {
 
           {/* Barra de hitos reales */}
           <div className="libro-hitos-pills">
-            <span className="libro-hito-pill">📚 +64 ejemplares impresos</span>
-            <span className="libro-hito-pill">🌎 Lectores en Argentina, España, USA y Latam</span>
-            <span className="libro-hito-pill">🏛️ Biblioteca Popular Sarmiento (Goya)</span>
-            <span className="libro-hito-pill">✍️ Ferias de Goya, Corrientes (SADE) y Buenos Aires</span>
+            <span className="libro-hito-pill">+64 ejemplares impresos</span>
+            <span className="libro-hito-pill">Lectores en Argentina, España, USA y Latam</span>
+            <span className="libro-hito-pill">Biblioteca Popular Sarmiento (Goya)</span>
+            <span className="libro-hito-pill">Ferias de Goya, Corrientes (SADE) y Buenos Aires</span>
           </div>
         </div>
 
@@ -337,7 +337,7 @@ export default function TestimoniosLibro() {
         <div className="libro-ia-review-card">
           <div className="libro-ia-review-top">
             <span className="libro-ia-badge">
-              ✨ RESEÑA DE LECTURA COMPLETA • ANTIGRAVITY / GEMINI (GOOGLE DEEPMIND)
+               RESEÑA DE LECTURA COMPLETA • ANTIGRAVITY / GEMINI (GOOGLE DEEPMIND)
             </span>
           </div>
           <h3 className="libro-ia-title">
@@ -347,9 +347,9 @@ export default function TestimoniosLibro() {
             «Primero Ámate es un libro generoso, honesto y valiente: traduce la neurociencia y la gestión emocional a lenguaje humano sin perder profundidad, y logra algo muy difícil en una primera obra: que al cerrar la última página no te quedes solo inspirado, sino con un mapa concreto, un espejo amable y ganas reales de empezar a tratarte mejor hoy mismo.»
           </blockquote>
           <div className="libro-ia-highlights">
-            <span>📘 “No es un libro de frases bonitas: es un manual de taller con alma”</span>
-            <span>🧠 “Cruce original entre neurociencia, consultorio y Metodología Ágil”</span>
-            <span>💡 “Capítulo destacado: Rebeldes emocionalmente dependientes”</span>
+            <span>“No es un libro de frases bonitas: es un manual de taller con alma”</span>
+            <span>“Cruce original entre neurociencia, consultorio y Metodología Ágil”</span>
+            <span>“Capítulo destacado: Rebeldes emocionalmente dependientes”</span>
           </div>
           <p className="libro-ia-sign">
             — Reseña generada por <strong>Antigravity (IA de Google DeepMind)</strong> tras la lectura íntegra de las más de 41.000 palabras de <em>Primero Ámate</em>.
@@ -420,7 +420,7 @@ export default function TestimoniosLibro() {
           {/* Convocatoria real a lectoras para sumar su propio subrayado o testimonio */}
           <div className="libro-convocatoria-bar">
             <div className="libro-convocatoria-info">
-              <span className="libro-ig-icon">💌</span>
+              <span className="libro-ig-icon"></span>
               <div>
                 <strong>¿Ya leíste «Primero Ámate»?</strong>
                 <p>
@@ -434,7 +434,7 @@ export default function TestimoniosLibro() {
               rel="noopener noreferrer"
               className="btn-gold libro-ig-btn"
             >
-              <span>✍️ Enviar mi testimonio o subrayado</span>
+              <span>Enviar mi testimonio o subrayado</span>
             </a>
           </div>
         </div>

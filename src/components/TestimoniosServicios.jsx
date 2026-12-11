@@ -6,7 +6,7 @@ import Link from "next/link";
 const categorias = [
   {
     id: "curso",
-    label: "🚀 Curso Emprender desde Cero",
+    label: "Curso Emprender desde Cero",
     eyebrow: "ALUMNAS DEL CURSO • EMPRENDER DE CERO A IMPACTO Y VENTAS",
     subtitle:
       "Emprendedoras que pasaron del caos mental y la improvisación a tener claridad de negocio, propuesta de valor y plan de acción.",
@@ -120,7 +120,7 @@ const categorias = [
   },
   {
     id: "talleres",
-    label: "🧠 Talleres Neuroeducativos & Mindfulness",
+    label: "Talleres Neuroeducativos & Mindfulness",
     eyebrow: "TALLERES NEUROEDUCATIVOS • EDUCACIÓN EMOCIONAL Y MINDFULNESS",
     subtitle:
       "Más de 6 años de talleres vivenciales y programas grupales combinando neurociencia, gestión emocional, respiración consciente y meditación.",
@@ -192,7 +192,7 @@ const categorias = [
   },
   {
     id: "sesiones",
-    label: "👑 Consultorio & Sesiones 1 a 1",
+    label: "Consultorio & Sesiones 1 a 1",
     eyebrow: "ACOMPAÑAMIENTO PERSONALIZADO • CONSULTORIO, HIT MENTAL Y COACHING 1 A 1",
     subtitle:
       "Procesos privados y confidenciales para destrabar bloqueos profundos, transformar hábitos y recuperar claridad personal y profesional.",
@@ -413,7 +413,7 @@ export default function TestimoniosServicios() {
       {/* Barra inferior: acceso a testimonios del libro + enviar testimonio */}
       <div className="libro-convocatoria-bar" style={{ background: "#FFFFFF" }}>
         <div className="libro-convocatoria-info">
-          <span className="libro-ig-icon">📖</span>
+          <span className="libro-ig-icon"></span>
           <div>
             <strong>¿Querés ver también los testimonios del libro «Primero Ámate»?</strong>
             <p>

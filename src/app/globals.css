@@ -130,10 +130,25 @@
             box-shadow: 0 10px 24px rgba(17, 17, 17, 0.22);
         }
 
+        .nav-link-access {
+            background: #FFFFFF;
+            border: 1.5px solid #D4AF37;
+            color: #111111;
+            font-weight: 800;
+            border-radius: 999px;
+            box-shadow: 0 6px 16px rgba(212, 175, 55, 0.2);
+        }
+
         .nav-link-item:hover {
             transform: translateY(-2px);
             background: #1C1F2A;
             color: #FFFFFF;
+        }
+
+        .nav-link-access:hover {
+            transform: translateY(-2px);
+            background: #FAF6F0;
+            color: #000000;
         }
 
         /* --- HERO SECTION NATIVA INTEGRADA (FONDO CREMA EDITORIAL) --- */
@@ -2198,13 +2213,14 @@
         }
 
         .libro-ia-quote {
-            font-family: var(--font-display);
-            font-size: clamp(1.2rem, 2.4vw, 1.58rem);
-            line-height: 1.65;
-            color: #FFFFFF;
+            font-family: var(--font-body);
+            font-size: clamp(1.12rem, 2.1vw, 1.38rem);
+            font-weight: 400;
+            line-height: 1.7;
+            color: #F3F4F6;
             max-width: 860px;
             margin: 0 auto 1.8rem auto;
-            font-style: italic;
+            font-style: normal;
         }
 
         .libro-ia-highlights {

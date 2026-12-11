@@ -89,7 +89,7 @@ export default function CampusClient() {
         <div className="header-inner">
             <div className="brand-area">
                 <a href="#inicio" className="campus-logo-badge">
-                    <div className="logo-icon-box">👑</div>
+                    <div className="logo-icon-box"></div>
                     <div className="logo-text-group">
                         <span className="campus-title">CAMPUS MODO LIDER</span>
                         <span className="campus-subtitle">Portal de Estudio Exclusivo de Alumnas</span>
@@ -103,7 +103,7 @@ export default function CampusClient() {
                     <span>Alumna Activa • Cohorte 2026</span>
                 </div>
                 <a href="https://wa.me/5491130190250?text=Hola%20Romina,%20soy%20alumna%20del%20Campus%20Modo%20Líder%20y%20tengo%20una%20consulta" target="_blank" rel="noopener noreferrer" className="btn-whatsapp-support">
-                    <span>💬 WhatsApp con Romina</span>
+                    <span>WhatsApp con Romina</span>
                 </a>
             </div>
         </div>
@@ -116,7 +116,7 @@ export default function CampusClient() {
             <div className="course-hero-left">
                 <div className="course-hero-text">
                     <div style={{ "display": "inline-flex", "alignItems": "center", "gap": "0.5rem", "background": "rgba(212, 175, 55, 0.15)", "border": "1px solid var(--border-gold)", "padding": "0.25rem 0.8rem", "borderRadius": "50px", "fontSize": "0.72rem", "fontWeight": "800", "color": "var(--gold-light)", "marginBottom": "0.8rem", "textTransform": "uppercase" }}>
-                        ✨ Formación Oficial
+                         Formación Oficial
                     </div>
                     <h1>CURSO: <span>EMPRENDER DE CERO A IMPACTO Y VENTAS</span></h1>
                     <div className="course-hero-author">
@@ -127,11 +127,11 @@ export default function CampusClient() {
 
                 <div className="course-stats-badges">
                     <div className="stat-badge">
-                        <span className="num">🎬 10+</span>
+                        <span className="num">10+</span>
                         <span className="label">Videos Reales</span>
                     </div>
                     <div className="stat-badge">
-                        <span className="num">🎙️ PODCASTS</span>
+                        <span className="num">PODCASTS</span>
                         <span className="label">Desafíos Prácticos y +</span>
                     </div>
                     <div className="stat-badge">
@@ -157,7 +157,7 @@ export default function CampusClient() {
         <section className="welcome-section" id="bienvenida">
             <div className="section-header-row">
                 <div className="section-title-group">
-                    <span className="section-icon">🎬</span>
+                    <span className="section-icon"></span>
                     <h2 className="section-title">Espacio del Video de Bienvenida</h2>
                 </div>
                 <span className="section-badge">Paso 1 Obligatorio</span>
@@ -196,7 +196,7 @@ export default function CampusClient() {
                         onClick={() => setShowRoadmap(!showRoadmap)} 
                         title="Desplegar Tu Hoja de Ruta y Formalidades del Curso"
                     >
-                        <span style={{ fontSize: "1.35rem" }}>🗺️</span>
+                        <span style={{ fontSize: "1.35rem"}}></span>
                         <span>Tu Hoja de Ruta &amp; Formalidades del Curso</span>
                         <span className="btn-arrow" style={{ fontSize: "1.2rem", fontWeight: "900", marginLeft: "0.3rem" }}>
                             {showRoadmap ? '↑' : '↓'}
@@ -235,7 +235,7 @@ export default function CampusClient() {
                 </div>
                 <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", alignItems: "center" }}>
                     <a href="#carpetas" className="btn-start-now" onClick={() => switchFolder('intro')} style={{ maxWidth: "320px" }}>
-                        📂 Ir a las Carpetas de Estudio ↓
+                         Ir a las Carpetas de Estudio ↓
                     </a>
                     <button type="button" onClick={() => setShowRoadmap(false)} style={{ background: "rgba(255,255,255,0.08)", color: "#CBD5E1", border: "1px solid rgba(255,255,255,0.2)", padding: "0.8rem 1.6rem", borderRadius: "50px", fontWeight: 700, cursor: "pointer", fontSize: "0.85rem", fontFamily: "'Montserrat', sans-serif" }}>
                         ↑ Ocultar Formalidades
@@ -249,7 +249,7 @@ export default function CampusClient() {
             {/* 2. TU HOJA DE RUTA DE 3 PASOS PARA EMPEZAR */}
             <div className="manifesto-card" style={{ marginBottom: 0 }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "0.6rem", marginBottom: "1.4rem" }}>
-                    <span style={{ fontSize: "1.5rem" }}>🗺️</span>
+                    <span style={{ fontSize: "1.5rem"}}></span>
                     <h2 style={{ fontSize: "1.4rem", fontWeight: 900, color: "#0E121B", margin: 0 }}>Tu Hoja de Ruta de 3 Pasos para Empezar</h2>
                 </div>
                 <div className="roadmap-steps-grid">
@@ -280,7 +280,7 @@ export default function CampusClient() {
             {/* 3. METODOLOGÍA DEL CURSO: ¿CÓMO TRABAJAMOS EN ESTE PROGRAMA? */}
             <div className="manifesto-card" style={{ marginBottom: 0 }}>
                 <div style={{ display: "inline-block", background: "rgba(212, 175, 55, 0.15)", border: "1px solid #D4AF37", padding: "0.25rem 0.8rem", borderRadius: "20px", fontSize: "0.75rem", fontWeight: 900, color: "#8A6D1C", marginBottom: "0.8rem", letterSpacing: "0.5px" }}>
-                    ⚡ METODOLOGÍA DEL CURSO
+                     METODOLOGÍA DEL CURSO
                 </div>
                 <h3 style={{ fontSize: "1.45rem", fontWeight: 900, color: "#0E121B", margin: "0 0 0.6rem" }}>¿Cómo trabajamos en este programa?</h3>
                 <p style={{ color: "#475569", fontSize: "0.95rem", lineHeight: 1.6, margin: "0 0 1.5rem" }}>
@@ -289,7 +289,7 @@ export default function CampusClient() {
 
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "1.2rem" }}>
                     <div style={{ background: "#F8FAFC", padding: "1.4rem", borderRadius: "12px", border: "1px solid #E2E8F0" }}>
-                        <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem" }}>🎬</div>
+                        <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem"}}></div>
                         <strong style={{ fontSize: "0.98rem", color: "#0E121B", display: "block", marginBottom: "0.4rem" }}>Videos, Podcasts y Workbooks precisos:</strong>
                         <p style={{ fontSize: "0.86rem", color: "#475569", lineHeight: 1.55, margin: 0 }}>
                             Videos, podcasts y workbook precisos que impulsan tu formación en mentalidad de empresaria, conducen y apoyan en tus reflexiones diarias sobre tu negocio y te guían durante tu participación en el coaching grupal semanal online.
@@ -297,7 +297,7 @@ export default function CampusClient() {
                     </div>
 
                     <div style={{ background: "#F8FAFC", padding: "1.4rem", borderRadius: "12px", border: "1px solid #E2E8F0" }}>
-                        <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem" }}>🧠</div>
+                        <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem"}}></div>
                         <strong style={{ fontSize: "0.98rem", color: "#0E121B", display: "block", marginBottom: "0.4rem" }}>Coaching Grupal Online Semanal:</strong>
                         <p style={{ fontSize: "0.86rem", color: "#475569", lineHeight: 1.55, margin: 0 }}>
                             Un espacio en vivo que te reúne con otras emprendedoras y junto a la mentora <strong>Romina Lorena Montiel</strong> se crea un espacio de coaching de mentalidad, autoliderazgo y desarrollo de negocios.
@@ -305,7 +305,7 @@ export default function CampusClient() {
                     </div>
 
                     <div style={{ background: "#F8FAFC", padding: "1.4rem", borderRadius: "12px", border: "1px solid #E2E8F0" }}>
-                        <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem" }}>👥</div>
+                        <div style={{ fontSize: "1.8rem", marginBottom: "0.4rem"}}></div>
                         <strong style={{ fontSize: "0.98rem", color: "#0E121B", display: "block", marginBottom: "0.4rem" }}>El Poder del Movimiento Grupal:</strong>
                         <p style={{ fontSize: "0.86rem", color: "#475569", lineHeight: 1.55, margin: 0 }}>
                             Apertura mental al vincularte con otras emprendedoras, escuchando y compartiendo problemáticas, retos, aprendizajes y éxitos colectivos.
@@ -317,7 +317,7 @@ export default function CampusClient() {
             {/* 4. MATERIAL OFICIAL: ARQUITECTURA DE MARCA MODO LÍDER */}
             <div className="manifesto-card" style={{ marginBottom: 0 }}>
                 <div style={{ display: "inline-block", background: "rgba(233, 69, 96, 0.15)", border: "1px solid #E94560", padding: "0.25rem 0.8rem", borderRadius: "20px", fontSize: "0.75rem", fontWeight: 900, color: "#E94560", marginBottom: "0.8rem", letterSpacing: "0.5px" }}>
-                    📄 DOCUMENTO INSTITUCIONAL OFICIAL
+                     DOCUMENTO INSTITUCIONAL OFICIAL
                 </div>
                 <h3 style={{ fontSize: "1.45rem", fontWeight: 900, color: "#0E121B", margin: "0 0 0.6rem" }}>Arquitectura de Marca Modo Líder</h3>
                 <p style={{ color: "#475569", fontSize: "0.95rem", lineHeight: 1.6, margin: "0 0 1.5rem" }}>
@@ -337,10 +337,10 @@ export default function CampusClient() {
                     </p>
                     <div className="doc-action-btns" style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
                         <a href="/Modo-Lider-Arquitectura-de-Marca.pdf" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, minWidth: "140px", justifyContent: "center", background: "#0F172A", color: "#FFFFFF", border: "1.5px solid #0F172A", fontWeight: 700, padding: "0.75rem 1.4rem", borderRadius: "8px", textDecoration: "none", display: "flex", alignItems: "center", gap: "0.5rem" }}>
-                            <span>👁️ Ver Online</span>
+                            <span>Ver Online</span>
                         </a>
                         <a href="/Modo-Lider-Arquitectura-de-Marca.pdf" download="Modo_Lider_Arquitectura_de_Marca.pdf" className="btn-download-primary" style={{ flex: 1, minWidth: "140px", justifyContent: "center", background: "linear-gradient(135deg, #FFD700 0%, #D4AF37 100%)", color: "#000000", fontWeight: 900, padding: "0.75rem 1.4rem", borderRadius: "8px", textDecoration: "none", display: "flex", alignItems: "center", gap: "0.5rem", boxShadow: "0 4px 15px rgba(212, 175, 55, 0.3)" }}>
-                            <span>⬇️ Descargar</span>
+                            <span>⬇ Descargar</span>
                         </a>
                     </div>
                 </div>
@@ -352,7 +352,7 @@ export default function CampusClient() {
                     ↑ Ocultar Formalidades del Curso
                 </button>
                 <a href="#carpetas" onClick={() => switchFolder('intro')} style={{ background: "linear-gradient(135deg, #FFD700 0%, #D4AF37 100%)", color: "#000", fontWeight: 800, padding: "0.85rem 1.8rem", borderRadius: "50px", textDecoration: "none", fontSize: "0.9rem" }}>
-                    📂 Ir a las Carpetas de Estudio ↓
+                     Ir a las Carpetas de Estudio ↓
                 </a>
             </div>
 
@@ -366,7 +366,7 @@ export default function CampusClient() {
 
             {/* 1. HEADER HERO: BIENVENIDA AL MÉTODO MODO LÍDER */}
             <div className="manifesto-header-box">
-                <span className="manifesto-tag">✨ MÓDULO 00 • INTRODUCCIÓN</span>
+                <span className="manifesto-tag">MÓDULO 00 • INTRODUCCIÓN</span>
                 <h2 className="manifesto-title">Bienvenida al Método MODO LÍDER</h2>
                 <p className="manifesto-subtitle">
                     Mensaje oficial y guía de primeros pasos para transformar tu negocio desde el autoliderazgo consciente.
@@ -399,7 +399,7 @@ export default function CampusClient() {
                 <div className="whatsapp-community-invite-box">
                     <div className="invite-content-left">
                         <div className="invite-badge">
-                            <span style={{ "fontSize": "1.1rem" }}>💬</span>
+                            <span style={{ "fontSize": "1.1rem"}}></span>
                             <span>GRUPO OFICIAL DE WHATSAPP</span>
                         </div>
                         <h3 className="invite-title">Comunidad de Emprendedoras Conscientes</h3>
@@ -412,7 +412,7 @@ export default function CampusClient() {
                             <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.976.58 1.964.928 3.149.929 3.182 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.768-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.203c.043.072.043.419-.101.824z"/></svg>
                             <span>Unirme al Grupo de WhatsApp</span>
                         </a>
-                        <span className="invite-hint">✨ Invitá a tus colegas y amigas emprendedoras</span>
+                        <span className="invite-hint">Invitá a tus colegas y amigas emprendedoras</span>
                     </div>
                 </div>
             </div>
@@ -420,9 +420,9 @@ export default function CampusClient() {
             {/* 4. CARD: BIENVENIDA A LA COMUNIDAD DE EMPRENDEDORAS CONSCIENTES (Manifiesto con firma de Romina) */}
             <div className="community-letter-card">
                 <div style={{ "display": "flex", "justifyContent": "space-between", "alignItems": "center", "flexWrap": "wrap", "gap": "1rem", "marginBottom": "1.2rem" }}>
-                    <span className="community-tag-badge" style={{ "marginBottom": "0" }}>👑 COMUNIDAD EXCLUSIVA</span>
+                    <span className="community-tag-badge"style={{ "marginBottom": "0"}}>COMUNIDAD EXCLUSIVA</span>
                     <a href="/miembros_activos.html" className="btn-members-round">
-                        <span>👥 Ver Miembros Activos</span>
+                        <span>Ver Miembros Activos</span>
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
                     </a>
                 </div>
@@ -448,7 +448,7 @@ export default function CampusClient() {
 
                 <div style={{ "background": "#FDF9EE", "border": "1.5px solid #D4AF37", "borderRadius": "var(--radius-md)", "padding": "1.4rem 1.8rem", "margin": "1.8rem 0", "boxShadow": "0 4px 15px rgba(0,0,0,0.03)" }}>
                     <p style={{ "fontSize": "1.05rem", "fontWeight": "700", "color": "#402E05", "margin": "0", "lineHeight": "1.65" }}>
-                        ⚡ Por eso este no es un contenido para <em>&ldquo;algún día, cuando seas empresaria&rdquo;</em>. Es para hoy, mientras todavía estás construyendo — porque la mentalidad se entrena antes de que el negocio esté &ldquo;listo&rdquo;, no después.
+                         Por eso este no es un contenido para<em>&ldquo;algún día, cuando seas empresaria&rdquo;</em>. Es para hoy, mientras todavía estás construyendo — porque la mentalidad se entrena antes de que el negocio esté &ldquo;listo&rdquo;, no después.
                     </p>
                 </div>
 
@@ -473,14 +473,14 @@ export default function CampusClient() {
         {/* SECTOR: CARPETAS DE ESTUDIO DEL CURSO */}
         <section className="folders-section" id="carpetas">
             <div className="folders-header">
-                <h2>📁 Carpetas de Estudio del Curso</h2>
+                <h2>Carpetas de Estudio del Curso</h2>
                 <p>Haz click en cualquier carpeta para acceder directamente a sus videos, podcasts y archivos descargables.</p>
             </div>
 
             {/* BOTÓN DESTACADO MINICURSO SALIR DE LA PROCRASTINACIÓN FREE PASS */}
             <div className="minicurso-bar-wrap" style={{ display: "flex", justifyContent: "center", margin: "1.4rem 0 2rem", width: "100%" }}>
                 <button type="button" className={`btn-minicurso-freepass ${activeFolder === "procrastinacion" ? "active" : ""}`} id="btn-procrastinacion-main" onClick={() => switchFolder("procrastinacion")}>
-                    <span style={{ fontSize: "1.25rem" }}>⚡</span>
+                    <span style={{ fontSize: "1.25rem"}}></span>
                     <span className="btn-minicurso-text">MINICURSO SALIR DE LA PROCRASTINACIÓN</span>
                     <span className="badge-free-pass-pill">FREE PASS</span>
                     <span className="btn-arrow" style={{ fontSize: "1.1rem", fontWeight: "900" }}>↓</span>
@@ -492,7 +492,7 @@ export default function CampusClient() {
                 {/* Tab 0: INTRODUCCIÓN */}
                 <div className={`folder-nav-tab ${activeFolder === "intro" ? "active" : ""}`} id="tab-intro" onClick={() => switchFolder("intro")} style={{ cursor: "pointer" }}>
                     <div className="tab-top-row">
-                        <span className="tab-icon">📁</span>
+                        <span className="tab-icon"></span>
                         <span className="tab-badge">Módulo 0</span>
                     </div>
                     <span className="tab-title">INTRODUCCIÓN</span>
@@ -502,7 +502,7 @@ export default function CampusClient() {
                 {/* Tab 1: CLASE 1 */}
                 <div className={`folder-nav-tab ${activeFolder === "clase1" ? "active" : ""}`} id="tab-clase1" onClick={() => switchFolder("clase1")} style={{ cursor: "pointer" }}>
                     <div className="tab-top-row">
-                        <span className="tab-icon">📁</span>
+                        <span className="tab-icon"></span>
                         <span className="tab-badge" style={{ background: "rgba(16, 185, 129, 0.18)", color: "#34D399", border: "1px solid rgba(16, 185, 129, 0.4)", fontWeight: 800, letterSpacing: "0.5px" }}>FREE PASS</span>
                     </div>
                     <span className="tab-title">CLASE 1</span>
@@ -512,7 +512,7 @@ export default function CampusClient() {
                 {/* Tab 2: CLASE 2 */}
                 <div className={`folder-nav-tab ${activeFolder === "clase2" ? "active" : ""}`} id="tab-clase2" onClick={() => switchFolder("clase2")} style={{ cursor: "pointer" }}>
                     <div className="tab-top-row">
-                        <span className="tab-icon">📁</span>
+                        <span className="tab-icon"></span>
                         <span className="tab-badge" style={{ background: "rgba(16, 185, 129, 0.18)", color: "#34D399", border: "1px solid rgba(16, 185, 129, 0.4)", fontWeight: 800, letterSpacing: "0.5px" }}>FREE PASS</span>
                     </div>
                     <span className="tab-title">CLASE 2</span>
@@ -523,7 +523,7 @@ export default function CampusClient() {
                 {/* Tab 5: TESTIMONIOS */}
                 <div className={`folder-nav-tab ${activeFolder === "testimonios" ? "active" : ""}`} id="tab-testimonios" onClick={() => switchFolder("testimonios")} style={{ cursor: "pointer" }}>
                     <div className="tab-top-row">
-                        <span className="tab-icon">📁</span>
+                        <span className="tab-icon"></span>
                         <span className="tab-badge">Casos Reales</span>
                     </div>
                     <span className="tab-title">TESTIMONIOS</span>
@@ -534,7 +534,7 @@ export default function CampusClient() {
                 <a href="/clases_visor.html" className="folder-nav-tab" id="tab-acceso-curso" style={{ textDecoration: "none", background: "#FFD700", border: "2px solid #E6B800", boxShadow: "0 8px 25px rgba(255, 215, 0, 0.4)", position: "relative", overflow: "hidden", transform: "scale(1.02)" }}>
                     <div style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "4px", background: "#000000" }}></div>
                     <div className="tab-top-row">
-                        <span className="tab-icon" style={{ fontSize: "1.3rem" }}>🔐</span>
+                        <span className="tab-icon"style={{ fontSize: "1.3rem"}}></span>
                         <span className="tab-badge" style={{ background: "#000000", color: "#FFD700", border: "1px solid #333333", fontWeight: 900, fontSize: "0.68rem" }}>CLAVE VIP</span>
                     </div>
                     <span className="tab-title" style={{ color: "#000000", fontSize: "0.88rem", fontWeight: 900, textTransform: "uppercase" }}>ACCESO A CURSO COMPLETO</span>
@@ -545,8 +545,8 @@ export default function CampusClient() {
                 <a href="/coaching_visor.html" className="folder-nav-tab" id="tab-coaching-grupal" style={{ textDecoration: "none", background: "linear-gradient(145deg, #121520 0%, #0A0D14 100%)", border: "1.5px solid rgba(255, 215, 0, 0.6)", boxShadow: "0 8px 24px rgba(255, 215, 0, 0.18)", position: "relative", overflow: "hidden" }}>
                     <div style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "3px", background: "linear-gradient(90deg, #FFF085, #FFD700)" }}></div>
                     <div className="tab-top-row">
-                        <span className="tab-icon">👥</span>
-                        <span className="tab-badge" style={{ background: "#000000", color: "#FFD700", border: "1px solid #FFD700", fontWeight: 900 }}>🔐 VIP</span>
+                        <span className="tab-icon"></span>
+                        <span className="tab-badge"style={{ background: "#000000", color: "#FFD700", border: "1px solid #FFD700", fontWeight: 900 }}>VIP</span>
                     </div>
                     <span className="tab-title" style={{ color: "#FFD700", fontSize: "0.84rem", fontWeight: 800 }}>COACHING GRUPAL</span>
                     <span className="tab-desc" style={{ color: "rgba(255, 215, 0, 0.8)" }}>Martes y Miércoles ↗</span>
@@ -556,8 +556,8 @@ export default function CampusClient() {
                 <a href="/emprendimiento_visor.html" className="folder-nav-tab" id="tab-emprendimiento" style={{ textDecoration: "none", background: "linear-gradient(145deg, #1E1710 0%, #120F0C 100%)", border: "1.5px solid rgba(255, 215, 0, 0.5)", boxShadow: "0 8px 24px rgba(255, 215, 0, 0.15)", position: "relative", overflow: "hidden" }}>
                     <div style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "3px", background: "linear-gradient(90deg, #FFE27A, #FFD700)" }}></div>
                     <div className="tab-top-row">
-                        <span className="tab-icon">🚀</span>
-                        <span className="tab-badge" style={{ background: "rgba(255, 215, 0, 0.15)", color: "#FFD700", border: "1px solid rgba(255, 215, 0, 0.4)" }}>🔐 VIP</span>
+                        <span className="tab-icon"></span>
+                        <span className="tab-badge"style={{ background: "rgba(255, 215, 0, 0.15)", color: "#FFD700", border: "1px solid rgba(255, 215, 0, 0.4)"}}>VIP</span>
                     </div>
                     <span className="tab-title" style={{ color: "#FFD700", fontSize: "0.84rem" }}>MI EMPRENDIMIENTO</span>
                     <span className="tab-desc" style={{ color: "rgba(255, 215, 0, 0.7)" }}>Networking en Vivo ↗</span>
@@ -567,7 +567,7 @@ export default function CampusClient() {
                 <a href="/mentalidad_visor.html" className="folder-nav-tab" id="tab-musica-positiva" style={{ textDecoration: "none", background: "linear-gradient(145deg, #17112E 0%, #0F0D1C 100%)", border: "1.5px solid rgba(167, 139, 250, 0.6)", boxShadow: "0 8px 24px rgba(124, 58, 237, 0.18)", position: "relative", overflow: "hidden" }}>
                     <div style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "3px", background: "linear-gradient(90deg, #C4B5FD, #8B5CF6)" }}></div>
                     <div className="tab-top-row">
-                        <span className="tab-icon">🧠</span>
+                        <span className="tab-icon"></span>
                         <span className="tab-badge" style={{ background: "rgba(167, 139, 250, 0.18)", color: "#DDD6FE", border: "1px solid rgba(167, 139, 250, 0.45)" }}>7 AUDIOS</span>
                     </div>
                     <span className="tab-title" style={{ color: "#DDD6FE", fontSize: "0.8rem", fontWeight: 900, lineHeight: 1.25 }}>HERRAMIENTAS PARA CREAR MENTALIDAD CORRECTA</span>
@@ -582,16 +582,16 @@ export default function CampusClient() {
                 <div className="folder-panel" id="panel-intro" style={{ display: activeFolder === "intro" ? "block" : "none" }}>
                     <div className="folder-active-banner">
                         <div className="active-folder-header">
-                            <span className="big-icon">📂</span>
+                            <span className="big-icon"></span>
                             <div>
                                 <h3>CARPETA: INTRODUCCIÓN Y METODOLOGÍA</h3>
                                 <p>Fundamentos del Método Modo Líder, Foco, Dirección y Metodología 30/30.</p>
                             </div>
                         </div>
                         <div className="folder-materials-count">
-                            <span className="material-chip chip-video">🎬 1 Video Masterclass</span>
-                            <span className="material-chip chip-audio">🎙️ 1 Audio Podcast</span>
-                            <span className="material-chip chip-docs">📄 1 Documento</span>
+                            <span className="material-chip chip-video">1 Video Masterclass</span>
+                            <span className="material-chip chip-audio">1 Audio Podcast</span>
+                            <span className="material-chip chip-docs">1 Documento</span>
                         </div>
                     </div>
 
@@ -601,7 +601,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎬</span>
+                                    <span></span>
                                     <span id="title-video-intro">1. Video: Workflow y Propósito del Curso &amp; Metodología de Trabajo</span>
                                 </div>
                                 <span className="pillar-badge">Video Real MP4 &amp; Método</span>
@@ -627,7 +627,7 @@ export default function CampusClient() {
                                     </div>
                                 </div>
                                 <div className="video-description-box" id="desc-video-intro" style={{ marginTop: "0.8rem" }}>
-                                    💡 <strong>Enfoque:</strong> Romina te enseña el mapa de trabajo (Workflow), el propósito de tu proyecto y cómo el liderazgo consciente redefine tu forma de vender.
+                                     <strong>Enfoque:</strong>Romina te enseña el mapa de trabajo (Workflow), el propósito de tu proyecto y cómo el liderazgo consciente redefine tu forma de vender.
                                 </div>
                             </div>
                         </div>
@@ -636,7 +636,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎙️</span>
+                                    <span></span>
                                     <span>2. Podcast de Bienvenida: Mentalidad de Líder</span>
                                 </div>
                                 <span className="pillar-badge">Audio Oficial de Integración</span>
@@ -644,7 +644,7 @@ export default function CampusClient() {
                             <div className="audio-player-box">
                                 <div className="audio-track-info">
                                     <div className="track-details">
-                                        <div className="podcast-cover-icon">🎙️</div>
+                                        <div className="podcast-cover-icon"></div>
                                         <div className="track-title-box">
                                             <h4>Episodio 00: El Salto Cuántico Interior</h4>
                                             <p>Por Lic. Romina Lorena Montiel • Audio de Mentalidad</p>
@@ -660,7 +660,7 @@ export default function CampusClient() {
 
                     <div className="return-to-folders-box">
                         <a href="#carpetas" className="btn-return-folders" onClick={(e) => { e.preventDefault(); document.getElementById('carpetas')?.scrollIntoView({ behavior: 'smooth' }); }}>
-                            <span className="btn-icon">📁</span>
+                            <span className="btn-icon"></span>
                             <span>Regresar a carpetas de estudio del curso</span>
                             <span className="btn-arrow">↑</span>
                         </a>
@@ -671,16 +671,16 @@ export default function CampusClient() {
                 <div className="folder-panel" id="panel-procrastinacion" style={{ display: activeFolder === "procrastinacion" ? "block" : "none" }}>
                     <div className="folder-active-banner">
                         <div className="active-folder-header">
-                            <span className="big-icon">⚡</span>
+                            <span className="big-icon"></span>
                             <div>
                                 <h3>CARPETA: MINICURSO - SALIR DEL MODO PROCRASTINACIÓN</h3>
                                 <p>Comprende la neurociencia del autosabotaje, elimina la culpa emocional y activa la regla de Stanford para pasar a la acción inmediata.</p>
                             </div>
                         </div>
                         <div className="folder-materials-count">
-                            <span className="material-chip chip-video">🎬 5 Videos Grabados</span>
-                            <span className="material-chip chip-docs">📄 5 Workbooks &amp; Artículos</span>
-                            <span className="material-chip chip-audio" style={{ background: "rgba(168, 85, 247, 0.15)", color: "#C084FC", border: "1px solid rgba(168, 85, 247, 0.3)" }}>🧠 1 Módulo Neurociencia</span>
+                            <span className="material-chip chip-video">5 Videos Grabados</span>
+                            <span className="material-chip chip-docs">5 Workbooks &amp; Artículos</span>
+                            <span className="material-chip chip-audio"style={{ background: "rgba(168, 85, 247, 0.15)", color: "#C084FC", border: "1px solid rgba(168, 85, 247, 0.3)"}}>1 Módulo Neurociencia</span>
                         </div>
                     </div>
 
@@ -689,7 +689,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎬</span>
+                                    <span></span>
                                     <span id="title-video-procrastinacion">{procrastinacionVideo.title}</span>
                                 </div>
                                 <span className="pillar-badge">Minicurso en Video MP4</span>
@@ -719,7 +719,7 @@ export default function CampusClient() {
                                 </button>
                             </div>
                             <div className="video-description-box" id="desc-video-procrastinacion">
-                                💡 <strong>Clave de Autoliderazgo:</strong> Procrastinar no es holgazanería; es una respuesta automática del sistema nervioso ante la incertidumbre y la exigencia interna. Con este minicurso aprendés a hackear ese ciclo y pasar a la acción con autocompasión y foco.
+                                 <strong>Clave de Autoliderazgo:</strong>Procrastinar no es holgazanería; es una respuesta automática del sistema nervioso ante la incertidumbre y la exigencia interna. Con este minicurso aprendés a hackear ese ciclo y pasar a la acción con autocompasión y foco.
                             </div>
                         </div>
 
@@ -727,7 +727,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🧠</span>
+                                    <span></span>
                                     <span>2. Módulo Especial: Neurociencia de la Procrastinación</span>
                                 </div>
                                 <span className="pillar-badge">Interactividad &amp; Arquetipos</span>
@@ -735,7 +735,7 @@ export default function CampusClient() {
                             <div style={{ background: "#FDFBF7", border: "1.5px solid #D4AF37", borderRadius: "var(--radius-md)", padding: "1.8rem", display: "flex", flexDirection: "column", gap: "1.2rem" }}>
                                 <div>
                                     <div style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", background: "#F6EBD0", color: "#8A640D", padding: "0.25rem 0.75rem", borderRadius: "50px", fontSize: "0.72rem", fontWeight: 800, textTransform: "uppercase", marginBottom: "0.6rem" }}>
-                                        ✨ Test de Arquetipos
+                                         Test de Arquetipos
                                     </div>
                                     <h4 style={{ color: "#0E121B", fontSize: "1.2rem", fontWeight: 800, marginBottom: "0.4rem" }}>Guía Interactiva: Los 7 Arquetipos de la Procrastinación</h4>
                                     <p style={{ color: "#4A5568", fontSize: "0.92rem", lineHeight: 1.6, margin: 0 }}>
@@ -744,7 +744,7 @@ export default function CampusClient() {
                                 </div>
                                 <div>
                                     <a href="/materiales/neurociencia-procrastinacion.html" target="_blank" rel="noopener noreferrer" className="btn-download-primary" style={{ display: "inline-flex", alignItems: "center", gap: "0.6rem", padding: "0.85rem 1.6rem" }}>
-                                        <span>🚀 Abrir Módulo de Neurociencia Online ↗</span>
+                                        <span>Abrir Módulo de Neurociencia Online ↗</span>
                                     </a>
                                 </div>
                             </div>
@@ -754,7 +754,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>📄</span>
+                                    <span></span>
                                     <span>3. Workbooks y Artículos del Minicurso</span>
                                 </div>
                                 <span className="pillar-badge">Descargas y Lectura Online</span>
@@ -771,10 +771,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Guía paso a paso para identificar la emoción primaria que detona la postergación en tus tareas de negocio.</p>
                                     <div className="doc-action-btns">
                                         <a href="/materiales/PDF1_5_pasos_emocion_procrastinacion.pdf" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                         <a href="/materiales/PDF1_5_pasos_emocion_procrastinacion.pdf" download="5_Pasos_Emocion_Detras_De_Tu_Procrastinacion.pdf" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -790,10 +790,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Test de autoevaluación para perfilar tus patrones de evasión y diseñar tu estrategia correctiva.</p>
                                     <div className="doc-action-btns">
                                         <a href="/materiales/PDF3_Que_tipo_de_procrastinadora_eres.pdf" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                         <a href="/materiales/PDF3_Que_tipo_de_procrastinadora_eres.pdf" download="Test_Que_Tipo_De_Procrastinadora_Eres.pdf" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -809,10 +809,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Plan de acción accionable para destrabar proyectos estancados y reiniciar el movimiento productivo.</p>
                                     <div className="doc-action-btns">
                                         <a href="/materiales/PDF3_Primer_paso_salir_procrastinacion.pdf" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                         <a href="/materiales/PDF3_Primer_paso_salir_procrastinacion.pdf" download="Primer_Paso_Para_Salir_De_La_Procrastinacion.pdf" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -828,10 +828,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Artículo completo de Romina: fundamentos teóricos y prácticos para salir del modo procrastinación.</p>
                                     <div className="doc-action-btns">
                                         <a href="/materiales/ARTICULO_Primer_paso_procrastinacion.pdf" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                         <a href="/materiales/ARTICULO_Primer_paso_procrastinacion.pdf" download="Articulo_Primer_Paso_Procrastinacion.pdf" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -847,10 +847,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Manifiesto reflexivo sobre autoliderazgo y gestión de energía para mujeres que lideran negocios.</p>
                                     <div className="doc-action-btns">
                                         <a href="/materiales/ARTICULO_Romina_Lorena_Montiel.pdf" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                         <a href="/materiales/ARTICULO_Romina_Lorena_Montiel.pdf" download="Articulo_Lic_Romina_Lorena_Montiel.pdf" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -860,7 +860,7 @@ export default function CampusClient() {
 
                     <div className="return-to-folders-box">
                         <a href="#carpetas" className="btn-return-folders" onClick={(e) => { e.preventDefault(); document.getElementById('carpetas')?.scrollIntoView({ behavior: 'smooth' }); }}>
-                            <span className="btn-icon">📁</span>
+                            <span className="btn-icon"></span>
                             <span>Regresar a carpetas de estudio del curso</span>
                             <span className="btn-arrow">↑</span>
                         </a>
@@ -871,16 +871,16 @@ export default function CampusClient() {
                 <div className="folder-panel" id="panel-clase1" style={{ display: activeFolder === "clase1" ? "block" : "none" }}>
                     <div className="folder-active-banner">
                         <div className="active-folder-header">
-                            <span className="big-icon">📂</span>
+                            <span className="big-icon"></span>
                             <div>
                                 <h3>CARPETA: CLASE 1 - EMPRENDER CONSCIENTEMENTE</h3>
                                 <p>Rompe el techo de cristal, entrena tu mentalidad de empresaria y construye bases sólidas de negocio.</p>
                             </div>
                         </div>
                         <div className="folder-materials-count">
-                            <span className="material-chip chip-video">🎬 3 Videos Grabados</span>
-                            <span className="material-chip chip-audio">🎙️ 1 Audio Guía</span>
-                            <span className="material-chip chip-docs">📄 4 Materiales Online</span>
+                            <span className="material-chip chip-video">3 Videos Grabados</span>
+                            <span className="material-chip chip-audio">1 Audio Guía</span>
+                            <span className="material-chip chip-docs">4 Materiales Online</span>
                         </div>
                     </div>
 
@@ -889,7 +889,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎬</span>
+                                    <span></span>
                                     <span id="title-video-clase1">{clase1Video.title}</span>
                                 </div>
                                 <span className="pillar-badge">{clase1Video.isYouTube ? "Video Oficial HD" : "Video Real MP4"}</span>
@@ -922,7 +922,7 @@ export default function CampusClient() {
                                 </button>
                             </div>
                             <div className="video-description-box" id="desc-video-clase1">
-                                💡 <strong>Contenido de la Clase:</strong> Rompe con la culpa de cobrar, define tu postura ante el cliente y establece las bases para escalar tu negocio con mentalidad de líder.
+                                 <strong>Contenido de la Clase:</strong>Rompe con la culpa de cobrar, define tu postura ante el cliente y establece las bases para escalar tu negocio con mentalidad de líder.
                             </div>
                         </div>
 
@@ -930,7 +930,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎙️</span>
+                                    <span></span>
                                     <span>2. Podcast Clase 1: Liderazgo y Autoliderazgo</span>
                                 </div>
                                 <span className="pillar-badge">Audio Oficial</span>
@@ -938,7 +938,7 @@ export default function CampusClient() {
                             <div className="audio-player-box">
                                 <div className="audio-track-info">
                                     <div className="track-details">
-                                        <div className="podcast-cover-icon">🎙️</div>
+                                        <div className="podcast-cover-icon"></div>
                                         <div className="track-title-box">
                                             <h4>Episodio 01: El Salto de la Emprendedora Agotada a Líder</h4>
                                             <p>Por Lic. Romina Lorena Montiel • Audio Guía</p>
@@ -955,7 +955,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>📄</span>
+                                    <span></span>
                                     <span>3. Materiales de la Clase 1</span>
                                 </div>
                                 <span className="pillar-badge">Lectura y Visualización Online</span>
@@ -973,7 +973,7 @@ export default function CampusClient() {
                                     <p className="doc-desc">Texto preparatorio de Romina: de mentalidad emprendedora a empresaria consciente.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase1_emprender_conscientemente/INTRO_ESCRITA_CLASE_1.html" target="_blank" className="btn-download-primary" style={{ "justifyContent": "center", "width": "100%" }}>
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                     </div>
                                 </div>
@@ -990,7 +990,7 @@ export default function CampusClient() {
                                     <p className="doc-desc">Cuaderno de trabajo paso a paso: ejercicios de diagnóstico, visión de negocio y autoliderazgo.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase1_emprender_conscientemente/Workbook_Clase_1_Emprender_Conscientemente_Oficial.pdf#toolbar=0" target="_blank" className="btn-download-primary" style={{ "justifyContent": "center", "width": "100%" }}>
-                                            <span>👁️ Ver Workbook Online</span>
+                                            <span>Ver Workbook Online</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1007,7 +1007,7 @@ export default function CampusClient() {
                                     <p className="doc-desc">Guía profunda de transformación mental para pasar de autoempleada a empresaria.</p>
                                     <div className="doc-action-btns">
                                         <a href="/videos/CLASE%201%20Emprender%20Conscientemente/woorkBook%20ACTIVA%20TU%20MENTALIDAD%20DE%20NEGOCIOS.pdf#toolbar=0" target="_blank" className="btn-download-primary" style={{ "justifyContent": "center", "width": "100%" }}>
-                                            <span>👁️ Ver Guía Online</span>
+                                            <span>Ver Guía Online</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1024,7 +1024,7 @@ export default function CampusClient() {
                                     <p className="doc-desc">Diapositivas completas proyectadas por Romina. Navega las láminas interactivamente sin descargar.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase1_emprender_conscientemente/Presentacion_Clase_1_Interactiva.html" target="_blank" className="btn-download-primary" style={{ "justifyContent": "center", "width": "100%" }}>
-                                            <span>🚀 Ver Presentación Online</span>
+                                            <span>Ver Presentación Online</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1037,15 +1037,15 @@ export default function CampusClient() {
                 <div className="folder-panel" id="panel-clase2" style={{ display: activeFolder === "clase2" ? "block" : "none" }}>
                     <div className="folder-active-banner">
                         <div className="active-folder-header">
-                            <span className="big-icon">📂</span>
+                            <span className="big-icon"></span>
                             <div>
                                 <h3>CARPETA: CLASE 2 - PROPÓSITO Y DIRECCIÓN</h3>
                                 <p>Descubre el rumbo de tu negocio, alinea tus metas y conecta con tu audiencia ideal.</p>
                             </div>
                         </div>
                         <div className="folder-materials-count">
-                            <span className="material-chip chip-video">🎬 Videos Grabados</span>
-                            <span className="material-chip chip-docs">📄 4 Materiales Online</span>
+                            <span className="material-chip chip-video">Videos Grabados</span>
+                            <span className="material-chip chip-docs">4 Materiales Online</span>
                         </div>
                     </div>
 
@@ -1054,7 +1054,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎬</span>
+                                    <span></span>
                                     <span>{clase2Video.title}</span>
                                 </div>
                                 <span className="pillar-badge">Video Oficial HD</span>
@@ -1081,7 +1081,7 @@ export default function CampusClient() {
                                 </button>
                             </div>
                             <div className="video-description-box">
-                                💡 <strong>Grabación de la Clase 2:</strong> Sesión intensiva de propósito, dirección y visión estratégica para ordenar tu oferta.
+                                 <strong>Grabación de la Clase 2:</strong>Sesión intensiva de propósito, dirección y visión estratégica para ordenar tu oferta.
                             </div>
                         </div>
 
@@ -1089,7 +1089,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎙️</span>
+                                    <span></span>
                                     <span>2. Audio Reflexivo: Lo que tu Cliente Desea Comprar</span>
                                 </div>
                                 <span className="pillar-badge">Audio Oficial de Romina</span>
@@ -1097,7 +1097,7 @@ export default function CampusClient() {
                             <div className="audio-player-box">
                                 <div className="audio-track-info">
                                     <div className="track-details">
-                                        <div className="podcast-cover-icon">🎙️</div>
+                                        <div className="podcast-cover-icon"></div>
                                         <div className="track-title-box">
                                             <h4>Haber creado un producto que te encanta no implica algo que tu cliente desea comprar</h4>
                                             <p>Por Lic. Romina Lorena Montiel • Audio Reflexivo de Dirección Estratégica</p>
@@ -1114,7 +1114,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>📄</span>
+                                    <span></span>
                                     <span>3. Materiales de la Clase 2: Propósito y Dirección</span>
                                 </div>
                                 <span className="pillar-badge">Lectura y Descarga Oficial</span>
@@ -1132,7 +1132,7 @@ export default function CampusClient() {
                                     <p className="doc-desc">Texto preparatorio de Romina: emprender es construir un negocio que genere libertad y una vida sostenible.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase2_proposito_y_direccion/INTRO_ESCRITA_CLASE_2.html" target="_blank" className="btn-download-primary" style={{ justifyContent: "center", width: "100%" }}>
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1149,10 +1149,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Cuaderno de trabajo interactivo: ejercicios de autodiagnóstico, matriz del propósito y mapa de ruta.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase2_proposito_y_direccion/Workbook_Clase_2_Proposito_y_Direccion.html" target="_blank" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>✨ Abrir Interactivo</span>
+                                            <span>Abrir Interactivo</span>
                                         </a>
                                         <a href="/clase2_proposito_y_direccion/Workbook_Clase_2_Proposito_y_Direccion.pdf" download="Workbook_Clase_2_Proposito_y_Direccion.pdf" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1169,7 +1169,7 @@ export default function CampusClient() {
                                     <p className="doc-desc">Diapositivas completas proyectadas por Romina. Navega las láminas interactivamente desde el Campus.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase2_proposito_y_direccion/Presentacion_Clase_2_Proposito_y_Direccion.html" target="_blank" className="btn-download-primary" style={{ justifyContent: "center", width: "100%" }}>
-                                            <span>🚀 Ver Presentación Online</span>
+                                            <span>Ver Presentación Online</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1186,7 +1186,7 @@ export default function CampusClient() {
                                     <p className="doc-desc">Consigna práctica de cierre: completa el cuadro del propósito antes de iniciar la Clase 3.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase2_proposito_y_direccion/El reto final de esta clase es lograr completar el cuadro del PROPOSITO.PNG" target="_blank" className="btn-download-primary" style={{ justifyContent: "center", width: "100%" }}>
-                                            <span>🎯 Ver Cuadro del Reto</span>
+                                            <span>Ver Cuadro del Reto</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1199,17 +1199,17 @@ export default function CampusClient() {
                 <div className="folder-panel" id="panel-clase3" style={{ display: activeFolder === "clase3" ? "block" : "none" }}>
                     <div className="folder-active-banner">
                         <div className="active-folder-header">
-                            <span className="big-icon">💎</span>
+                            <span className="big-icon"></span>
                             <div>
                                 <h3>CARPETA: CLASE 3 - CONECTAR CON MI MERCADO OBJETIVO <span style={{ display: "inline-block", fontSize: "0.72rem", background: "rgba(212,175,55,0.2)", color: "#FFD700", border: "1px solid rgba(212,175,55,0.4)", padding: "0.2rem 0.6rem", borderRadius: "50px", fontWeight: 800, verticalAlign: "middle", marginLeft: "0.5rem" }}>ALUMNAS VIP</span></h3>
                                 <p>Rompe el anonimato comercial: conectá de forma profunda con tu mercado objetivo, descubrí exactamente qué le estás vendiendo al inconsciente de tu clienta y estructurá una propuesta de valor irresistible.</p>
                             </div>
                         </div>
                         <div className="folder-materials-count">
-                            <span className="material-chip" style={{ background: "rgba(212,175,55,0.18)", color: "#FFD700", border: "1px solid rgba(212,175,55,0.4)", fontWeight: 800 }}>🔐 Acceso Exclusivo Alumnas</span>
-                            <span className="material-chip chip-video">🎬 3 Videos Grabados</span>
-                            <span className="material-chip chip-audio">🎙️ 2 Audios de Estrategia</span>
-                            <span className="material-chip chip-docs">📄 Workbooks y Presentaciones</span>
+                            <span className="material-chip"style={{ background: "rgba(212,175,55,0.18)", color: "#FFD700", border: "1px solid rgba(212,175,55,0.4)", fontWeight: 800 }}>Acceso Exclusivo Alumnas</span>
+                            <span className="material-chip chip-video">3 Videos Grabados</span>
+                            <span className="material-chip chip-audio">2 Audios de Estrategia</span>
+                            <span className="material-chip chip-docs">Workbooks y Presentaciones</span>
                         </div>
                     </div>
 
@@ -1218,7 +1218,7 @@ export default function CampusClient() {
                         <div className="pillar-card" style={{ gridColumn: "1 / -1", background: "linear-gradient(145deg, #101522 0%, #0A0D16 100%)", border: "1.5px solid rgba(212,175,55,0.35)", borderRadius: "18px", padding: "1.6rem 1.4rem" }}>
                             <div className="pillar-header" style={{ marginBottom: "0.8rem" }}>
                                 <div className="pillar-title">
-                                    <span>📱</span>
+                                    <span></span>
                                     <span>Video Apertura: ¿Qué es Crear una Propuesta de Valor?</span>
                                 </div>
                                 <span className="pillar-badge" style={{ background: "rgba(212,175,55,0.18)", color: "#FFD700", border: "1px solid rgba(212,175,55,0.4)", fontWeight: 800 }}>Visor Vertical 9:16</span>
@@ -1248,10 +1248,10 @@ export default function CampusClient() {
 
                             <div style={{ display: "flex", justifyContent: "center", gap: "0.8rem", flexWrap: "wrap" }}>
                                 <a href="https://www.youtube.com/shorts/NSccd7Ou9m8" target="_blank" rel="noopener noreferrer" className="btn-download-primary" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", textDecoration: "none", padding: "0.6rem 1.3rem", borderRadius: "50px", fontSize: "0.82rem", fontWeight: 800, background: "linear-gradient(135deg, #FFD700 0%, #D4AF37 100%)", color: "#000" }}>
-                                    <span>↗️ Abrir en YouTube Shorts</span>
+                                    <span>↗ Abrir en YouTube Shorts</span>
                                 </a>
                                 <a href="/clase3_propuesta_de_valor/video_apertura.mp4" download="Video_Apertura_Clase_3.mp4" className="btn-download-primary" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", textDecoration: "none", padding: "0.6rem 1.3rem", borderRadius: "50px", fontSize: "0.82rem", fontWeight: 800, background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.15)", color: "#FFF" }}>
-                                    <span>⬇️ Descargar Video MP4</span>
+                                    <span>⬇ Descargar Video MP4</span>
                                 </a>
                             </div>
                         </div>
@@ -1260,7 +1260,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎬</span>
+                                    <span></span>
                                     <span id="title-video-clase3">{clase3Video.title}</span>
                                 </div>
                                 <span className="pillar-badge">YouTube Oficial HD</span>
@@ -1287,11 +1287,11 @@ export default function CampusClient() {
                             </div>
                             <div style={{ marginTop: "0.6rem", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "0.5rem" }}>
                                 <a href={clase3Video.directUrl || "https://www.youtube.com/watch?v=WvFBsxVbpBA"} target="_blank" rel="noopener noreferrer" className="btn-download-primary" style={{ display: "inline-flex", alignItems: "center", gap: "0.35rem", fontSize: "0.78rem", padding: "0.45rem 1rem", textDecoration: "none", borderRadius: "50px", background: "rgba(255,255,255,0.08)", color: "#FFF", border: "1px solid rgba(255,255,255,0.18)" }}>
-                                    <span>↗️ Ver en YouTube Oficial</span>
+                                    <span>↗ Ver en YouTube Oficial</span>
                                 </a>
                             </div>
                             <div className="video-description-box" id="desc-video-clase3">
-                                💡 <strong>Contenido de la Clase:</strong> Cómo definir tu diferencial estratégico, romper las objeciones invisibles y construir una promesa de alto valor irresistible.
+                                 <strong>Contenido de la Clase:</strong>Cómo definir tu diferencial estratégico, romper las objeciones invisibles y construir una promesa de alto valor irresistible.
                             </div>
                         </div>
 
@@ -1299,7 +1299,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎙️</span>
+                                    <span></span>
                                     <span>3. Audios Oficiales de la Clase 3</span>
                                 </div>
                                 <span className="pillar-badge">Audios Oficiales de Romina</span>
@@ -1308,7 +1308,7 @@ export default function CampusClient() {
                             <div className="audio-player-box" style={{ marginBottom: "1.2rem" }}>
                                 <div className="audio-track-info">
                                     <div className="track-details">
-                                        <div className="podcast-cover-icon">🎙️</div>
+                                        <div className="podcast-cover-icon"></div>
                                         <div className="track-title-box">
                                             <h4>Audio: Mi Historia con el Marketing</h4>
                                             <p>Por Lic. Romina Lorena Montiel • Lección de Vida y Estrategia</p>
@@ -1320,7 +1320,7 @@ export default function CampusClient() {
                                 </audio>
                                 <div style={{ marginTop: "0.5rem", display: "flex", justifyContent: "flex-end" }}>
                                     <a href="/clase3_propuesta_de_valor/MI%20HISTORIA%20CON%20MARKETING%20CLASE%203.mp3" download="Mi_Historia_con_el_Marketing.mp3" className="btn-download-primary" style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", fontSize: "0.76rem", padding: "0.45rem 0.9rem", textDecoration: "none", borderRadius: "50px", background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.15)", color: "#FFF" }}>
-                                        <span>⬇️ Descargar Audio MP3</span>
+                                        <span>⬇ Descargar Audio MP3</span>
                                     </a>
                                 </div>
                             </div>
@@ -1328,7 +1328,7 @@ export default function CampusClient() {
                             <div className="audio-player-box" style={{ borderTop: "1px solid rgba(255,255,255,0.08)", paddingTop: "1rem" }}>
                                 <div className="audio-track-info">
                                     <div className="track-details">
-                                        <div className="podcast-cover-icon" style={{ background: "linear-gradient(135deg, #10B981, #047857)" }}>🎙️</div>
+                                        <div className="podcast-cover-icon"style={{ background: "linear-gradient(135deg, #10B981, #047857)"}}></div>
                                         <div className="track-title-box">
                                             <h4>Audio: Construir a Pesar de Todo</h4>
                                             <p>Por Lic. Romina Lorena Montiel • Mentalidad y Resiliencia Emprendedora</p>
@@ -1340,7 +1340,7 @@ export default function CampusClient() {
                                 </audio>
                                 <div style={{ marginTop: "0.5rem", display: "flex", justifyContent: "flex-end" }}>
                                     <a href="/clase3_propuesta_de_valor/construir%20a%20pesar%20de%20todo.mp3" download="Construir_a_Pesar_de_Todo.mp3" className="btn-download-primary" style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", fontSize: "0.76rem", padding: "0.45rem 0.9rem", textDecoration: "none", borderRadius: "50px", background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.15)", color: "#FFF" }}>
-                                        <span>⬇️ Descargar Audio MP3</span>
+                                        <span>⬇ Descargar Audio MP3</span>
                                     </a>
                                 </div>
                             </div>
@@ -1350,7 +1350,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>📄</span>
+                                    <span></span>
                                     <span>4. Materiales de la Clase 3: Propuesta de Valor</span>
                                 </div>
                                 <span className="pillar-badge">Lectura y Descarga Oficial</span>
@@ -1368,10 +1368,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Ejercicios estructurados para aterrizar la promesa diferencial de tu oferta y afinar tu mensaje de venta.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase3_propuesta_de_valor/Workbook_Clase_3_Propuesta_de_Valor.html" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Interactivo</span>
+                                            <span>Interactivo</span>
                                         </a>
                                         <a href="/clase3_propuesta_de_valor/Workbook_Clase_3_Propuesta_de_Valor.pdf" download="Workbook_Clase_3_Propuesta_de_Valor.pdf" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1388,10 +1388,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Diapositivas oficiales: arquitectura de valor, mensaje clave y promesa transformacional para tu clienta.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase3_propuesta_de_valor/Presentacion_Clase_3_Propuesta_de_Valor.html" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                         <a href="/clase3_propuesta_de_valor/Presentacion_Clase_3_Propuesta_de_Valor.pdf" download="Presentacion_Clase_3_Propuesta_de_Valor.pdf" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1408,10 +1408,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Presentación visual sobre la psicología profunda de compra y los temores de tu cliente ideal.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase3_propuesta_de_valor/Presentacion_Los_Miedos_Detras_de_lo_que_Nos_Compran_Nuestros_Clientes.html" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                         <a href="/clase3_propuesta_de_valor/Presentacion_Los_Miedos_Detras_de_lo_que_Nos_Compran_Nuestros_Clientes.pdf" download="Presentacion_Los_Miedos_Detras_de_lo_que_Nos_Compran_Nuestros_Clientes.pdf" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1428,10 +1428,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Guía teórica de Romina sobre el reverso del beneficio, mapa de miedos y cómo salir del commodity.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase3_propuesta_de_valor/que_esta_comprando_mi_clienta.html" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                         <a href="/clase3_propuesta_de_valor/que-esta-comprando-mi-clienta.md" download="que-esta-comprando-mi-clienta.md" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1448,10 +1448,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Lámina visual de síntesis para tener presente en tu escritorio durante la clase.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase3_propuesta_de_valor/fotito 1.PNG" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Ver Imagen</span>
+                                            <span>Ver Imagen</span>
                                         </a>
                                         <a href="/clase3_propuesta_de_valor/fotito 1.PNG" download="Esquema_Propuesta_Valor_1.png" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1468,10 +1468,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Segunda lámina complementaria con la estructura de comunicación y posicionamiento.</p>
                                     <div className="doc-action-btns">
                                         <a href="/clase3_propuesta_de_valor/fotito 2.PNG" target="_blank" rel="noopener noreferrer" className="btn-view-secondary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>👁️ Ver Imagen</span>
+                                            <span>Ver Imagen</span>
                                         </a>
                                         <a href="/clase3_propuesta_de_valor/fotito 2.PNG" download="Esquema_Propuesta_Valor_2.png" className="btn-download-primary" style={{ flex: 1, justifyContent: "center" }}>
-                                            <span>⬇️ Descargar</span>
+                                            <span>⬇ Descargar</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1482,7 +1482,7 @@ export default function CampusClient() {
                     {/* BOTÓN REGRESAR A CARPETAS DE ESTUDIO */}
                     <div className="return-to-folders-box">
                         <a href="#carpetas" className="btn-return-folders" onClick={(e) => { e.preventDefault(); document.getElementById('carpetas')?.scrollIntoView({ behavior: 'smooth' }); }}>
-                            <span className="btn-icon">📁</span>
+                            <span className="btn-icon"></span>
                             <span>Regresar a carpetas de estudio del curso</span>
                             <span className="btn-arrow">↑</span>
                         </a>
@@ -1493,15 +1493,15 @@ export default function CampusClient() {
                 <div className="folder-panel" id="panel-clase4" style={{ "display": "none" }}>
                     <div className="folder-active-banner">
                         <div className="active-folder-header">
-                            <span className="big-icon">📂</span>
+                            <span className="big-icon"></span>
                             <div>
                                 <h3>CARPETA: CLASE 4 - REGRESAR A MÍ Y RECONECTAR CON MI NEGOCIO</h3>
                                 <p>Sostenibilidad emocional, autocuidado y retorno al centro del negocio sin burnout.</p>
                             </div>
                         </div>
                         <div className="folder-materials-count">
-                            <span className="material-chip chip-video">🎬 1 Video Masterclass (120 MB)</span>
-                            <span className="material-chip chip-docs">📥 1 Guía Completa</span>
+                            <span className="material-chip chip-video">1 Video Masterclass (120 MB)</span>
+                            <span className="material-chip chip-docs">1 Guía Completa</span>
                         </div>
                     </div>
 
@@ -1510,7 +1510,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎬</span>
+                                    <span></span>
                                     <span>1. Video Masterclass: Regresar a Mí y Reconectar con mi Negocio</span>
                                 </div>
                                 <span className="pillar-badge">Video Real MP4</span>
@@ -1521,7 +1521,7 @@ export default function CampusClient() {
                                 </video>
                             </div>
                             <div className="video-description-box">
-                                💡 <strong>Clase de Reconexión:</strong> Cómo volver a enamorarte de tu proyecto, gestionar tu energía y liderar sin desgastarte.
+                                 <strong>Clase de Reconexión:</strong>Cómo volver a enamorarte de tu proyecto, gestionar tu energía y liderar sin desgastarte.
                             </div>
                         </div>
 
@@ -1529,7 +1529,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>📥</span>
+                                    <span></span>
                                     <span>2. Descargar Guía de la Clase 4</span>
                                 </div>
                                 <span className="pillar-badge">Material Exclusivo</span>
@@ -1546,10 +1546,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Guía profunda de reconexión personal, balance de vida y autoliderazgo.</p>
                                     <div className="doc-action-btns">
                                         <a href="/videos/CLASE%204%20Regresar%20a%20mi%20y%20reconectar%20con%20mi%20Negocio/GUIA%20PARA%20VOLVER%20A%20MI%20Y%20RECONECTAR%20CON%20MI%20NEGOCIO%20(1).pdf" download className="btn-download-primary">
-                                            <span>📥 Descargar Guía PDF</span>
+                                            <span>Descargar Guía PDF</span>
                                         </a>
                                         <a href="/videos/CLASE%204%20Regresar%20a%20mi%20y%20reconectar%20con%20mi%20Negocio/GUIA%20PARA%20VOLVER%20A%20MI%20Y%20RECONECTAR%20CON%20MI%20NEGOCIO%20(1).pdf" target="_blank" className="btn-view-secondary">
-                                            <span>👁️ Abrir</span>
+                                            <span>Abrir</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1562,16 +1562,16 @@ export default function CampusClient() {
                 <div className="folder-panel" id="panel-testimonios" style={{ "display": "none" }}>
                     <div className="folder-active-banner">
                         <div className="active-folder-header">
-                            <span className="big-icon">📂</span>
+                            <span className="big-icon"></span>
                             <div>
                                 <h3>CARPETA: TESTIMONIOS Y CASOS DE ÉXITO</h3>
                                 <p>Historias reales de alumnas que aplicaron el Método Modo Líder y transformaron sus negocios.</p>
                             </div>
                         </div>
                         <div className="folder-materials-count">
-                            <span className="material-chip chip-video">🎬 1 Video Testimonio Real</span>
-                            <span className="material-chip chip-audio">🎙️ 1 Audio Real</span>
-                            <span className="material-chip chip-docs">📥 3 Documentos</span>
+                            <span className="material-chip chip-video">1 Video Testimonio Real</span>
+                            <span className="material-chip chip-audio">1 Audio Real</span>
+                            <span className="material-chip chip-docs">3 Documentos</span>
                         </div>
                     </div>
 
@@ -1580,7 +1580,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎬</span>
+                                    <span></span>
                                     <span>1. Video Testimonio: Analía Soto (Coach)</span>
                                 </div>
                                 <span className="pillar-badge">Video Real MP4 • 147 MB</span>
@@ -1597,7 +1597,7 @@ export default function CampusClient() {
                                 </video>
                             </div>
                             <div className="video-description-box">
-                                💡 <strong>Testimonio Real:</strong> Analía Soto comparte en primera persona cómo el Método Modo Líder le dio la estructura y seguridad para elevar el valor de sus servicios de coaching.
+                                 <strong>Testimonio Real:</strong>Analía Soto comparte en primera persona cómo el Método Modo Líder le dio la estructura y seguridad para elevar el valor de sus servicios de coaching.
                             </div>
                         </div>
 
@@ -1605,7 +1605,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>🎙️</span>
+                                    <span></span>
                                     <span>2. Audio Mensaje de Alumna</span>
                                 </div>
                                 <span className="pillar-badge">Audio Real de WhatsApp</span>
@@ -1613,7 +1613,7 @@ export default function CampusClient() {
                             <div className="audio-player-box">
                                 <div className="audio-track-info">
                                     <div className="track-details">
-                                        <div className="podcast-cover-icon">🎙️</div>
+                                        <div className="podcast-cover-icon"></div>
                                         <div className="track-title-box">
                                             <h4>Mensaje de Voz: Experiencia en Primera Persona</h4>
                                             <p>Alumna Método Modo Líder • Grabación Real</p>
@@ -1630,7 +1630,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>📥</span>
+                                    <span></span>
                                     <span>3. Documentos y Fichas de Casos de Éxito</span>
                                 </div>
                                 <span className="pillar-badge">Descargas en Word y Web</span>
@@ -1648,10 +1648,10 @@ export default function CampusClient() {
                                     <p className="doc-desc">Ficha completa de los 5 casos de estudio documentados con métricas y aprendizajes.</p>
                                     <div className="doc-action-btns">
                                         <a href="/testimonios/01_Casos_de_Exito_Detallados_Modo_Lider.docx" download className="btn-download-primary">
-                                            <span>📥 Descargar Word</span>
+                                            <span>Descargar Word</span>
                                         </a>
                                         <a href="/testimonios/Testimonios_Casos_de_Exito.html" target="_blank" className="btn-view-secondary">
-                                            <span>👁️ Ver Online</span>
+                                            <span>Ver Online</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1668,7 +1668,7 @@ export default function CampusClient() {
                                     <p className="doc-desc">Guía para estructurar y compartir tu propia historia de transformación al finalizar el curso.</p>
                                     <div className="doc-action-btns">
                                         <a href="/testimonios/02_Guia_y_Plantilla_para_Enviar_Testimonio.docx" download className="btn-download-primary">
-                                            <span>📥 Descargar Word</span>
+                                            <span>Descargar Word</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1685,7 +1685,7 @@ export default function CampusClient() {
                                     <p className="doc-desc">Visualiza las historias completas, antes/después y capturas en pantalla.</p>
                                     <div className="doc-action-btns">
                                         <a href="/testimonios/Testimonios_Casos_de_Exito.html" target="_blank" className="btn-download-primary">
-                                            <span>🚀 Abrir Muro Web</span>
+                                            <span>Abrir Muro Web</span>
                                         </a>
                                     </div>
                                 </div>
@@ -1696,7 +1696,7 @@ export default function CampusClient() {
                         <div className="pillar-card">
                             <div className="pillar-header">
                                 <div className="pillar-title">
-                                    <span>⭐</span>
+                                    <span></span>
                                     <span>Las 5 Alumnas Documentadas</span>
                                 </div>
                                 <span className="pillar-badge">Casos Reales</span>
@@ -1716,7 +1716,7 @@ export default function CampusClient() {
                                         </p>
                                     </div>
                                     <div className="testimonial-metric">
-                                        🚀 Multiplicó por 6 sus ingresos
+                                         Multiplicó por 6 sus ingresos
                                     </div>
                                 </div>
 
@@ -1734,7 +1734,7 @@ export default function CampusClient() {
                                         </p>
                                     </div>
                                     <div className="testimonial-metric">
-                                        📐 Propuestas de Alto Valor
+                                         Propuestas de Alto Valor
                                     </div>
                                 </div>
 
@@ -1752,7 +1752,7 @@ export default function CampusClient() {
                                         </p>
                                     </div>
                                     <div className="testimonial-metric">
-                                        ⏱️ +15 Horas libres por semana
+                                         +15 Horas libres por semana
                                     </div>
                                 </div>
 
@@ -1770,7 +1770,7 @@ export default function CampusClient() {
                                         </p>
                                     </div>
                                     <div className="testimonial-metric">
-                                        💎 100% de Confianza y Lanzamiento
+                                         100% de Confianza y Lanzamiento
                                     </div>
                                 </div>
 
@@ -1788,7 +1788,7 @@ export default function CampusClient() {
                                         </p>
                                     </div>
                                     <div className="testimonial-metric">
-                                        🥗 Programa de Alto Impacto
+                                         Programa de Alto Impacto
                                     </div>
                                 </div>
                             </div>

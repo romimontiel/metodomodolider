@@ -97,7 +97,7 @@ export default function HistoriaPage() {
                 fontWeight: "800",
                 marginBottom: "1.5rem"
               }}>
-                👋 ¡Hola! Soy Romina Lorena Montiel
+                 ¡Hola! Soy Romina Lorena Montiel
               </div>
 
               <h2 style={{
@@ -185,7 +185,7 @@ export default function HistoriaPage() {
                   />
                   <div style={{ padding: "0.9rem 1.1rem" }}>
                     <strong style={{ display: "block", fontSize: "0.95rem", color: "#0F172A" }}>
-                      🎤 7.° Feria del Libro de Goya (2025)
+                       7.° Feria del Libro de Goya (2025)
                     </strong>
                     <span style={{ fontSize: "0.85rem", color: "#64748B" }}>
                       Presentación en Escenario Principal
@@ -208,7 +208,7 @@ export default function HistoriaPage() {
                   />
                   <div style={{ padding: "0.9rem 1.1rem" }}>
                     <strong style={{ display: "block", fontSize: "0.95rem", color: "#0F172A" }}>
-                      ✍️ Feria del Libro Corrientes Capital (2025)
+                       Feria del Libro Corrientes Capital (2025)
                     </strong>
                     <span style={{ fontSize: "0.85rem", color: "#64748B" }}>
                       Firma de ejemplares junto a SADE Corrientes
@@ -237,7 +237,7 @@ export default function HistoriaPage() {
                     boxShadow: "0 4px 14px rgba(212, 175, 55, 0.18)"
                   }}
                 >
-                  <span>📲 Ver Historias Destacadas de la Feria del Libro (@rominalorenamontiel)</span>
+                  <span>Ver Historias Destacadas de la Feria del Libro (@rominalorenamontiel)</span>
                 </a>
               </div>
 
@@ -258,7 +258,7 @@ export default function HistoriaPage() {
                 boxShadow: "0 8px 25px rgba(212, 175, 55, 0.1)"
               }}>
                 <span style={{ fontSize: "0.85rem", fontWeight: "800", letterSpacing: "2.5px", textTransform: "uppercase", color: "#8A6405", display: "block", marginBottom: "0.6rem" }}>
-                  🎯 MI TRABAJO Y MISIÓN HOY
+                   MI TRABAJO Y MISIÓN HOY
                 </span>
                 <p style={{ margin: 0, fontSize: "1.08rem", lineHeight: "1.75", color: "#1E293B" }}>
                   Hoy trabajo junto a <strong style={{ color: "#0F172A" }}>empresarios, emprendedores y profesionales</strong> creando sus negocios desde cero o transformando los que ya tienen desde dos áreas: la transformación necesaria para <strong style={{ color: "#8A6405" }}>habitar una mentalidad adecuada</strong> + el aprendizaje de la <strong style={{ color: "#8A6405" }}>inteligencia de negocios adecuada</strong> para que su marca, negocio o profesión impacte, genere valor y se traduzca en ventas.
@@ -390,7 +390,7 @@ export default function HistoriaPage() {
                 borderRadius: "50px",
                 boxShadow: "0 12px 30px rgba(212, 175, 55, 0.4)"
               }}>
-                <span>✨ Productos y Servicios</span>
+                <span>Productos y Servicios</span>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
               </Link>
 
@@ -407,7 +407,7 @@ export default function HistoriaPage() {
                 fontSize: "1.08rem",
                 borderRadius: "50px"
               }}>
-                <span>📖 Libro Primero Amate</span>
+                <span>Libro Primero Amate</span>
               </Link>
             </div>
           </div>

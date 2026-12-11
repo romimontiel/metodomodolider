@@ -86,7 +86,7 @@ export default function ServiciosPage() {
       ],
       ctaTexto: "Consultar Material Disponible por WhatsApp",
       ctaUrl: `${whatsappBase}?text=${encodeURIComponent("Hola Romina, quiero conocer el material pago disponible en la Biblioteca Modo Líder y tus libros.")}`,
-      linkSecundarioTexto: "📚 Ingresar a la Biblioteca Modo Líder →",
+      linkSecundarioTexto: "Ingresar a la Biblioteca Modo Líder →",
       linkSecundarioUrl: "/biblioteca"
     }
   };
@@ -227,7 +227,7 @@ export default function ServiciosPage() {
           <div className="saas-row-2">
             {/* Tarjeta Mentoría Personalizada 1 a 1 */}
             <div className="saas-card saas-card-dark">
-              <span className="saas-badge-gold">👑 Mi Mentoría Personalizada • 1 a 1</span>
+              <span className="saas-badge-gold">Mi Mentoría Personalizada • 1 a 1</span>
               <h3 className="saas-title" style={{ color: "#FFFFFF" }}>
                 Sesión de Mentoría Privada con Romina Lorena Montiel
               </h3>
@@ -241,7 +241,7 @@ export default function ServiciosPage() {
 
             {/* Tarjeta Biblioteca Modo Líder & Libros */}
             <div className="saas-card">
-              <span className="saas-badge">📚 Recursos &amp; Obras Literarias</span>
+              <span className="saas-badge">Recursos &amp; Obras Literarias</span>
               <h3 className="saas-title">
                 Biblioteca Modo Líder &amp; Libros Oficiales
               </h3>

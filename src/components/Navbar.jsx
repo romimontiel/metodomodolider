@@ -20,25 +20,27 @@ export default function Navbar() {
         </span>
       </Link>
       
-      {!isHome && (
-        <div className="nav-actions">
-          <Link href="/libroprimeroamate" className="nav-link-item nav-link-servicios">
-            Libro Primero Ámate
-          </Link>
-          <Link href="/servicios" className="nav-link-item nav-link-servicios">
-            Productos y Servicios
-          </Link>
-          <a href="/miembros_activos.html" className="nav-link-item nav-link-servicios">
-            Ingresar a la Comunidad
-          </a>
-          <Link href="/biblioteca" className="nav-link-item nav-link-biblioteca">
-            Biblioteca Modo Líder
-          </Link>
-          <a href="/campus_modo_lider.html" className="nav-link-item nav-link-campus">
-            Curso Desde Cero a Impacto
-          </a>
-        </div>
-      )}
+      <div className="nav-actions">
+        {!isHome && (
+          <>
+            <Link href="/servicios" className="nav-link-item nav-link-servicios">
+              Productos y Servicios
+            </Link>
+            <Link href="/curso" className="nav-link-item nav-link-curso">
+              Cursos y Talleres
+            </Link>
+            <Link href="/biblioteca" className="nav-link-item nav-link-biblioteca">
+              Biblioteca Modo Líder
+            </Link>
+          </>
+        )}
+        <a href="/miembros_activos.html" className="nav-link-item nav-link-access">
+          Entrada a la Comunidad
+        </a>
+        <a href="/campus_modo_lider.html" className="nav-link-item nav-link-access">
+          Entrada al Campus Alumnas
+        </a>
+      </div>
     </nav>
   );
 }

@@ -80,7 +80,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/libroprimeroamate" style={{ color: "#B47C13", textDecoration: "none", fontSize: "0.95rem", fontWeight: "750", transition: "all 0.2s", display: "inline-block" }}>
-                  📖 Libro Primero Amate
+                   Libro Primero Amate
                 </Link>
               </li>
               <li>

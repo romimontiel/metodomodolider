@@ -2,7 +2,7 @@ export default function Libro({ headingAs = "h2" }) {
   const HeadingTag = headingAs;
   const bookstores = [
     {
-      country: "📍 Argentina • Editorial Oficial",
+      country: "Argentina • Editorial Oficial",
       name: "Tinta Libre Ediciones",
       format: "Libro Impreso en Papel y E-book Digital (Formato ePub)",
       url: "https://www.tintalibre.com.ar/books/category/all/search/1/PRIMERO%20AMATE",
@@ -10,7 +10,7 @@ export default function Libro({ headingAs = "h2" }) {
       cta: "Comprar en Tinta Libre"
     },
     {
-      country: "📍 España & Europa • Digital",
+      country: "España & Europa • Digital",
       name: "La Casa del Libro (España)",
       format: "E-book Digital (Formato ePub) • España y Europa",
       url: "https://www.casadellibro.com/?srsltid=AYCX9vLJtZp56nomPDXU_kpAjfvDxwGGL7UV1319ORwN1_yzRLYgew6D&query=ROMINA%20LORENA%20MONTIEL",
@@ -18,7 +18,7 @@ export default function Libro({ headingAs = "h2" }) {
       cta: "Comprar en La Casa del Libro"
     },
     {
-      country: "📍 Argentina • Digital",
+      country: "Argentina • Digital",
       name: "Yenny - El Ateneo (Ebooks)",
       format: "E-book Digital (Formato ePub • Lectura inmediata)",
       url: "https://ebooks.yenny-elateneo.com/library/publication/primero-amate",
@@ -26,7 +26,7 @@ export default function Libro({ headingAs = "h2" }) {
       cta: "Comprar E-book en Yenny"
     },
     {
-      country: "📍 Argentina • Digital",
+      country: "Argentina • Digital",
       name: "SBS Librería Internacional",
       format: "E-book Digital (Formato ePub) • Tienda Online",
       url: "https://ebooks.sbs.com.ar/library/publication/primero-amate",
@@ -34,7 +34,7 @@ export default function Libro({ headingAs = "h2" }) {
       cta: "Comprar E-book en SBS"
     },
     {
-      country: "📍 Argentina • Impreso",
+      country: "Argentina • Impreso",
       name: "Mercado Libre Argentina",
       format: "Ejemplar Impreso en Papel • Envíos a todo el país",
       url: "https://www.mercadolibre.com.ar/tt-lbr--primero-amate/up/MLAU3551926505",
@@ -42,7 +42,7 @@ export default function Libro({ headingAs = "h2" }) {
       cta: "Comprar en Mercado Libre"
     },
     {
-      country: "📍 México • Digital",
+      country: "México • Digital",
       name: "Librerías Gonvill",
       format: "E-book Digital (Formato ePub) • México",
       url: "https://ebooks.gonvill.com.mx/library/publication/primero-amate",
@@ -50,7 +50,7 @@ export default function Libro({ headingAs = "h2" }) {
       cta: "Comprar E-book en Gonvill"
     },
     {
-      country: "📍 Panamá & Latam • Digital",
+      country: "Panamá & Latam • Digital",
       name: "Librería El Hombre de la Mancha",
       format: "E-book Digital (Formato ePub) • Latinoamérica",
       url: "https://ebooks.hombredelamancha.com/library/publication/primero-amate",
@@ -58,7 +58,7 @@ export default function Libro({ headingAs = "h2" }) {
       cta: "Comprar E-book Digital"
     },
     {
-      country: "🌎 Internacional • Digital",
+      country: "Internacional • Digital",
       name: "Librería Española (Ebooks)",
       format: "E-book Digital (Formato ePub) • Catálogo Internacional",
       url: "https://ebooks.libreriaespanola.com/library/publication/primero-amate",
@@ -190,14 +190,14 @@ export default function Libro({ headingAs = "h2" }) {
           marginBottom: "3.5rem"
         }}>
           <div className="libro-milestone-item">
-            <span className="libro-milestone-icon">✍️</span>
+            <span className="libro-milestone-icon"></span>
             <div>
               <strong>Feria del Libro de Corrientes Capital junto a SADE (2025)</strong>
               <p>Presentación y firma de ejemplares junto a la Sociedad Argentina de Escritores (SADE Corrientes).</p>
             </div>
           </div>
           <div className="libro-milestone-item">
-            <span className="libro-milestone-icon">🏛️</span>
+            <span className="libro-milestone-icon"></span>
             <div>
               <strong>Feria Internacional del Libro de Buenos Aires (2026)</strong>
               <p>Obra presente con exhibición y venta de ejemplares en el Stand de Tinta Libre Ediciones.</p>
@@ -257,7 +257,7 @@ export default function Libro({ headingAs = "h2" }) {
                   alt="Romina Lorena Montiel presentando Primero Ámate en el Escenario Principal de la 7.° Feria del Libro de Goya 2025"
                   className="libro-event-img"
                 />
-                <span className="libro-event-badge">🎤 Escenario Principal • Goya 2025</span>
+                <span className="libro-event-badge">Escenario Principal • Goya 2025</span>
               </div>
               <div className="libro-event-body">
                 <h4>7.° Feria del Libro de Goya</h4>
@@ -275,7 +275,7 @@ export default function Libro({ headingAs = "h2" }) {
                   alt="Romina Lorena Montiel en la firma de ejemplares de Primero Ámate junto a SADE Corrientes en la Feria del Libro de Corrientes Capital"
                   className="libro-event-img"
                 />
-                <span className="libro-event-badge">✍️ Firma junto a SADE • Corrientes Capital 2025</span>
+                <span className="libro-event-badge">Firma junto a SADE • Corrientes Capital 2025</span>
               </div>
               <div className="libro-event-body">
                 <h4>Feria del Libro de Corrientes Capital • SADE Corrientes</h4>
@@ -289,7 +289,7 @@ export default function Libro({ headingAs = "h2" }) {
           {/* Botón Directo a Historias Destacadas de la Feria del Libro en Instagram */}
           <div className="libro-ig-highlights-bar">
             <div className="libro-ig-highlights-info">
-              <span className="libro-ig-icon">📲</span>
+              <span className="libro-ig-icon"></span>
               <div>
                 <strong>Reviví las presentaciones en vivo en la Feria del Libro</strong>
                 <p>Mirá todos los videos, entrevistas y firmas de ejemplares en mis Historias Destacadas de Instagram (@rominalorenamontiel).</p>
