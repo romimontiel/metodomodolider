@@ -64,7 +64,7 @@ const faqs = [
   },
   {
     q: "¿Hay certificado?",
-    a: "Sí. Al completar el recorrido recibís tu Certificado Oficial de Método Modo Líder®.",
+    a: "Sí. Al completar el recorrido recibís tu Certificado de participación de Método Modo Líder®.",
   },
   {
     q: "¿Cómo me inscribo?",
@@ -148,7 +148,7 @@ export default function CursoPage() {
         <section className="curso-section" style={{ paddingBottom: "1rem" }}>
           <div className="curso-container">
             <p className="curso-hero-lead">
-              Construí tu negocio desde cero: que nazca de tu propósito, que te represente y que además genere ingresos que sostengan tu vida. No vamos a romantizar el emprender: tu negocio tiene que nutrir el alma, pero también tiene que pagar las cuentas.
+              <strong>Tu talento merece convertirse en un negocio que genere resultados.</strong> Tenés conocimientos, habilidades, ideas y ganas de crecer. Pero tener talento no garantiza saber cómo convertirlo en una propuesta de valor, atraer clientes, comunicar lo que hacés y generar ingresos. Porque no alcanza con tener un propósito: necesitás convertirlo en un negocio que funcione, genere ingresos y sostenga la vida que querés construir.
             </p>
 
             <div className="curso-pills">
@@ -210,12 +210,12 @@ export default function CursoPage() {
                   </ul>
                 </div>
                 <div className="curso-card">
-                  <h3>Profesionales invitadas &amp; Certificado oficial</h3>
+                  <h3>Acompañamiento &amp; Certificado de participación</h3>
                   <p style={{ marginBottom: "0.65rem" }}>
-                    <strong>Masterclasses con profesionales invitadas:</strong> otras miradas y herramientas prácticas para potenciar tu proyecto.
+                    <strong>Guía directa con Método Modo Líder®:</strong> herramientas prácticas, criterio comercial y seguimiento en vivo para tomar decisiones conscientes sobre tu negocio.
                   </p>
                   <p>
-                    <strong>Certificado oficial:</strong> emitido por Método Modo Líder® al completar el recorrido.
+                    <strong>Certificado de participación:</strong> emitido por Método Modo Líder® al completar el recorrido.
                   </p>
                 </div>
               </div>
@@ -349,7 +349,7 @@ export default function CursoPage() {
                   <strong>BENEFICIO LISTA DE ESPERA:</strong> Acceso prioritario y valor preferencial antes de la apertura general
                 </p>
                 <p className="curso-close-line">
-                  <strong>INCLUYE:</strong> 4 coachings en vivo · 8 horas de clases · 8 workbooks · Certificado oficial
+                  <strong>INCLUYE:</strong> 4 coachings en vivo · 8 horas de clases · 8 workbooks · Certificado de participación de Método Modo Líder®
                 </p>
                 <div style={{ marginTop: "1.35rem" }}>
                   <a href="#reservar-lugar" className="curso-btn-primary">
