@@ -25,19 +25,19 @@ const testimoniosReales = [
     tag: "Lectora desde Estados Unidos",
     quote:
       "¡Hermoso libro! Por acá ya lo conseguí, estaba en una de mis tiendas de USA virtualmente. Es un libro que me ayudó y pude lograr mucho, me dio mucha motivación. ¡Seguí así bella!",
-    author: "Mirai (@mirai-o1v)",
-    meta: "Comentario en YouTube • USA",
-    image: "/testimonios_libro/captura_testimonio_usa.jpg",
-    imageAlt: "Captura real de comentario desde Estados Unidos sobre Primero Ámate",
+    author: "Lectora desde Estados Unidos",
+    meta: "Comentario público • USA",
+    image: null,
+    imageAlt: "",
   },
   {
     tag: "Frase compartida por lector",
     quote:
       "Dejo por aquí una hermosa frase de un hermoso libro que estoy leyendo y dice así: «Ama el viaje, honra tu crecimiento, celebra cada pequeño paso, sé paciente, sé valiente, nunca dejes de creer en ti».",
-    author: "Gonza (@gonzaf.03)",
-    meta: "Publicación real en Instagram",
-    image: "/testimonios_libro/captura_testimonio_gonza.jpg",
-    imageAlt: "Captura real de lector citando una frase de Primero Ámate en Instagram",
+    author: "Lector de Primero Ámate",
+    meta: "Publicación real de lector",
+    image: null,
+    imageAlt: "",
   },
   {
     tag: "Validación de librería",
@@ -51,7 +51,7 @@ const testimoniosReales = [
     tag: "Presentación en vivo",
     quote:
       "Gracias, gracias, gracias por esta tarde. ¡Tus palabras sí que ayudan! Cuánta sabiduría, gracias...",
-    author: "Asistente (@ombaguesombagues)",
+    author: "Asistente a la presentación",
     meta: "Presentación en 7.° Feria del Libro de Goya",
     image: null,
   },
@@ -79,7 +79,7 @@ const galeriaComunidad = [
   {
     src: "/testimonios_libro/lectora_mate_libro.jpg",
     badge: "Comunidad de lectoras",
-    title: "Lectura acompañada de mate (@_abitorre)",
+    title: "Lectura acompañada de mate",
     alt: "Lectora compartiendo su ejemplar de Primero Ámate junto al mate",
   },
   {
@@ -104,15 +104,14 @@ const galeriaComunidad = [
   {
     src: "/testimonios_libro/dedicatoria_manuscrita_mate.jpg",
     badge: "Ejemplar dedicado",
-    title: "Dedicatoria manuscrita y mate (@gonzaf.03)",
+    title: "Dedicatoria manuscrita y mate",
     alt: "Dedicatoria manuscrita de Romina Lorena Montiel en Primero Ámate junto a un mate",
   },
   {
-    src: "/testimonios_libro/captura_testimonio_gonza.jpg",
-    badge: "Comunidad en Instagram",
-    title: "Frase de «Primero Ámate» compartida en redes (@gonzaf.03)",
-    alt: "Publicación real de lector compartiendo una frase de Primero Ámate en Instagram",
-    contain: true,
+    src: "/feria_libro_corrientes_sade_2025.jpg",
+    badge: "Feria del Libro • SADE",
+    title: "Firma de ejemplares junto a SADE Corrientes",
+    alt: "Romina Lorena Montiel firmando ejemplares de Primero Ámate junto a SADE Corrientes",
   },
 ];
 

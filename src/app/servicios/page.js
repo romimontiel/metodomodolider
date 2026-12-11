@@ -158,57 +158,49 @@ export default function ServiciosPage() {
             </h2>
           </div>
 
-          {/* 4 Columnas en Paralelo (I   I   I   I) como planes de software */}
-          <div className="saas-row-4">
-
-            {/* Columna 1 */}
-            <div className="saas-card">
-              <span className="saas-badge">Entrenamiento • 3 Días</span>
-              <h3 className="saas-title">Tres Días para Transformar tu Negocio</h3>
-              <p className="saas-desc">
-                Proceso práctico de 3 días (clase teórica, workbook de transformación y coaching grupal en vivo) para destrabar tu mente y ordenar tu negocio.
-              </p>
-              <button onClick={() => setModalActivo("tresDias")} className="saas-btn">
-                Saber más →
-              </button>
-            </div>
-
-            {/* Columna 2 */}
-            <div className="saas-card">
-              <span className="saas-badge">Curso • Campus 2 Meses</span>
-              <h3 className="saas-title">Emprender de Cero a Impacto y Ventas</h3>
-              <p className="saas-desc">
-                Programa de 8 módulos en el Campus Virtual para construir un negocio rentable desde cero (con opción a sumar 1 hora de mentoría 1 a 1).
-              </p>
-              <button onClick={() => setModalActivo("cursoEmprender")} className="saas-btn">
-                Saber más →
-              </button>
-            </div>
-
-            {/* Columna 3 */}
-            <div className="saas-card">
-              <span className="saas-badge">Pack de 4 Clases</span>
-              <h3 className="saas-title">Potencia tu Marca Personal: «Tu Oferta Irresistible»</h3>
-              <p className="saas-desc">
-                4 clases para trabajar tu propuesta de valor, tu pack de productos-servicios diferencial, tu mercado objetivo y tu oferta irresistible.
-              </p>
-              <button onClick={() => setModalActivo("marcaPersonal")} className="saas-btn">
-                Saber más →
-              </button>
-            </div>
-
-            {/* Columna 4 */}
-            <div className="saas-card">
-              <span className="saas-badge">Pack de 4 Clases • IA</span>
-              <h3 className="saas-title">Potencia tu Práctica con Inteligencia Artificial</h3>
-              <p className="saas-desc">
-                4 clases para coaches y profesionales para incorporar a la IA como tu compañero de viaje estratégico en tus sesiones 1 a 1 y talleres.
-              </p>
-              <button onClick={() => setModalActivo("practicaIA")} className="saas-btn">
-                Saber más →
-              </button>
-            </div>
-
+          {/* Aviso Experiencia 2027 en edición */}
+          <div style={{
+            maxWidth: "780px",
+            margin: "0 auto",
+            background: "#FFFFFF",
+            border: "1.5px solid #D4AF37",
+            borderTop: "4px solid #D4AF37",
+            borderRadius: "22px",
+            padding: "2.6rem 2rem",
+            textAlign: "center",
+            boxShadow: "0 16px 36px rgba(60, 40, 20, 0.08)"
+          }}>
+            <span style={{
+              display: "inline-block",
+              fontSize: "0.8rem",
+              fontWeight: "900",
+              letterSpacing: "2.5px",
+              textTransform: "uppercase",
+              color: "#8A6405",
+              marginBottom: "0.75rem"
+            }}>
+              PRÓXIMA TEMPORADA
+            </span>
+            <h3 style={{
+              fontFamily: "var(--font-display)",
+              fontSize: "clamp(1.6rem, 3.4vw, 2.3rem)",
+              fontWeight: "900",
+              color: "#0F172A",
+              margin: "0 0 0.75rem 0",
+              textTransform: "uppercase",
+              letterSpacing: "1px"
+            }}>
+              Experiencia 2027 en edición
+            </h3>
+            <p style={{
+              fontSize: "1.1rem",
+              fontWeight: "600",
+              color: "#4A3B32",
+              margin: 0,
+              lineHeight: 1.6
+            }}>
+              Información a partir del 1 de febrero.
+            </p>
           </div>
         </section>
 
