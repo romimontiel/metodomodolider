@@ -87,19 +87,19 @@ export default function Hero() {
 
               <div className="hero-side-buttons">
                   <Link href="/libroprimeroamate" className="nav-link-item nav-link-servicios">
-                    📖 Libro Primero Ámate
+                    Libro Primero Ámate
                   </Link>
                   <Link href="/servicios" className="nav-link-item nav-link-servicios">
-                    ✨ Productos y Servicios
+                    Productos y Servicios
                   </Link>
                   <a href="/miembros_activos.html" className="nav-link-item nav-link-servicios">
-                    👥 Ingresar a la Comunidad
+                    Ingresar a la Comunidad
                   </a>
                   <Link href="/biblioteca" className="nav-link-item nav-link-biblioteca">
-                    📚 Biblioteca Modo Líder
+                    Biblioteca Modo Líder
                   </Link>
                   <a href="/campus_modo_lider.html" className="nav-link-item nav-link-campus">
-                    🎓 Curso Desde Cero a Impacto
+                    Curso Desde Cero a Impacto
                   </a>
               </div>
           </div>

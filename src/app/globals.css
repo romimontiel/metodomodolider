@@ -543,29 +543,25 @@
             z-index: 3;
         }
 
-        .hero-side-buttons .nav-link-item {
+        .hero-side-buttons .nav-link-item,
+        .hero-side-buttons .nav-link-biblioteca,
+        .hero-side-buttons .nav-link-campus {
             width: 100%;
             justify-content: flex-start;
-            padding: 0.72rem 1rem;
-            font-size: 0.86rem;
-            background: #141822;
-            border: 1.5px solid rgba(212, 175, 55, 0.55);
-            color: #F7E7CE;
-            box-shadow: 0 6px 18px rgba(10, 13, 20, 0.16);
+            padding: 0.78rem 1.1rem;
+            font-size: 0.88rem;
+            background: linear-gradient(135deg, #C8A27A 0%, #B08458 100%);
+            border: 1.5px solid #8A623C;
+            color: #111111;
+            font-weight: 700;
+            box-shadow: 0 6px 18px rgba(138, 98, 60, 0.22);
         }
 
-        .hero-side-buttons .nav-link-biblioteca {
-            background: #1B1E29;
-            border: 1.5px solid #D4AF37;
-            color: #FFF6E5;
-        }
-
-        .hero-side-buttons .nav-link-campus {
-            background: linear-gradient(135deg, #F9D976 0%, #E9B642 50%, #C38B1E 100%);
-            border: 1.5px solid #D4AF37;
-            color: #0E121B;
-            font-weight: 800;
-            box-shadow: 0 6px 18px rgba(212, 175, 55, 0.35);
+        .hero-side-buttons .nav-link-item:hover,
+        .hero-side-buttons .nav-link-biblioteca:hover,
+        .hero-side-buttons .nav-link-campus:hover {
+            background: linear-gradient(135deg, #D4B08A 0%, #BD9166 100%);
+            color: #000000;
         }
 
         .portrait-glow {
