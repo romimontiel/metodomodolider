@@ -12,14 +12,6 @@ export default function TiendaClient() {
     "Hola Romina! Quiero mi cuaderno «La Mente que Construye Resultados» de la Tienda Modo Líder ($15.350 ARS / USD 9,50). ¿Me pasás los datos de pago?";
   const comprarHref = `${whatsappBase}?text=${encodeURIComponent(comprarMsg)}`;
 
-  const dolores = [
-    "Sabés lo que tendrías que hacer, pero lo postergás.",
-    "Te comparás y sentís que estás llegando tarde o que no es suficiente.",
-    "Tus días se llenan de cosas urgentes, y lo que trae clientes no se hace.",
-    "Ponés precios que se quedan cortos o hacés descuentos que nadie te pidió.",
-    "Aceptás clientes que te drenan porque ni siquiera sabés a quiénes decirles que no.",
-  ];
-
   const logros = [
     "Regulás tu cerebro y transformás el miedo y el perfeccionismo en acciones semanales concretas y sostenidas.",
     "Fortalecés tu identidad y tu accionar, mientras soltás esas creencias que hoy te cuestan dinero, energía o paz.",
@@ -118,55 +110,49 @@ export default function TiendaClient() {
 
           {mostrarDetalle && (
             <>
-              <div className="bib-body bib-body-single">
-                <h2 className="bib-hook">
-              ¿Hace cuánto que deseás orden, dejar de compararte, salir de las creencias que
-              bloquean que puedas cobrar acorde a lo que das?
-            </h2>
-            <p>
-              Dejar de frenarte por miedo y lograr expandir tus ventas o avanzar en tu negocio
-              comienza por entrenarte en alcanzar la mentalidad que hace que lo logres.
-            </p>
-            <p className="bib-strong">
-              Tenés el talento, las ganas y el negocio. Lo que te frena no es la falta de
-              capacidad: es tu mentalidad.
-            </p>
-            <ul className="bib-pains">
-              {dolores.map((d, i) => (
-                <li key={i}>{d}</li>
-              ))}
-            </ul>
-            <p>
-              <strong>«La Mente que Construye Resultados»</strong> es un cuaderno de
-              entrenamiento paso a paso para ordenar tu mente, tu energía, tu propuesta de valor,
-              tus creencias, tus prioridades y tus precios a favor de tu vida y tu negocio.
-            </p>
-          </div>
+              <div className="bib-body bib-body-single" style={{ textAlign: "center", paddingBottom: "1.6rem" }}>
+                <h2
+                  className="bib-hook"
+                  style={{
+                    maxWidth: "700px",
+                    margin: "0 auto",
+                    fontSize: "clamp(1.45rem, 3vw, 2.05rem)",
+                    lineHeight: 1.32,
+                  }}
+                >
+                  &ldquo;Cuando ordenás tu mente y tu energía, tu negocio deja de sobrevivir y empieza a facturar.&rdquo;
+                </h2>
+              </div>
 
-          <div className="bib-full-banner">
-            <img
-              src="/portada_workbook_la_mente_que_construye_resultados.jpg"
-              alt="Cuando ordenás tu mente y tu energía, tu negocio deja de sobrevivir y empieza a facturar"
-              className="bib-full-banner-img"
-            />
-          </div>
+              <div className="bib-split-row">
+                <div className="bib-mockup-col">
+                  <img
+                    src="/cuaderno_la_mente_mockup.jpg"
+                    alt="Cuaderno de Entrenamiento La Mente que Construye Resultados"
+                    className="bib-mockup-img"
+                  />
+                </div>
+                <div className="bib-checks-col">
+                  <h3 className="bib-h3" style={{ marginTop: 0 }}>Con este cuaderno:</h3>
+                  <ul className="bib-checks">
+                    {logros.map((l, i) => (
+                      <li key={i}>
+                        <span className="bib-tick">✓</span>
+                        <span>{l}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
 
-          <div className="bib-body bib-body-single">
-            <h3 className="bib-h3">Con este cuaderno:</h3>
-            <ul className="bib-checks">
-              {logros.map((l, i) => (
-                <li key={i}>
-                  <span className="bib-tick">✓</span>
-                  <span>{l}</span>
-                </li>
-              ))}
-            </ul>
+              <div className="bib-body bib-body-single" style={{ paddingTop: "0.8rem" }}>
+                <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-inline">
+                  Quiero mi cuaderno ahora
+                </a>
 
-            <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-inline">
-              Quiero mi cuaderno ahora
-            </a>
+                <h2 className="bib-bonus-heading">BONUS</h2>
 
-            <div className="bib-box">
+                <div className="bib-box">
               <h3 className="bib-h3">Y además, 2 BONUS sin costo extra</h3>
               <p>
                 <strong>BONUS 1 · Calendario mensual para integrar tus prioridades.</strong>{" "}
@@ -180,19 +166,24 @@ export default function TiendaClient() {
               </p>
             </div>
 
+            <h2 className="bib-bonus-heading">PAGALO AHORA Y LO RECIBÍS AL INSTANTE</h2>
+
             <div className="bib-box bib-pay">
-              <h3 className="bib-h3">Cómo es el pago y cómo lo recibís</h3>
-              <p><strong>Inversión (pago único):</strong> USD 9,50 o $15.350 (pesos argentinos).</p>
+              <h3 className="bib-h3"><strong>PAGO</strong></h3>
               <p><strong>Medios de pago:</strong> Mercado Pago, PayPal o transferencia en pesos.</p>
+              <p><strong>Inversión (pago único):</strong> USD 9,50 o $15.350 (pesos argentinos).</p>
+
+              <h3 className="bib-h3" style={{ marginTop: "1.2rem" }}><strong>ENTREGA</strong></h3>
               <p>
-                <strong>Entrega:</strong> pagás y recibís un mail para descargar el material. Si no
-                lo ves, revisá la carpeta de spam. Ante cualquier duda, escribinos por WhatsApp.
+                Pagás y recibís un mail para descargar el material. Si no lo ves, revisá la carpeta de spam. Ante cualquier duda, escribinos por WhatsApp.
               </p>
             </div>
 
-                <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-inline">
-                  Quiero mi cuaderno ahora
-                </a>
+                <div style={{ display: "flex", justifyContent: "center", marginTop: "1.6rem" }}>
+                  <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-inline" style={{ margin: 0 }}>
+                    Quiero mi cuaderno ahora
+                  </a>
+                </div>
               </div>
             </>
           )}
@@ -470,18 +461,42 @@ export default function TiendaClient() {
             width: 100%;
           }
         }
-        .bib-full-banner {
-          width: 100%;
-          background: #efefef;
-          padding: 1.2rem 0;
-          margin: 1rem 0;
-        }
-        .bib-full-banner-img {
-          width: 100%;
-          max-width: 1200px;
-          height: auto;
-          display: block;
+        .bib-split-row {
+          max-width: 1040px;
           margin: 0 auto;
+          padding: 0.5rem 1.5rem 2rem;
+          display: grid;
+          grid-template-columns: minmax(260px, 380px) 1fr;
+          gap: 2.4rem;
+          align-items: center;
+        }
+        .bib-mockup-img {
+          width: 100%;
+          height: auto;
+          border-radius: 18px;
+          box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+          display: block;
+        }
+        @media (max-width: 820px) {
+          .bib-split-row {
+            grid-template-columns: 1fr;
+            gap: 1.6rem;
+          }
+          .bib-mockup-col {
+            max-width: 340px;
+            margin: 0 auto;
+            width: 100%;
+          }
+        }
+        .bib-bonus-heading {
+          font-family: var(--font-display);
+          font-size: clamp(1.5rem, 3vw, 2rem);
+          font-weight: 900;
+          text-transform: uppercase;
+          letter-spacing: 2px;
+          color: #111827 !important;
+          text-align: center;
+          margin: 2rem 0 0.85rem;
         }
         .bib-body-single { max-width: 820px; margin: 0 auto; padding: clamp(2rem, 4vw, 3.2rem) 1.5rem; }
         .bib-top-cta { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; padding-bottom: 1.8rem; margin-bottom: 1.8rem; border-bottom: 1.5px solid #eae3d2; }
