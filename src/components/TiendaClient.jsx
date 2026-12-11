@@ -490,13 +490,13 @@ export default function TiendaClient() {
         }
         .bib-bonus-heading {
           font-family: var(--font-display);
-          font-size: clamp(1.5rem, 3vw, 2rem);
+          font-size: clamp(1.12rem, 2vw, 1.35rem);
           font-weight: 900;
           text-transform: uppercase;
-          letter-spacing: 2px;
+          letter-spacing: 1.4px;
           color: #111827 !important;
-          text-align: center;
-          margin: 2rem 0 0.85rem;
+          text-align: left;
+          margin: 1.9rem 0 0.65rem;
         }
         .bib-body-single { max-width: 820px; margin: 0 auto; padding: clamp(2rem, 4vw, 3.2rem) 1.5rem; }
         .bib-top-cta { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; padding-bottom: 1.8rem; margin-bottom: 1.8rem; border-bottom: 1.5px solid #eae3d2; }
@@ -513,7 +513,7 @@ export default function TiendaClient() {
         .bib-checks { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.6rem; }
         .bib-checks li { display: flex; gap: 0.65rem; line-height: 1.6; color: #1e293b; }
         .bib-tick { color: #0f172a; font-weight: 900; font-size: 1.05rem; flex-shrink: 0; }
-        .bib-box { background: #faf6f0; border: 1.5px solid #d4af37; border-left: 5px solid #d4af37; border-radius: 14px; padding: 0.4rem 1.3rem 0.6rem; margin-top: 1rem; }
+        .bib-box { background: transparent; border: none; border-radius: 0; padding: 0.2rem 0 0.4rem; margin-top: 0.4rem; }
       `}</style>
       <Footer />
     </>
