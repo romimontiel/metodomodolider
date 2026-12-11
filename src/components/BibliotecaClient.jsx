@@ -44,7 +44,10 @@ export default function BibliotecaClient() {
               <img src="/feria_libro_corrientes_sade_2025.jpg" alt="" />
             </div>
             <div className="bib-float bib-float-tag bib-float-r3" aria-hidden="true">
-              8 MÓDULOS · 2 BONUS
+              PODCASTS DE MENTALIDAD
+            </div>
+            <div className="bib-float bib-float-tag bib-float-r4" aria-hidden="true">
+              MINICURSOS
             </div>
           </div>
         </section>
@@ -118,6 +121,7 @@ export default function BibliotecaClient() {
         .bib-float-r1 { width: 145px; height: 180px; right: 2%; top: 14px; transform: rotate(7deg); }
         .bib-float-r2 { width: 135px; height: 160px; right: 13%; bottom: -6px; transform: rotate(-6deg); }
         .bib-float-r3 { right: 14%; top: 14px; transform: rotate(4deg); }
+        .bib-float-r4 { right: 25%; bottom: 10px; transform: rotate(-3deg); }
         .bib-float-tag {
           padding: 0.55rem 1rem;
           border-radius: 12px;
