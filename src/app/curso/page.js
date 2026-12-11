@@ -121,9 +121,10 @@ export default function CursoPage() {
             </p>
 
             <div className="curso-pills">
-              <span>4 semanas</span>
-              <span>8 clases en video</span>
-              <span>4 coachings en vivo</span>
+              <span>4 coachings grupales en vivo</span>
+              <span>8 workbooks para pensar en tu negocio</span>
+              <span>8 horas de videos pregrabados para entenderlo todo</span>
+              <span>1 bonus a elección</span>
             </div>
 
             <div className="curso-hero-summary">
