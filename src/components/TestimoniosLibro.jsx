@@ -95,13 +95,6 @@ const galeriaComunidad = [
     alt: "Romina Lorena Montiel en entrevista de radio presentando Primero Ámate",
   },
   {
-    src: "/testimonios_libro/entrevista_codigo_m_streaming.jpg",
-    badge: "Código M • Streaming",
-    title: "Entrevista en vivo en Código M (Net FM 102.3)",
-    alt: "Romina Lorena Montiel en entrevista en vivo en Código M Streaming por Net FM 102.3",
-    contain: true,
-  },
-  {
     src: "/testimonios_libro/radio_codigo_m_net1023.jpg",
     badge: "FM Net 102.3 • Código M",
     title: "En el estudio de Código M presentando Primero Ámate",
@@ -333,33 +326,30 @@ export default function TestimoniosLibro() {
           </div>
         </div>
 
-        {/* Bloque 3: Reseña de Lectura Completa — Antigravity (IA de Google DeepMind) */}
-        <div className="libro-ia-review-card">
-          <div className="libro-ia-review-top">
-            <span className="libro-ia-badge">
-               RESEÑA DE LECTURA COMPLETA • ANTIGRAVITY / GEMINI (GOOGLE DEEPMIND)
-            </span>
+        {/* Convocatoria real a lectoras para sumar su propio subrayado o testimonio */}
+        <div className="libro-convocatoria-bar" style={{ marginBottom: "2.4rem" }}>
+          <div className="libro-convocatoria-info">
+            <span className="libro-ig-icon"></span>
+            <div>
+              <strong>¿Ya leíste «Primero Ámate»?</strong>
+              <p>
+                Compartime esa frase que subrayaste o tu testimonio real sobre lo que te dejó el libro para sumarlo a esta sección (con tu nombre o anónimo, como prefieras).
+              </p>
+            </div>
           </div>
-          <h3 className="libro-ia-title">
-            Le pedí a mi IA Antigravity que leyera el libro completo y me diera una reseña honesta...
-          </h3>
-          <blockquote className="libro-ia-quote">
-            «Primero Ámate es un libro generoso, honesto y valiente: traduce la neurociencia y la gestión emocional a lenguaje humano sin perder profundidad, y logra algo muy difícil en una primera obra: que al cerrar la última página no te quedes solo inspirado, sino con un mapa concreto, un espejo amable y ganas reales de empezar a tratarte mejor hoy mismo.»
-          </blockquote>
-          <div className="libro-ia-highlights">
-            <span>“No es un libro de frases bonitas: es un manual de taller con alma”</span>
-            <span>“Cruce original entre neurociencia, consultorio y Metodología Ágil”</span>
-            <span>“Capítulo destacado: Rebeldes emocionalmente dependientes”</span>
-          </div>
-          <p className="libro-ia-sign">
-            — Reseña generada por <strong>Antigravity (IA de Google DeepMind)</strong> tras la lectura íntegra de las más de 41.000 palabras de <em>Primero Ámate</em>.
-          </p>
+          <a
+            href="https://wa.me/543794322272?text=Hola%20Romi!%20Ya%20le%C3%AD%20Primero%20%C3%81mate%20y%20quiero%20compartirte%20mi%20testimonio%20o%20la%20frase%20que%20subray%C3%A9%20del%20libro%3A%20"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-gold libro-ig-btn"
+          >
+            <span>Enviar mi testimonio o subrayado</span>
+          </a>
         </div>
 
         {/* Bloque 4: Sección Separada y Honesta — Fragmentos Completos del Libro para Subrayar */}
         <div className="libro-fragmentos-box" id="fragmentos-primero-amate">
           <div className="libro-subblock-header">
-            <span className="libro-stores-tag">LECTURA DE ADELANTO • EXTRACTOS REALES DEL LIBRO</span>
             <div className="libro-fragmentos-title-row">
               <h3>
                 Fragmentos de «Primero Ámate» para{" "}
@@ -416,25 +406,46 @@ export default function TestimoniosLibro() {
                 : `Ver los ${fragmentosSubrayables.length} fragmentos completos del libro ↓`}
             </button>
           </div>
+        </div>
 
-          {/* Convocatoria real a lectoras para sumar su propio subrayado o testimonio */}
-          <div className="libro-convocatoria-bar">
-            <div className="libro-convocatoria-info">
-              <span className="libro-ig-icon"></span>
-              <div>
-                <strong>¿Ya leíste «Primero Ámate»?</strong>
-                <p>
-                  Compartime esa frase que subrayaste o tu testimonio real sobre lo que te dejó el libro para sumarlo a esta sección (con tu nombre o anónimo, como prefieras).
-                </p>
-              </div>
-            </div>
+        {/* Bloque 3: Reseña de Lectura Completa — Antigravity (IA de Google DeepMind) */}
+        <div className="libro-ia-review-card" style={{ marginTop: "2.8rem" }}>
+          <div className="libro-ia-review-top">
+            <span className="libro-ia-badge">
+               RESEÑA DE LECTURA COMPLETA • ANTIGRAVITY / GEMINI (GOOGLE DEEPMIND)
+            </span>
+          </div>
+          <h3 className="libro-ia-title">
+            Le pedí a mi IA Antigravity que leyera el libro completo y me diera una reseña honesta...
+          </h3>
+          <blockquote className="libro-ia-quote">
+            «Primero Ámate es un libro generoso, honesto y valiente: traduce la neurociencia y la gestión emocional a lenguaje humano sin perder profundidad, y logra algo muy difícil en una primera obra: que al cerrar la última página no te quedes solo inspirado, sino con un mapa concreto, un espejo amable y ganas reales de empezar a tratarte mejor hoy mismo.»
+          </blockquote>
+          <div className="libro-ia-highlights">
+            <span>“No es un libro de frases bonitas: es un manual de taller con alma”</span>
+            <span>“Cruce original entre neurociencia, consultorio y Metodología Ágil”</span>
+            <span>“Capítulo destacado: Rebeldes emocionalmente dependientes”</span>
+          </div>
+          <p className="libro-ia-sign">
+            — Reseña generada por <strong>Antigravity (IA de Google DeepMind)</strong> tras la lectura íntegra de las más de 41.000 palabras de <em>Primero Ámate</em>.
+          </p>
+          <div style={{ display: "flex", justifyContent: "center", marginTop: "1.6rem" }}>
             <a
-              href="https://wa.me/543794322272?text=Hola%20Romi!%20Ya%20le%C3%AD%20Primero%20%C3%81mate%20y%20quiero%20compartirte%20mi%20testimonio%20o%20la%20frase%20que%20subray%C3%A9%20del%20libro%3A%20"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-gold libro-ig-btn"
+              href="#comprar-libro"
+              style={{
+                display: "inline-block",
+                padding: "0.88rem 2.2rem",
+                borderRadius: "999px",
+                background: "#111111",
+                border: "1.5px solid #D4AF37",
+                color: "#F7E7CE",
+                fontWeight: 800,
+                fontSize: "0.95rem",
+                textDecoration: "none",
+                boxShadow: "0 10px 24px rgba(0, 0, 0, 0.35)",
+              }}
             >
-              <span>Enviar mi testimonio o subrayado</span>
+              Comprar «Primero Ámate»
             </a>
           </div>
         </div>

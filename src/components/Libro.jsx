@@ -240,6 +240,19 @@ export default function Libro({ headingAs = "h2" }) {
         <div className="libro-stores-box" id="comprar-libro" style={{ marginBottom: "3.5rem" }}>
           <div className="libro-stores-header">
             <span className="libro-stores-tag">DISPONIBILIDAD INTERNACIONAL • E-BOOKS DIGITALES (EPUB) Y PAPEL</span>
+            <h2
+              style={{
+                fontFamily: "var(--font-display)",
+                fontSize: "clamp(1.65rem, 3.2vw, 2.3rem)",
+                fontWeight: 900,
+                color: "#0F172A",
+                letterSpacing: "1.5px",
+                textTransform: "uppercase",
+                margin: "0.35rem 0 0.65rem 0",
+              }}
+            >
+              ¿DÓNDE COMPRAR?
+            </h2>
             <h3>¿Dónde adquirir tu E-book Digital (formato ePub) o ejemplar de «Primero Ámate»?</h3>
             <p>
               Acá podés comprar y descargar el <strong>libro digital (E-book en formato ePub</strong> para leer en celular, tablet, computadora o eReader) desde Argentina, España y toda Latinoamérica, o pedir tu ejemplar en papel:
@@ -266,6 +279,49 @@ export default function Libro({ headingAs = "h2" }) {
                 </span>
               </a>
             ))}
+          </div>
+
+          <div className="cta-libro-firmado-box" id="libro-firmado" style={{ marginTop: "2.2rem" }}>
+            <div className="cta-libro-visual-center">
+              <img
+                src="/libro_primero_amate_transparent.png"
+                alt="Libro Primero Ámate - Edición Especial Firmada"
+                className="cta-libro-img"
+                style={{ maxWidth: "270px", background: "transparent" }}
+              />
+            </div>
+
+            <div className="cta-libro-content">
+              <span
+                className="section-tag"
+                style={{ color: "#ECC369", letterSpacing: "2px", display: "inline-block", marginBottom: "0.8rem" }}
+              >
+                EDICIÓN EXCLUSIVA • FIRMA Y DEDICATORIA
+              </span>
+
+              <h2 className="cta-libro-title">
+                ¿Querés tu libro firmado y dedicado por mí?
+              </h2>
+
+              <p className="cta-libro-desc">
+                Adquirí tu ejemplar físico de <strong>«Primero Ámate»</strong> con dedicatoria exclusiva y autógrafo personalizado para vos o para regalar. Envíos directos a todo el país y atención personalizada.
+              </p>
+
+              <div style={{ display: "flex", justifyContent: "center", width: "100%" }}>
+                <a
+                  href="https://wa.me/543794322272?text=Hola%20Romi!%20Quiero%20pedir%20mi%20ejemplar%20firmado%20y%20dedicado%20de%20tu%20libro%20Primero%20%C3%81mate"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-gold cta-libro-btn"
+                >
+                  <span>Pedir Mi Libro Firmado por WhatsApp</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
 
