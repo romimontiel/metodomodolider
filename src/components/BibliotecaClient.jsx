@@ -25,7 +25,7 @@ export default function BibliotecaClient() {
             {/* Centro */}
             <div className="bib-hero-center">
               <Link href="/" className="bib-back">← Volver al Inicio</Link>
-              <span className="bib-kicker">TIENDA DE MATERIAL DIGITAL · MÉTODO MODO LÍDER®</span>
+              <span className="bib-kicker">TIENDA DE MATERIAL DIGITAL PARA ENTRENAR TU MENTALIDAD DE NEGOCIOS</span>
               <h1 className="bib-h1">Biblioteca Modo Líder</h1>
               <p className="bib-lead">
                 Recursos digitales descargables para transformar tu mentalidad, salir del bloqueo
