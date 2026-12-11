@@ -199,7 +199,7 @@ export default function CursoPage() {
             </div>
 
             <div className="curso-hero-incluido">
-              <div className="curso-grid-3">
+              <div className="curso-grid-2">
                 <div className="curso-card">
                   <h3>¿A quién va dirigido?</h3>
                   <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.35rem", fontSize: "0.9rem", color: "#334155" }}>
@@ -210,12 +210,13 @@ export default function CursoPage() {
                   </ul>
                 </div>
                 <div className="curso-card">
-                  <h3>Profesionales invitadas</h3>
-                  <p>Masterclasses con otras miradas y herramientas.</p>
-                </div>
-                <div className="curso-card">
-                  <h3>Certificado oficial</h3>
-                  <p>De Método Modo Líder®, al completar el recorrido.</p>
+                  <h3>Profesionales invitadas &amp; Certificado oficial</h3>
+                  <p style={{ marginBottom: "0.65rem" }}>
+                    <strong>Masterclasses con profesionales invitadas:</strong> otras miradas y herramientas prácticas para potenciar tu proyecto.
+                  </p>
+                  <p>
+                    <strong>Certificado oficial:</strong> emitido por Método Modo Líder® al completar el recorrido.
+                  </p>
                 </div>
               </div>
             </div>
@@ -333,6 +334,39 @@ export default function CursoPage() {
                   </p>
                 )}
               </form>
+            </div>
+
+            {/* Banner de cierre oscuro/dorado */}
+            <div className="curso-close-banner">
+              <div className="curso-close-copy">
+                <h2 className="curso-close-title">
+                  ASEGURÁ TU LUGAR EN EL <span>PRIMER COHORTE 2027</span>
+                </h2>
+                <div className="curso-close-pill">
+                  Del 12 de abril al 9 de mayo · Cupos limitados
+                </div>
+                <p className="curso-close-line">
+                  <strong>BENEFICIO LISTA DE ESPERA:</strong> Acceso prioritario y valor preferencial antes de la apertura general
+                </p>
+                <p className="curso-close-line">
+                  <strong>INCLUYE:</strong> 4 coachings en vivo · 8 horas de clases · 8 workbooks · Certificado oficial
+                </p>
+                <div style={{ marginTop: "1.35rem" }}>
+                  <a href="#reservar-lugar" className="curso-btn-primary">
+                    Reservar mi lugar ahora
+                  </a>
+                </div>
+              </div>
+              <div className="curso-close-icon" aria-hidden="true">
+                <svg width="132" height="132" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="18" y="28" width="76" height="68" rx="12" stroke="#F6D87A" strokeWidth="5" />
+                  <line x1="18" y1="48" x2="94" y2="48" stroke="#F6D87A" strokeWidth="4.5" />
+                  <line x1="38" y1="18" x2="38" y2="34" stroke="#F6D87A" strokeWidth="5" strokeLinecap="round" />
+                  <line x1="74" y1="18" x2="74" y2="34" stroke="#F6D87A" strokeWidth="5" strokeLinecap="round" />
+                  <circle cx="88" cy="84" r="19" fill="#18120C" stroke="#F6D87A" strokeWidth="4.5" />
+                  <path d="M80 84.5L85.5 90L97 78.5" stroke="#F6D87A" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </div>
             </div>
           </div>
         </section>
@@ -490,6 +524,67 @@ export default function CursoPage() {
         .curso-form input:focus, .curso-form select:focus { outline: none; border-color: #d4af37; background: #ffffff; }
         .curso-btn-submit { align-self: center; margin-top: 0.5rem; font-family: inherit; }
         .curso-form-ok { text-align: center; color: #065f46; background: #ecfdf5; border: 1px solid #10b981; border-radius: 12px; padding: 0.85rem 1rem; font-weight: 700; margin: 0.4rem 0 0; }
+
+        .curso-close-banner {
+          margin-top: 2.5rem;
+          background: radial-gradient(circle at 82% 48%, rgba(212, 175, 55, 0.16) 0%, rgba(27, 20, 14, 0) 48%), linear-gradient(135deg, #211810 0%, #14110e 60%, #1d160f 100%);
+          border: 1.5px solid #d4af37;
+          border-radius: 22px;
+          padding: clamp(1.8rem, 4vw, 2.6rem);
+          display: grid;
+          grid-template-columns: 1.45fr 0.75fr;
+          align-items: center;
+          gap: 1.8rem;
+          box-shadow: 0 20px 44px rgba(15, 10, 6, 0.28);
+        }
+        .curso-close-title {
+          font-family: var(--font-heading);
+          font-size: clamp(1.45rem, 3vw, 2.05rem);
+          font-weight: 900;
+          line-height: 1.15;
+          color: #f7e7ce !important;
+          margin: 0 0 1rem;
+          text-transform: uppercase;
+        }
+        .curso-close-title span {
+          display: block;
+          color: #e5be53;
+        }
+        .curso-close-pill {
+          display: inline-block;
+          padding: 0.48rem 1.15rem;
+          border-radius: 999px;
+          background: #f7e7ce;
+          border: 1.5px solid #d4af37;
+          color: #14110e;
+          font-weight: 900;
+          font-size: 0.94rem;
+          margin-bottom: 1.1rem;
+        }
+        .curso-close-line {
+          color: #e7dfd2;
+          font-size: 0.95rem;
+          line-height: 1.55;
+          margin: 0 0 0.4rem;
+        }
+        .curso-close-line strong {
+          color: #ffffff;
+        }
+        .curso-close-icon {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          filter: drop-shadow(0 0 18px rgba(246, 216, 122, 0.42));
+        }
+        @media (max-width: 720px) {
+          .curso-close-banner {
+            grid-template-columns: 1fr;
+            text-align: center;
+          }
+          .curso-close-icon {
+            order: -1;
+          }
+        }
       `}</style>
       <Footer />
     </>
