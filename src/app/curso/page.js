@@ -192,6 +192,7 @@ export default function CursoPage() {
                 <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu paquete de productos valiosos</strong> armado y listo para ofrecer.</li>
                 <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu comunicación que conecta y vende</strong>, cómo hablarle a tu nicho en el idioma que necesita para que te preste atención y después te compre.</li>
                 <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Mentalidad y autoliderazgo:</strong> soltás los patrones que te frenan y decidís con conciencia sobre tu dinero y tu crecimiento.</li>
+                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>1 bonus a elección</strong> incluido con tu inscripción.</li>
               </ul>
               <p className="curso-hero-esparavos">
                 <strong>¿Es para vos?</strong> Sí, si querés empezar un negocio y no sabés por dónde, o si ya emprendés pero sentís que no vendés o no vendés lo que podrías.
@@ -335,10 +336,10 @@ export default function CursoPage() {
                   Del 12 de abril al 9 de mayo · Cupos limitados
                 </div>
                 <p className="curso-close-line">
-                  <strong>BENEFICIO LISTA DE ESPERA:</strong> Acceso prioritario y valor preferencial antes de la apertura general
+                  <strong>BENEFICIO LISTA DE ESPERA:</strong> Acceso prioritario y valor preferencial antes del 15 de marzo
                 </p>
                 <p className="curso-close-line">
-                  <strong>INCLUYE:</strong> 4 coachings en vivo · 8 horas de clases · 8 workbooks · Certificado de participación de Método Modo Líder®
+                  <strong>INCLUYE:</strong> 4 coachings en vivo · 8 horas de clases · 8 workbooks · 1 bonus a elección · Certificado de participación de Método Modo Líder®
                 </p>
                 <div style={{ marginTop: "1.35rem" }}>
                   <a href="#reservar-lugar" className="curso-btn-primary">
