@@ -184,23 +184,40 @@ export default function TiendaClient() {
                   </ul>
                 </div>
 
-            <h2 className="bib-bonus-heading">PAGALO AHORA Y LO RECIBÍS AL INSTANTE</h2>
-
-            <div className="bib-box bib-pay">
-              <h3 className="bib-h3"><strong>PAGO</strong></h3>
-              <p><strong>Medios de pago:</strong> Mercado Pago, PayPal o transferencia en pesos.</p>
-              <p><strong>Inversión (pago único):</strong> USD 9,50 o $15.350 (pesos argentinos).</p>
-
-              <h3 className="bib-h3" style={{ marginTop: "1.2rem" }}><strong>ENTREGA</strong></h3>
-              <p>
-                Pagás y recibís un mail para descargar el material. Si no lo ves, revisá la carpeta de spam. Ante cualquier duda, escribinos por WhatsApp.
-              </p>
-            </div>
-
-                <div style={{ display: "flex", justifyContent: "center", marginTop: "1.6rem" }}>
-                  <a href={comprarHref} target="_blank" rel="noopener noreferrer" className="bib-buy bib-buy-inline" style={{ margin: 0 }}>
-                    Quiero mi cuaderno ahora
-                  </a>
+                <div className="bib-close-banner">
+                  <div className="bib-close-copy">
+                    <h2 className="bib-close-title">
+                      PAGALO AHORA Y LO <span>RECIBÍS AL INSTANTE</span>
+                    </h2>
+                    <div className="bib-close-price-pill">
+                      USD 9,50 o $15.350 (pago único)
+                    </div>
+                    <p className="bib-close-line">
+                      <strong>PAGO:</strong> Mercado Pago, PayPal o transferencia en pesos
+                    </p>
+                    <p className="bib-close-line">
+                      <strong>ENTREGA:</strong> Por mail al instante · Dudas por WhatsApp
+                    </p>
+                    <div style={{ marginTop: "1.35rem" }}>
+                      <a
+                        href={comprarHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="bib-buy"
+                        style={{ margin: 0 }}
+                      >
+                        Comprar ahora
+                      </a>
+                    </div>
+                  </div>
+                  <div className="bib-close-icon" aria-hidden="true">
+                    <svg width="132" height="132" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M54 24V68M54 68L36 50M54 68L72 50" stroke="#F6D87A" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+                      <path d="M22 72V88C22 92.4183 25.5817 96 30 96H78C82.4183 96 86 92.4183 86 88V72" stroke="#F6D87A" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+                      <circle cx="88" cy="34" r="19" fill="#18120C" stroke="#F6D87A" strokeWidth="4.5" />
+                      <path d="M80 34.5L85.5 40L97 28.5" stroke="#F6D87A" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </div>
                 </div>
               </div>
             </>
@@ -532,6 +549,70 @@ export default function TiendaClient() {
         .bib-checks li { display: flex; gap: 0.65rem; line-height: 1.6; color: #1e293b; }
         .bib-tick { color: #0f172a; font-weight: 900; font-size: 1.05rem; flex-shrink: 0; }
         .bib-box { background: transparent; border: none; border-radius: 0; padding: 0.2rem 0 0.4rem; margin-top: 0.4rem; }
+        .bib-close-banner {
+          margin-top: 2.2rem;
+          background: radial-gradient(circle at 82% 48%, rgba(212, 175, 55, 0.16) 0%, rgba(27, 20, 14, 0) 48%), linear-gradient(135deg, #211810 0%, #14110e 60%, #1d160f 100%);
+          border: 1.5px solid #d4af37;
+          border-radius: 22px;
+          padding: clamp(1.8rem, 4vw, 2.6rem);
+          display: grid;
+          grid-template-columns: 1.45fr 0.75fr;
+          align-items: center;
+          gap: 1.8rem;
+          box-shadow: 0 20px 44px rgba(15, 10, 6, 0.28);
+        }
+        .bib-close-title {
+          font-family: var(--font-heading);
+          font-size: clamp(1.45rem, 3vw, 2.05rem);
+          font-weight: 900;
+          line-height: 1.15;
+          color: #f7e7ce !important;
+          margin: 0 0 1rem;
+          text-transform: uppercase;
+        }
+        .bib-close-title span {
+          display: block;
+          color: #e5be53;
+        }
+        .bib-close-price-pill {
+          display: inline-block;
+          padding: 0.48rem 1.15rem;
+          border-radius: 999px;
+          background: #f7e7ce;
+          border: 1.5px solid #d4af37;
+          color: #14110e;
+          font-weight: 900;
+          font-size: 0.96rem;
+          margin-bottom: 1.1rem;
+        }
+        .bib-close-line {
+          color: #e7dfd2 !important;
+          font-size: 0.95rem !important;
+          line-height: 1.5 !important;
+          margin: 0 0 0.35rem !important;
+          text-align: left !important;
+        }
+        .bib-close-line strong {
+          color: #ffffff;
+        }
+        .bib-close-icon {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          filter: drop-shadow(0 0 18px rgba(246, 216, 122, 0.42));
+        }
+        @media (max-width: 720px) {
+          .bib-close-banner {
+            grid-template-columns: 1fr;
+            text-align: center;
+          }
+          .bib-close-line {
+            text-align: center !important;
+          }
+          .bib-close-icon {
+            order: -1;
+          }
+        }
       `}</style>
       <Footer />
     </>

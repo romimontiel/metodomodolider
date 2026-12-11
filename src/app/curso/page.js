@@ -131,7 +131,22 @@ export default function CursoPage() {
               <a href="#reservar-lugar" className="curso-btn-primary" style={{ padding: "0.65rem 1.55rem", fontSize: "0.9rem" }}>
                 Reservar mi lugar
               </a>
+              <button
+                type="button"
+                className="curso-btn-primary"
+                style={{ padding: "0.65rem 1.45rem", fontSize: "0.9rem" }}
+                aria-expanded={mostrarTestimonios}
+                onClick={() => setMostrarTestimonios((prev) => !prev)}
+              >
+                {mostrarTestimonios ? "Ocultar testimonios" : "Ver testimonios Cohorte 2026"}
+              </button>
             </div>
+          </div>
+        </section>
+
+        {/* Presentación sobre fondo crema */}
+        <section className="curso-section" style={{ paddingBottom: "1rem" }}>
+          <div className="curso-container">
             <p className="curso-hero-lead">
               Construí tu negocio desde cero: que nazca de tu propósito, que te represente y que además genere ingresos que sostengan tu vida. No vamos a romantizar el emprender: tu negocio tiene que nutrir el alma, pero también tiene que pagar las cuentas.
             </p>
@@ -172,39 +187,32 @@ export default function CursoPage() {
             <div className="curso-hero-summary">
               <p className="curso-hero-summary-title">¿Al final del curso qué te llevás?</p>
               <ul className="curso-hero-benefits">
-                <li><span style={{ color: "#F9D976", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu propósito definido</strong></li>
-                <li><span style={{ color: "#F9D976", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu nicho elegido</strong></li>
-                <li><span style={{ color: "#F9D976", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu paquete de productos valiosos</strong> armado y listo para ofrecer.</li>
-                <li><span style={{ color: "#F9D976", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu comunicación que conecta y vende</strong>, cómo hablarle a tu nicho en el idioma que necesita para que te preste atención y después te compre.</li>
-                <li><span style={{ color: "#F9D976", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Mentalidad y autoliderazgo:</strong> soltás los patrones que te frenan y decidís con conciencia sobre tu dinero y tu crecimiento.</li>
+                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu propósito definido</strong></li>
+                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu nicho elegido</strong></li>
+                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu paquete de productos valiosos</strong> armado y listo para ofrecer.</li>
+                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu comunicación que conecta y vende</strong>, cómo hablarle a tu nicho en el idioma que necesita para que te preste atención y después te compre.</li>
+                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Mentalidad y autoliderazgo:</strong> soltás los patrones que te frenan y decidís con conciencia sobre tu dinero y tu crecimiento.</li>
               </ul>
               <p className="curso-hero-esparavos">
                 <strong>¿Es para vos?</strong> Sí, si querés empezar un negocio y no sabés por dónde, o si ya emprendés pero sentís que no vendés o no vendés lo que podrías.
               </p>
             </div>
 
-            <div className="curso-hero-cta">
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "0.85rem", alignItems: "center" }}>
-                <button
-                  type="button"
-                  className="curso-btn-secondary"
-                  aria-expanded={mostrarInfo}
-                  onClick={() => setMostrarInfo((prev) => !prev)}
-                >
-                  {mostrarInfo ? "Ocultar información del curso" : "Saber más"}
-                </button>
-                <button
-                  type="button"
-                  className="curso-btn-primary"
-                  aria-expanded={mostrarTestimonios}
-                  onClick={() => setMostrarTestimonios((prev) => !prev)}
-                >
-                  {mostrarTestimonios ? "Ocultar testimonios Cohorte 2026" : "Ver testimonios Cohorte 2026"}
-                </button>
+            <div className="curso-hero-incluido">
+              <div className="curso-grid-3">
+                <div className="curso-card">
+                  <h3>Podcasts de mentalidad</h3>
+                  <p>Audios para reprogramar tu mente y superar bloqueos.</p>
+                </div>
+                <div className="curso-card">
+                  <h3>Profesionales invitadas</h3>
+                  <p>Masterclasses con otras miradas y herramientas.</p>
+                </div>
+                <div className="curso-card">
+                  <h3>Certificado oficial</h3>
+                  <p>De Método Modo Líder®, al completar el recorrido.</p>
+                </div>
               </div>
-              <p className="curso-hero-meta">
-                Primer cohorte 2027: <strong>del 12 de abril al 9 de mayo</strong> · Cupos limitados
-              </p>
             </div>
           </div>
         </section>
@@ -241,27 +249,6 @@ export default function CursoPage() {
             </div>
           </section>
         )}
-
-        {/* Incluido sin cargo - ANTES del formulario de reserva */}
-        <section className="curso-section" style={{ paddingBottom: "1rem" }}>
-          <div className="curso-container">
-            <h2 className="curso-h2">Incluido sin cargo</h2>
-            <div className="curso-grid-3">
-              <div className="curso-card">
-                <h3>Podcasts de mentalidad</h3>
-                <p>Audios para reprogramar tu mente y superar bloqueos.</p>
-              </div>
-              <div className="curso-card">
-                <h3>Profesionales invitadas</h3>
-                <p>Masterclasses con otras miradas y herramientas.</p>
-              </div>
-              <div className="curso-card">
-                <h3>Certificado oficial</h3>
-                <p>De Método Modo Líder®, al completar el recorrido.</p>
-              </div>
-            </div>
-          </div>
-        </section>
 
         {/* Formulario Reservar mi lugar SIEMPRE A LA VISTA */}
         <section className="curso-section" id="reservar-lugar">
@@ -421,18 +408,18 @@ export default function CursoPage() {
         .curso-cohorte-link-btn { background: transparent; border: none; padding: 0; font-family: inherit; font-size: 0.84rem; font-weight: 800; color: #d4af37; cursor: pointer; }
         .curso-cohorte-link-btn:hover { text-decoration: underline; }
 
-        .curso-hero { background: linear-gradient(135deg, #161a25 0%, #0e121b 100%); color: #ffffff; padding: clamp(3.2rem, 6vw, 5rem) 1.5rem; border-bottom: 3px solid #d4af37; }
-        .curso-hero-inner { max-width: 900px; margin: 0 auto; }
+        .curso-hero { background: linear-gradient(135deg, #161a25 0%, #0e121b 100%); color: #ffffff; padding: clamp(2.4rem, 4.5vw, 3.6rem) 1.5rem; border-bottom: 3px solid #d4af37; }
+        .curso-hero-inner { max-width: 960px; margin: 0 auto; }
         .curso-hero-kicker { display: inline-block; font-size: 0.78rem; font-weight: 800; letter-spacing: 2.5px; color: #f9d976; margin-bottom: 0.85rem; }
-        .curso-h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 900; line-height: 1.1; margin: 0 0 1.2rem; color: #ffffff !important; }
-        .curso-hero-lead { font-size: 1.08rem; line-height: 1.72; color: #e2e8f0; max-width: 720px; margin: 0 0 1.6rem; }
+        .curso-h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 900; line-height: 1.1; margin: 0 0 1.2rem; color: #ffffff !important; }
+        .curso-hero-lead { font-size: 1.06rem; line-height: 1.72; color: #1e293b; max-width: 780px; margin: 0 0 1.5rem; }
         .curso-pills { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.5rem; }
-        .curso-pills span { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 1.05rem; border-radius: 999px; background: #ffffff; border: 1.5px solid #d4af37; color: #111827; font-size: 0.85rem; font-weight: 700; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18); }
+        .curso-pills span { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 1.05rem; border-radius: 999px; background: #ffffff; border: 1.5px solid #d4af37; color: #111827; font-size: 0.85rem; font-weight: 700; box-shadow: 0 4px 12px rgba(60, 40, 20, 0.08); }
         .curso-hero-summary { background: transparent; border: none; border-radius: 0; padding: 0; margin-bottom: 1.8rem; max-width: 780px; }
-        .curso-hero-summary-title { font-size: 0.88rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #f9d976; margin: 0 0 0.6rem; }
-        .curso-hero-benefits { list-style: none; padding: 0; margin: 0 0 0.85rem; display: flex; flex-direction: column; gap: 0.42rem; font-size: 0.88rem; line-height: 1.5; color: #e2e8f0; }
-        .curso-hero-benefits li strong { color: #ffffff; }
-        .curso-hero-esparavos { font-size: 0.86rem; line-height: 1.55; color: #f7e7ce; margin: 0; padding-top: 0.65rem; border-top: 1px solid rgba(212, 175, 55, 0.25); }
+        .curso-hero-summary-title { font-size: 0.9rem; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; color: #8a6405; margin: 0 0 0.65rem; }
+        .curso-hero-benefits { list-style: none; padding: 0; margin: 0 0 0.85rem; display: flex; flex-direction: column; gap: 0.45rem; font-size: 0.92rem; line-height: 1.55; color: #334155; }
+        .curso-hero-benefits li strong { color: #0f172a; }
+        .curso-hero-esparavos { font-size: 0.9rem; line-height: 1.55; color: #1e293b; margin: 0; padding-top: 0.7rem; border-top: 1px solid #d8ccb8; }
         .curso-hero-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 0.8rem; }
         .curso-btn-primary { display: inline-block; padding: 0.95rem 2.2rem; border-radius: 999px; background: #111111; border: 1.5px solid #d4af37; color: #f7e7ce; font-weight: 800; font-size: 0.98rem; text-decoration: none; cursor: pointer; font-family: inherit; box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35); transition: transform 0.2s ease, background 0.2s ease; }
         .curso-btn-primary:hover { background: #1e2433; transform: translateY(-2px); }
