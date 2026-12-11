@@ -111,8 +111,11 @@ export default function CursoPage() {
         {/* Hero Principal - Próxima Cohorte 12 de Abril al 9 de Mayo 2027 */}
         <section className="curso-hero">
           <div className="curso-hero-inner">
-            <span className="curso-hero-kicker">COHORTE 2 · EDICIÓN 2027 · 12 DE ABRIL AL 9 DE MAYO 2027</span>
-            <h1 className="curso-h1">Emprender de Cero a Impacto y Ventas</h1>
+            <span className="curso-hero-kicker">PRIMERA COHORTE 2027 · DEL 12 DE ABRIL AL 9 DE MAYO</span>
+            <h1 className="curso-h1" style={{ marginBottom: "0.35rem" }}>Emprender de Cero a Impacto y Ventas</h1>
+            <p style={{ fontSize: "1.08rem", fontWeight: 700, color: "#F9D976", margin: "0 0 1.2rem" }}>
+              (Primera cohorte 2027 · del 12 de abril al 9 de mayo)
+            </p>
             <p className="curso-hero-lead">
               Construí tu negocio desde cero: que nazca de tu propósito, que te represente y que además genere ingresos que sostengan tu vida. No vamos a romantizar el emprender: tu negocio tiene que nutrir el alma, pero también tiene que pagar las cuentas.
             </p>
@@ -152,7 +155,7 @@ export default function CursoPage() {
                 </button>
               </div>
               <p className="curso-hero-meta">
-                Cohorte 2: <strong>12 de abril al 9 de mayo de 2027</strong> · Cupos limitados
+                Primera cohorte 2027: <strong>del 12 de abril al 9 de mayo</strong> · Cupos limitados
               </p>
             </div>
           </div>
