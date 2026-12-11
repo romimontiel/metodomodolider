@@ -196,19 +196,18 @@ export default function CursoPage() {
               <p className="curso-hero-esparavos">
                 <strong>¿Es para vos?</strong> Sí, si querés empezar un negocio y no sabés por dónde, o si ya emprendés pero sentís que no vendés o no vendés lo que podrías.
               </p>
-              <ul className="curso-hero-benefits" style={{ marginTop: "0.65rem", marginBottom: 0 }}>
-                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Emprendedores</strong></li>
-                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Empresarios que no logran crecer</strong></li>
-                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Profesionales que desean crear su Marca</strong></li>
-                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Negocios en general</strong></li>
-              </ul>
             </div>
 
             <div className="curso-hero-incluido">
               <div className="curso-grid-3">
                 <div className="curso-card">
-                  <h3>Podcasts de mentalidad</h3>
-                  <p>Audios para reprogramar tu mente y superar bloqueos.</p>
+                  <h3>¿A quién va dirigido?</h3>
+                  <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.35rem", fontSize: "0.9rem", color: "#334155" }}>
+                    <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Emprendedores</li>
+                    <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Empresarios que no logran crecer</li>
+                    <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Profesionales que desean crear su Marca</li>
+                    <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Negocios en general</li>
+                  </ul>
                 </div>
                 <div className="curso-card">
                   <h3>Profesionales invitadas</h3>
