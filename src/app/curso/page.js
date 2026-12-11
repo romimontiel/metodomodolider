@@ -113,15 +113,20 @@ export default function CursoPage() {
           <div className="curso-hero-inner">
             <span className="curso-hero-kicker">PRIMER COHORTE 2027 · DEL 12 DE ABRIL AL 9 DE MAYO</span>
             <h1 className="curso-h1" style={{ marginBottom: "0.35rem" }}>Emprender de Cero a Impacto y Ventas</h1>
-            <p style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", fontSize: "1.08rem", fontWeight: 700, color: "#F9D976", margin: "0 0 1.2rem" }}>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                <line x1="16" y1="2" x2="16" y2="6"></line>
-                <line x1="8" y1="2" x2="8" y2="6"></line>
-                <line x1="3" y1="10" x2="21" y2="10"></line>
-              </svg>
-              <span>Primer cohorte 2027 · del 12 de abril al 9 de mayo</span>
-            </p>
+            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.9rem 1.2rem", margin: "0 0 1.25rem" }}>
+              <p style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", fontSize: "1.08rem", fontWeight: 700, color: "#F9D976", margin: 0 }}>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Primer cohorte 2027 · del 12 de abril al 9 de mayo</span>
+              </p>
+              <a href="#reservar-lugar" className="curso-btn-primary" style={{ padding: "0.65rem 1.55rem", fontSize: "0.9rem" }}>
+                Reservar mi lugar
+              </a>
+            </div>
             <p className="curso-hero-lead">
               Construí tu negocio desde cero: que nazca de tu propósito, que te represente y que además genere ingresos que sostengan tu vida. No vamos a romantizar el emprender: tu negocio tiene que nutrir el alma, pero también tiene que pagar las cuentas.
             </p>
@@ -148,19 +153,14 @@ export default function CursoPage() {
             </div>
 
             <div className="curso-hero-cta">
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "0.85rem", alignItems: "center" }}>
-                <a href="#reservar-lugar" className="curso-btn-primary">
-                  Reservar mi lugar
-                </a>
-                <button
-                  type="button"
-                  className="curso-btn-secondary"
-                  aria-expanded={mostrarInfo}
-                  onClick={() => setMostrarInfo((prev) => !prev)}
-                >
-                  {mostrarInfo ? "Ocultar información del curso" : "Saber más"}
-                </button>
-              </div>
+              <button
+                type="button"
+                className="curso-btn-secondary"
+                aria-expanded={mostrarInfo}
+                onClick={() => setMostrarInfo((prev) => !prev)}
+              >
+                {mostrarInfo ? "Ocultar información del curso" : "Saber más"}
+              </button>
               <p className="curso-hero-meta">
                 Primer cohorte 2027: <strong>del 12 de abril al 9 de mayo</strong> · Cupos limitados
               </p>
