@@ -153,14 +153,19 @@ export default function CursoPage() {
             </div>
 
             <div className="curso-hero-cta">
-              <button
-                type="button"
-                className="curso-btn-secondary"
-                aria-expanded={mostrarInfo}
-                onClick={() => setMostrarInfo((prev) => !prev)}
-              >
-                {mostrarInfo ? "Ocultar información del curso" : "Saber más"}
-              </button>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: "0.85rem", alignItems: "center" }}>
+                <button
+                  type="button"
+                  className="curso-btn-secondary"
+                  aria-expanded={mostrarInfo}
+                  onClick={() => setMostrarInfo((prev) => !prev)}
+                >
+                  {mostrarInfo ? "Ocultar información del curso" : "Saber más"}
+                </button>
+                <a href="/#testimonios-servicios" className="curso-btn-primary">
+                  Ver testimonios Cohorte 2026
+                </a>
+              </div>
               <p className="curso-hero-meta">
                 Primer cohorte 2027: <strong>del 12 de abril al 9 de mayo</strong> · Cupos limitados
               </p>
