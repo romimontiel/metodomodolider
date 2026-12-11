@@ -99,47 +99,40 @@ export default function CursoPage() {
     <>
       <Navbar />
       <main className="curso-main">
-        {/* Aviso Cohorte 1 Finalizada */}
-        <section className="curso-cohorte-bar">
-          <div className="curso-cohorte-inner">
-            <span className="curso-cohorte-tag">COHORTE 1 · 2026 FINALIZADA EL 10 DE DICIEMBRE DE 2026</span>
-            <button
-              type="button"
-              className="curso-cohorte-link-btn"
-              onClick={() => setMostrarTestimonios((prev) => !prev)}
-            >
-              {mostrarTestimonios ? "Ocultar testimonios" : "Ver testimonios del curso ↓"}
-            </button>
-          </div>
-        </section>
-
-        {/* Hero Principal - Próxima Cohorte 12 de Abril al 9 de Mayo 2027 */}
+        {/* Encabezado Principal Claro: Nombre -> Cohorte 2026 finalizado -> Próximamente 12 de abril 2027 */}
         <section className="curso-hero">
           <div className="curso-hero-inner">
-            <span className="curso-hero-kicker">PRIMER COHORTE 2027 · DEL 12 DE ABRIL AL 9 DE MAYO</span>
-            <h1 className="curso-h1" style={{ marginBottom: "0.35rem" }}>Emprender de Cero a Impacto y Ventas</h1>
-            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.9rem 1.2rem", margin: "0 0 1.25rem" }}>
-              <p style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", fontSize: "1.08rem", fontWeight: 700, color: "#F9D976", margin: 0 }}>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                  <line x1="16" y1="2" x2="16" y2="6"></line>
-                  <line x1="8" y1="2" x2="8" y2="6"></line>
-                  <line x1="3" y1="10" x2="21" y2="10"></line>
-                </svg>
-                <span>Primer cohorte 2027 · del 12 de abril al 9 de mayo</span>
+            <h1 className="curso-h1" style={{ marginBottom: "1.2rem" }}>
+              Emprender de Cero a Impacto y Ventas
+            </h1>
+
+            {/* Cohorte 2026 finalizado + botón testimonios */}
+            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.75rem 1.1rem", paddingBottom: "1.2rem", marginBottom: "1.2rem", borderBottom: "1px solid rgba(212, 175, 55, 0.3)" }}>
+              <p style={{ margin: 0, fontSize: "0.98rem", color: "#E2E8F0" }}>
+                <strong style={{ color: "#F7E7CE" }}>Cohorte 2026:</strong> finalizado el 10 de diciembre de 2026.
               </p>
-              <a href="#reservar-lugar" className="curso-btn-primary" style={{ padding: "0.65rem 1.55rem", fontSize: "0.9rem" }}>
-                Reservar mi lugar
-              </a>
               <button
                 type="button"
                 className="curso-btn-primary"
-                style={{ padding: "0.65rem 1.45rem", fontSize: "0.9rem" }}
+                style={{ padding: "0.55rem 1.35rem", fontSize: "0.86rem" }}
                 aria-expanded={mostrarTestimonios}
                 onClick={() => setMostrarTestimonios((prev) => !prev)}
               >
-                {mostrarTestimonios ? "Ocultar testimonios" : "Ver testimonios Cohorte 2026"}
+                {mostrarTestimonios ? "Ocultar testimonios" : "Ver testimonios"}
               </button>
+            </div>
+
+            {/* Próximamente: nuevo cohorte 12 de abril 2027 */}
+            <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "0.75rem" }}>
+              <span className="curso-hero-kicker" style={{ marginBottom: 0 }}>
+                PRÓXIMAMENTE · NUEVO COHORTE 2027
+              </span>
+              <p style={{ margin: 0, fontSize: "1.05rem", lineHeight: 1.6, color: "#FFFFFF", maxWidth: "780px" }}>
+                Tendrás la oportunidad de experimentar este curso: <strong style={{ color: "#F9D976" }}>el 12 de abril de 2027 se abre un nuevo cohorte</strong> (del 12 de abril al 9 de mayo) y ya hay <strong style={{ color: "#F9D976" }}>lista de espera</strong>. ¡Ya podés reservar tu lugar!
+              </p>
+              <a href="#reservar-lugar" className="curso-btn-primary" style={{ marginTop: "0.25rem" }}>
+                Reservá tu lugar
+              </a>
             </div>
           </div>
         </section>
