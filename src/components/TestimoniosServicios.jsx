@@ -13,6 +13,13 @@ const categorias = [
     items: [
       {
         quote:
+          "Soy Ceci, y en relación a mi experiencia «Emprender desde 0» agradezco profundamente la organización que transmite el curso: la posibilidad de preguntarnos qué esperamos y cómo pretendemos materializar ese sueño que llevamos en nuestro interior. La importancia de escribir, de darnos un tiempo para cada etapa de nuestro negocio, y el volver a nosotras mismas para creer y crear no desde la fantasía, sino desde la confianza en nuestras posibilidades. Resalto la importancia de la comunidad, una red que fortalece y acompaña el proceso. En cuanto a la experiencia 1 a 1, marcó la posibilidad de dejar de estar estancada para animarme a ser la cara y la voz de mi negocio, integrando los diferentes aspectos de mi ser. Muchas gracias.",
+        author: "Ceci",
+        meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas & 1 a 1",
+        image: null,
+      },
+      {
+        quote:
           "Hubo tantas mañanas que tenía un caos en la mente y fuiste capaz de escucharme y compartir maneras de desbloquear y mirar más adentro. Este curso no solo me enseñó a verme como una emprendedora en camino a ser una empresaria: me dio herramientas concretas para situaciones de bloqueo mental, de cómo piensa mi cliente, cómo hablarle y cómo resolver sus problemas a través de lo que comunico.",
         author: "Luján",
         meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas",

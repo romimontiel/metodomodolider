@@ -7,6 +7,12 @@ import Footer from "@/components/Footer";
 const testimonios = [
   {
     quote:
+      "Soy Ceci, y en relación a mi experiencia «Emprender desde 0» agradezco profundamente la organización que transmite el curso: la posibilidad de preguntarnos qué esperamos y cómo pretendemos materializar ese sueño que llevamos en nuestro interior. La importancia de escribir, de darnos un tiempo para cada etapa de nuestro negocio, y el volver a nosotras mismas para creer y crear no desde la fantasía, sino desde la confianza en nuestras posibilidades. Resalto la importancia de la comunidad, una red que fortalece y acompaña el proceso. En cuanto a la experiencia 1 a 1, marcó la posibilidad de dejar de estar estancada para animarme a ser la cara y la voz de mi negocio, integrando los diferentes aspectos de mi ser. Muchas gracias.",
+    author: "Ceci",
+    meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas & 1 a 1",
+  },
+  {
+    quote:
       "Realmente fue un cambio muy importante todo lo que fue tu taller, tu acompañamiento, tus coach, tus llamadas, el preguntar cómo estoy, el estar atenta a cada una de las cosas de mis publicaciones. Realmente me sentí muy acompañada. Fue de gran valor cada tema que diste porque me abrió muchísimo la mente y me permitió desbloquear un montón de situaciones que cuando estamos en eso no las vemos. Más allá de tu profesionalismo, tu humanidad.",
     author: "Marisol",
     meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas",
