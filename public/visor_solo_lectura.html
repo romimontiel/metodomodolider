@@ -240,7 +240,7 @@
   <script>
     (function () {
       var alumna = localStorage.getItem('alumna_nombre_registrado') || 'Melany de Lunática Make Up';
-      var claveId = localStorage.getItem('alumna_clave_id') || 'abundancia1818';
+      var claveId = localStorage.getItem('alumna_clave_id') || 'creamillones1818';
       var alumnaLabel = document.getElementById('alumnaLabel');
       if (alumnaLabel) alumnaLabel.textContent = alumna;
 
@@ -327,7 +327,7 @@
       var docTitle = document.getElementById('docTitle');
 
       // Verificar sesión activa
-      var authed = localStorage.getItem('alumna_activa_modo_lider_v2') === 'true';
+      var authed = localStorage.getItem('alumna_activa_modo_lider_v3') === 'true';
       if (!authed) {
         sendAudit('ALERTA_ACCESO_SIN_SESION', 'Intento de abrir PDF sin clave activa');
         loadingBox.innerHTML =

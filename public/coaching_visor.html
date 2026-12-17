@@ -2396,7 +2396,7 @@ body {
 
 <script>
 function isAuth() {
-  return localStorage.getItem('alumna_activa_modo_lider_v2') === 'true';
+  return localStorage.getItem('alumna_activa_modo_lider_v3') === 'true';
 }
 
 function isCoachingVip() {
@@ -2441,7 +2441,7 @@ function toggleAuthModal() {
   if (isAuth()) {
     if (confirm('\u00bfDeseas cerrar tu sesi\u00f3n?')) {
       localStorage.removeItem('alumna_activa_modo_lider');
-      localStorage.removeItem('alumna_activa_modo_lider_v2');
+      localStorage.removeItem('alumna_activa_modo_lider_v3');
       localStorage.removeItem('coaching_vip_unlocked');
       updateAuthUI();
       updateCoachingMaterialsUI();
@@ -2469,9 +2469,9 @@ function checkAlumnaCredentials(u, p) {
   var cleanU = (u || '').trim().toLowerCase().replace(/[\s\-_]+/g, '');
   var cleanP = (p || '').trim().toLowerCase().replace(/[\s\-_]+/g, '');
 
-  if (cleanU === 'micursomodolider' && cleanP === 'abundancia1818') return true;
-  if (cleanU === 'abundancia1818' && cleanP === 'micursomodolider') return true;
-  if (cleanP === 'abundancia1818' && (cleanU === '' || (u || '').indexOf('@') !== -1)) return true;
+  if (cleanU === 'modolider2027' && cleanP === 'creamillones1818') return true;
+  if (cleanU === 'creamillones1818' && cleanP === 'modolider2027') return true;
+  if (cleanP === 'creamillones1818' && (cleanU === '' || (u || '').indexOf('@') !== -1)) return true;
 
   return false;
 }
@@ -2485,15 +2485,15 @@ function handleAuthSubmit(e) {
   // Si ingresa directamente la clave VIP SOYVIPYEXITOSA:
   if (p.toUpperCase() === 'SOYVIPYEXITOSA') {
     localStorage.removeItem('alumna_activa_modo_lider');
-    localStorage.setItem('alumna_activa_modo_lider_v2', 'true');
+    localStorage.setItem('alumna_activa_modo_lider_v3', 'true');
     localStorage.setItem('coaching_vip_unlocked', 'true');
     updateAuthUI();
     closeModal();
     updateCoachingMaterialsUI();
   } else if (checkAlumnaCredentials(u, p)) {
     localStorage.removeItem('alumna_activa_modo_lider');
-    localStorage.setItem('alumna_activa_modo_lider_v2', 'true');
-    localStorage.setItem('alumna_activa_user', u || 'micursomodolider');
+    localStorage.setItem('alumna_activa_modo_lider_v3', 'true');
+    localStorage.setItem('alumna_activa_user', u || 'modolider2027');
     // La clave general NO abre las descargas de coaching:
     localStorage.removeItem('coaching_vip_unlocked');
     updateAuthUI();
@@ -2544,7 +2544,7 @@ function handleCoachingVipSubmit(e) {
   var err = document.getElementById('coachingVipErr');
 
   // Si intentan usar la clave general del curso:
-  if (p === 'ABUNDANCIA1818' || p === 'MICURSOMODOLIDER') {
+  if (p === 'CREAMILLONES1818' || p === 'MODOLIDER2027') {
     if (err) {
       err.style.display = 'block';
       err.innerHTML = '⚠️ La clave general del curso es para el campus y clases teóricas. <strong>No autoriza la descarga de los recursos de Coaching VIP</strong>.<br><br>Si eres alumna de Coaching VIP, ingresá tu clave exclusiva.';

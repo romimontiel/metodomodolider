@@ -2751,16 +2751,16 @@ body {
 var pendingTarget = null;
 
 function isAuth() {
-  return localStorage.getItem('alumna_activa_modo_lider_v2') === 'true';
+  return localStorage.getItem('alumna_activa_modo_lider_v3') === 'true';
 }
 
 function checkAlumnaCredentials(u, p) {
   var cleanU = (u || '').trim().toLowerCase().replace(/[\s\-_]+/g, '');
   var cleanP = (p || '').trim().toLowerCase().replace(/[\s\-_]+/g, '');
 
-  if (cleanU === 'micursomodolider' && cleanP === 'abundancia1818') return true;
-  if (cleanU === 'abundancia1818' && cleanP === 'micursomodolider') return true;
-  if (cleanP === 'abundancia1818' && (cleanU === '' || (u || '').indexOf('@') !== -1)) return true;
+  if (cleanU === 'modolider2027' && cleanP === 'creamillones1818') return true;
+  if (cleanU === 'creamillones1818' && cleanP === 'modolider2027') return true;
+  if (cleanP === 'creamillones1818' && (cleanU === '' || (u || '').indexOf('@') !== -1)) return true;
 
   return false;
 }
@@ -2826,7 +2826,7 @@ function toggleAuthModal() {
   if (isAuth()) {
     if (confirm('\u00bfDeseas cerrar tu sesi\u00f3n?')) {
       localStorage.removeItem('alumna_activa_modo_lider');
-      localStorage.removeItem('alumna_activa_modo_lider_v2');
+      localStorage.removeItem('alumna_activa_modo_lider_v3');
       updateAuthUI();
       openModal(0);
     }
@@ -2856,8 +2856,8 @@ function handleAuthSubmit(e) {
 
   if (checkAlumnaCredentials(u, p)) {
     localStorage.removeItem('alumna_activa_modo_lider');
-    localStorage.setItem('alumna_activa_modo_lider_v2', 'true');
-    localStorage.setItem('alumna_activa_user', u || 'micursomodolider');
+    localStorage.setItem('alumna_activa_modo_lider_v3', 'true');
+    localStorage.setItem('alumna_activa_user', u || 'modolider2027');
     updateAuthUI();
     closeModal();
     var t = (pendingTarget !== null && pendingTarget !== undefined) ? pendingTarget : 0;
@@ -2996,7 +2996,7 @@ window.addEventListener('DOMContentLoaded', function(){
     var qPass = params.get('clave') || params.get('key') || params.get('pass');
     if (qPass && checkAlumnaCredentials('', qPass)) {
       localStorage.removeItem('alumna_activa_modo_lider');
-      localStorage.setItem('alumna_activa_modo_lider_v2', 'true');
+      localStorage.setItem('alumna_activa_modo_lider_v3', 'true');
     }
   } catch(e) {}
 

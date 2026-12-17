@@ -3062,7 +3062,7 @@ body {
         var pendingCampusTargetFolder = null;
 
         function isAlumnaActiva() {
-            return localStorage.getItem('alumna_activa_modo_lider_v2') === 'true';
+            return localStorage.getItem('alumna_activa_modo_lider_v3') === 'true';
         }
 
         function updateAuthBadgesInCampus() {
@@ -3324,9 +3324,9 @@ body {
             var cleanU = (u || '').trim().toLowerCase().replace(/[\s\-_]+/g, '');
             var cleanP = (p || '').trim().toLowerCase().replace(/[\s\-_]+/g, '');
 
-            if (cleanU === 'micursomodolider' && cleanP === 'abundancia1818') return true;
-            if (cleanU === 'abundancia1818' && cleanP === 'micursomodolider') return true;
-            if (cleanP === 'abundancia1818' && (cleanU === '' || (u || '').indexOf('@') !== -1)) return true;
+            if (cleanU === 'modolider2027' && cleanP === 'creamillones1818') return true;
+            if (cleanU === 'creamillones1818' && cleanP === 'modolider2027') return true;
+            if (cleanP === 'creamillones1818' && (cleanU === '' || (u || '').indexOf('@') !== -1)) return true;
 
             return false;
         }
@@ -3339,8 +3339,8 @@ body {
 
             if (checkAlumnaCredentials(u, p)) {
                 localStorage.removeItem('alumna_activa_modo_lider');
-                localStorage.setItem('alumna_activa_modo_lider_v2', 'true');
-                localStorage.setItem('alumna_activa_user', u || 'micursomodolider');
+                localStorage.setItem('alumna_activa_modo_lider_v3', 'true');
+                localStorage.setItem('alumna_activa_user', u || 'modolider2027');
                 closeCampusAuthModal();
                 updateAuthBadgesInCampus();
                 if (pendingCampusTargetFolder) {

@@ -1,5 +1,5 @@
 /* Protección Anti-Descarga, Estampado Legal de Workbooks y Auditoría — Campus MODO LÍDER®
- * Clave registrada: micursomodolider / abundancia1818 -> Melany de Lunática Make Up
+ * Clave registrada: modolider2027 / creamillones1818 -> Melany de Lunática Make Up
  * Reglas:
  *  - SOLO los PDFs de Workbooks se pueden descargar, estampando automáticamente en cada página:
  *    "Para uso exclusivo de Melany de Lunática Make Up • Material con derechos de autor • Prohibida su copia y distribución."
@@ -10,14 +10,14 @@
   window.__modoLiderProtectionLoaded = true;
 
   var REGISTRO_CLAVE = {
-    claveId: 'abundancia1818',
+    claveId: 'creamillones1818',
     alumno: 'Melany de Lunática Make Up',
     leyendaLegal:
       'Para uso exclusivo de Melany de Lunática Make Up • Material con derechos de autor (Lic. Romina Lorena Montiel - Método MODO LÍDER) • Prohibida su copia y distribución.'
   };
 
   function getAlumnaActiva() {
-    var authed = localStorage.getItem('alumna_activa_modo_lider_v2') === 'true';
+    var authed = localStorage.getItem('alumna_activa_modo_lider_v3') === 'true';
     if (!authed) return null;
     localStorage.setItem('alumna_nombre_registrado', REGISTRO_CLAVE.alumno);
     localStorage.setItem('alumna_clave_id', REGISTRO_CLAVE.claveId);
