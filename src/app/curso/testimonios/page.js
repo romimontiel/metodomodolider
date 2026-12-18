@@ -43,7 +43,7 @@ const testimonios = [
   },
   {
     quote:
-      "¡Hermosas las clases, chicas! Gracias Romina. Me llevo principalmente flexibilizar mente, flexibilizando el cuerpo; dejando creencias limitantes y superando juicios. Dejándonos acompañar por una mentora como Romina, creciendo en nuestro autoliderazgo y abrazando a la mujer con mentalidad de empresaria. ¡Gracias!",
+      "¡Hermosas las clases, chicas! Gracias Romina. Me llevo principalmente flexibilizar mente, dejando creencias limitantes y superando juicios. Dejándonos acompañar por una mentora como Romina, creciendo en nuestro autoliderazgo y abrazando a la mujer con mentalidad de empresaria. ¡Gracias!",
     author: "Elsa Elena",
     meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas & Comunidad",
   },

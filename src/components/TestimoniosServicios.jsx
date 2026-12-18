@@ -48,7 +48,7 @@ const categorias = [
       },
       {
         quote:
-          "¡Hermosas las clases, chicas! Gracias Romina. Me llevo principalmente flexibilizar mente, flexibilizando el cuerpo; dejando creencias limitantes y superando juicios. Dejándonos acompañar por una mentora como Romina, creciendo en nuestro autoliderazgo y abrazando a la mujer con mentalidad de empresaria. ¡Gracias!",
+          "¡Hermosas las clases, chicas! Gracias Romina. Me llevo principalmente flexibilizar mente, dejando creencias limitantes y superando juicios. Dejándonos acompañar por una mentora como Romina, creciendo en nuestro autoliderazgo y abrazando a la mujer con mentalidad de empresaria. ¡Gracias!",
         author: "Elsa Elena",
         meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas & Comunidad",
         image: null,
@@ -255,23 +255,30 @@ const categorias = [
       },
       {
         quote:
-          "Cuando el velo del ego se rompe, el conocimiento puro se revela en grandes ideas y el poder del yo se fortalece. Tengo 36 años, hace 9 meses que estoy trabajando de forma personalizada con Romina y además integro el Programa Mujeres Empoderadas. Fue diseñado para quienes necesitan un cambio personal y laboral. El camino es el del autoconocimiento y las invito a comprometerse con ustedes mismas.",
-        author: "Silvana",
-        meta: "Consultorio de Terapia y Neuroeducación • Sesiones 1 a 1",
+          "Ayer tuve la sesión 1 a 1 con Romi. Fue una experiencia enriquecedora porque tratamos puntos importantes a tener en cuenta para mi emprendimiento y no solo eso, sino que también para mi crecimiento personal. Gracias por la dedicación y generosidad, Romi querida.",
+        author: "Ceci",
+        meta: "Sesión 1 a 1 • Crecimiento Personal y Negocio",
         image: null,
       },
       {
         quote:
-          "Tuve la apertura de una muy generosa persona que con calidez y conocimientos me ayudó a avanzar día a día… Romina Montiel, una persona que no solo muestra su profesionalismo sino que acompaña desde su dar incondicional. Gracias Romina, me iniciaste en el camino de la búsqueda de mi propio ser, y no es poco.",
-        author: "Marisa",
-        meta: "Consultorio de Terapia y Neuroeducación • Sesiones 1 a 1",
+          "Quiero agradecer de corazón a Romina por la oportunidad de la sesión 1 a 1. Gracias por la generosidad, empatía y cada palabra desde tus conocimientos que me permitieron repensar mi camino emprendedor, poniendo valor a cada acción en este propósito vital.",
+        author: "Ceci",
+        meta: "Sesión 1 a 1 • Propósito y Emprendimiento",
         image: null,
       },
       {
         quote:
-          "No conocía de Mindfulness más que el nombre y solo tenía una leve idea de meditación antes de empezar con Romi. Con ella logré conocer acerca de ambos y comprender la importancia de incorporarlos en nuestra vida. Gracias a su apoyo y acompañamiento obtuve las herramientas iniciales para introducirme en este lindo camino para toda la vida.",
-        author: "Griselda",
-        meta: "Consultorio de Terapia y Neuroeducación • Sesiones 1 a 1",
+          "Ayer tuve la sesión con Romi ¡súper valiosa y productiva! Gracias por brindarme tu tiempo y conocimientos, sos muy generosa y gracias por tan valiosa contribución para el enfoque, crecimiento y desarrollo de mi proyecto.",
+        author: "Jesica",
+        meta: "Sesión 1 a 1 • Enfoque y Negocio",
+        image: null,
+      },
+      {
+        quote:
+          "¡Sos una genia! ¡La mejor coach del mundo!",
+        author: "Cristina",
+        meta: "Coaching & Acompañamiento 1 a 1",
         image: null,
       },
       {
@@ -311,30 +318,23 @@ const categorias = [
       },
       {
         quote:
-          "Ayer tuve la sesión 1 a 1 con Romi. Fue una experiencia enriquecedora porque tratamos puntos importantes a tener en cuenta para mi emprendimiento y no solo eso, sino que también para mi crecimiento personal. Gracias por la dedicación y generosidad, Romi querida.",
-        author: "Ceci",
-        meta: "Sesión 1 a 1 • Crecimiento Personal y Negocio",
+          "No conocía de Mindfulness más que el nombre y solo tenía una leve idea de meditación antes de empezar con Romi. Con ella logré conocer acerca de ambos y comprender la importancia de incorporarlos en nuestra vida. Gracias a su apoyo y acompañamiento obtuve las herramientas iniciales para introducirme en este lindo camino para toda la vida.",
+        author: "Griselda",
+        meta: "Consultorio de Terapia y Neuroeducación • Sesiones 1 a 1",
         image: null,
       },
       {
         quote:
-          "Quiero agradecer de corazón a Romina por la oportunidad de la sesión 1 a 1. Gracias por la generosidad, empatía y cada palabra desde tus conocimientos que me permitieron repensar mi camino emprendedor, poniendo valor a cada acción en este propósito vital.",
-        author: "Ceci",
-        meta: "Sesión 1 a 1 • Propósito y Emprendimiento",
+          "Cuando el velo del ego se rompe, el conocimiento puro se revela en grandes ideas y el poder del yo se fortalece. Tengo 36 años, hace 9 meses que estoy trabajando de forma personalizada con Romina y además integro el Programa Mujeres Empoderadas. Fue diseñado para quienes necesitan un cambio personal y laboral. El camino es el del autoconocimiento y las invito a comprometerse con ustedes mismas.",
+        author: "Silvana",
+        meta: "Consultorio de Terapia y Neuroeducación • Sesiones 1 a 1",
         image: null,
       },
       {
         quote:
-          "Ayer tuve la sesión con Romi ¡súper valiosa y productiva! Gracias por brindarme tu tiempo y conocimientos, sos muy generosa y gracias por tan valiosa contribución para el enfoque, crecimiento y desarrollo de mi proyecto.",
-        author: "Jesica",
-        meta: "Sesión 1 a 1 • Enfoque y Negocio",
-        image: null,
-      },
-      {
-        quote:
-          "¡Sos una genia! ¡La mejor coach del mundo!",
-        author: "Cristina",
-        meta: "Coaching & Acompañamiento 1 a 1",
+          "Tuve la apertura de una muy generosa persona que con calidez y conocimientos me ayudó a avanzar día a día… Romina Montiel, una persona que no solo muestra su profesionalismo sino que acompaña desde su dar incondicional. Gracias Romina, me iniciaste en el camino de la búsqueda de mi propio ser, y no es poco.",
+        author: "Marisa",
+        meta: "Consultorio de Terapia y Neuroeducación • Sesiones 1 a 1",
         image: null,
       },
     ],
