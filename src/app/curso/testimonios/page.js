@@ -13,24 +13,6 @@ const testimonios = [
   },
   {
     quote:
-      "Felicidades y muchas felicitaciones, Romi. Muy bueno lo que estás construyendo. Coincido con tu mirada: lo esencial está más allá de aprender técnicas. Primero el equilibrio interno, el autoconocimiento. ¡Felicidades!",
-    author: "Verónica",
-    meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas",
-  },
-  {
-    quote:
-      "Felicidades y muchas felicitaciones, Romi. Muy bueno lo que estás construyendo. Coincido con tu mirada: lo esencial está más allá de aprender técnicas. Primero el equilibrio interno, el autoconocimiento. ¡Felicidades!",
-    author: "Verónica",
-    meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas",
-  },
-  {
-    quote:
-      "Antes que termine el año me tomo unos minutos para agradecerte, Romi. Gracias a Modo Líder pude volver a conectar con el propósito de mi negocio y conectar con el propósito de mi vida, que soy yo. Antes del curso sabía que algo me frenaba para seguir avanzando; pude reconocer todo lo que había logrado, sin embargo algo estaba estacionado y no podía identificarlo. ¡Se me revolucionó todo! Volví a conectar con aquello que no estaba viendo o estaba negando hacer. Hoy, con el taller terminado, las ideas están más claras. Estoy más segura para tomar acción y, aunque el miedo sigue ahí, nos encontramos más fuertes que nunca para seguir expandiéndonos. Gracias por tu tiempo y dedicación.",
-    author: "Melany (Lunática)",
-    meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas",
-  },
-  {
-    quote:
       "Soy Ceci, y en relación a mi experiencia «Emprender desde 0» agradezco profundamente la organización que transmite en principio el curso: la posibilidad de preguntarnos qué esperamos y cómo pretendemos materializar ese sueño, ese deseo que llevamos en nuestro interior. La importancia de escribir, de darnos un tiempo para cada etapa de nuestro negocio. El volver a nosotras mismas, permitiendo saber que lo que surja de aquí depende de dedicar con sinceridad tiempo adecuado para creer y crear, no desde la fantasía, sino desde la confianza en nuestras posibilidades. Por otro lado, resalto la importancia de la comunidad, de saber que hay una red que fortalece, que acompaña el proceso y que muchas veces nos impulsa a dar ese primer paso. En cuanto a la experiencia 1 a 1, creo que marcó la posibilidad de dejar de estar estancada para animarme a ser la cara y la voz de un negocio que le dé oportunidad a eso que sueño y que pueda integrar los diferentes aspectos de mi ser, ya que ahí encontré la clave del éxito. Eso fue posible gracias a este espacio para introspección, para ser sincera conmigo misma y saber que muchas veces hay una fuerza oculta en el interior que espera para salir y expandirse si así lo permitimos. Muchas gracias.",
     author: "Ceci",
     meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas & 1 a 1",
@@ -118,6 +100,12 @@ const testimonios = [
       "Asistir a las clases del curso es un acompañamiento extra para mí: te da la mirada de estar con otras mujeres que, como una, están creando su propio negocio y te espejás en todo. Mejorás el entendimiento de lo tuyo y vas sumando no solo conocimiento, sino reforzando conceptos y experiencias. Compartir el proceso de crear un negocio con otras mejora tu forma de entender cómo piensa el otro. Las clases de Romi son excelentes.",
     author: "Claudia",
     meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas",
+  },
+  {
+    quote:
+      "Felicidades y muchas felicitaciones, Romi. Muy bueno lo que estás construyendo. Coincido con tu mirada: lo esencial está más allá de aprender técnicas. Primero el equilibrio interno, el autoconocimiento. ¡Felicidades!",
+    author: "Verónica",
+    meta: "Colega • Reconocimiento profesional",
   },
 ];
 
