@@ -97,6 +97,18 @@ const testimonios = [
   },
   {
     quote:
+      "Amé estas primeras clases: en la tercera clase ya estamos hablando de dinero, de dónde está nuestro nicho vendedor y de qué me compra mi cliente cuando me compra.",
+    author: "Lore",
+    meta: "Alumna • Curso Emprender de Cero a Impacto y Ventas",
+  },
+  {
+    quote:
+      "Espero poder tomar ejemplo de todas y avanzar también. Sé que es una decisión y a veces cuesta darle el tiempo, pero debo agradecer a Romi por dar su tiempo y conocimiento y mostrarnos que no hay techo cuando se trata de crecer.",
+    author: "Natalia B.",
+    meta: "Alumna • Clase: Dejar de mirar mi producto para entender tu mercado",
+  },
+  {
+    quote:
       "Felicidades y muchas felicitaciones, Romi. Muy bueno lo que estás construyendo. Coincido con tu mirada: lo esencial está más allá de aprender técnicas. Primero el equilibrio interno, el autoconocimiento. ¡Felicidades!",
     author: "Verónica",
     meta: "Colega • Reconocimiento profesional",
