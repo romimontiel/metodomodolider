@@ -67,12 +67,6 @@ const testimonios = [
   },
   {
     quote:
-      "Tenía un inmueble y muchas ideas dispersas. Con Romina armamos la propuesta integral, la calculadora de rentabilidad y las normas operativas.",
-    author: "Elena",
-    meta: "Alumna • Proyecto Cultural & Alquiler Turístico",
-  },
-  {
-    quote:
       "Muy buena la charla, edificante y poder considerar esos puntos que son importantes y los descuidamos por hacer todo en nuestro emprendimiento. Gracias por este espacio y por tu tiempo, Romi: a agarrar lápiz y cuaderno y plasmar todo lo aprendido.",
     author: "María Luján",
     meta: "Alumna • Curso Emprender de Cero",

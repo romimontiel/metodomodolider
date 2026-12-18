@@ -76,13 +76,6 @@ const categorias = [
       },
       {
         quote:
-          "Tenía un inmueble y muchas ideas dispersas. Con Romina armamos la propuesta integral, la calculadora de rentabilidad y las normas operativas.",
-        author: "Elena",
-        meta: "Alumna • Proyecto Cultural & Alquiler Turístico",
-        image: null,
-      },
-      {
-        quote:
           "Muy buena la charla, edificante y poder considerar esos puntos que son importantes y los descuidamos por hacer todo en nuestro emprendimiento. Gracias por este espacio y por tu tiempo, Romi: a agarrar lápiz y cuaderno y plasmar todo lo aprendido.",
         author: "María Luján",
         meta: "Alumna • Curso Emprender de Cero",
@@ -223,6 +216,13 @@ const categorias = [
           "En las sesiones 1 a 1 con Romi construimos mis productos y servicios vinculados a mi mercado; yo hago arteterapia y coaching ontológico. Resumo su acompañamiento en algo que para mí es importantísimo: este proceso me focaliza, me ayuda y me guía paso a paso. Tiene material construido para ayudarte a pensar, pero además te ayuda a construir y a edificar desde tu identidad, te brinda solidez y te guía a ser vos misma en cada parte de lo que necesita tu negocio: desde la base de contar con un catálogo de productos claros, te apoya estando presente en las clases nuevas que das y te ayuda a crear tu comunicación clara en redes como Instagram, que comenzamos a recrear reorganizando el perfil.",
         author: "Claudia",
         meta: "Sesiones 1 a 1 • Arteterapia & Coaching Ontológico",
+        image: null,
+      },
+      {
+        quote:
+          "Tenía un inmueble y muchas ideas dispersas. Con Romina armamos la propuesta integral, la calculadora de rentabilidad y las normas operativas.",
+        author: "Elsa Elena",
+        meta: "Sesiones 1 a 1 • Proyecto Cultural & Alquiler Turístico",
         image: null,
       },
       {
