@@ -232,13 +232,6 @@ const categorias = [
       },
       {
         quote:
-          "Califico con 10 la sesión porque pudimos ahondar en la posible raíz de mis enojos y frustraciones. Me siento bien, ya bajé 4 kilos y medio… Lo más importante es que me siento bien desde septiembre a la fecha: animada y liviana.",
-        author: "Alumna del Programa 1 a 1 Hit Mental",
-        meta: "Terapia y Cambio de Hábitos • Sesiones 1 a 1",
-        image: null,
-      },
-      {
-        quote:
           "Las pequeñas acciones diarias son las que construyen grandes cambios. Nunca subestimes el poder de una buena decisión hoy: tomá decisiones, enfrentá desafíos con valentía, creá el futuro que deseás y hacete protagonista de tu vida. ¡Solo vos tenés el poder de escribir tu propia historia!",
         author: "Alumna del Programa 1 a 1 Hit Mental",
         meta: "Tras 3 meses en Programa Hit Mental",
