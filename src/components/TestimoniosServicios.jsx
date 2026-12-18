@@ -169,7 +169,7 @@ const categorias = [
       },
       {
         quote:
-          "Tenía una inmobiliaria y muchas ideas dispersas sobre cómo gestionarla sin mi presencia. Con Romina armamos la propuesta para integrar a otras personas al equipo y además sumamos la calculadora de rentabilidad y las normas operativas de cómo tienen que trabajar cuando no estoy.",
+          "Tengo una inmobiliaria y muchas ideas dispersas sobre cómo gestionarla sin mi presencia. Con Romina armamos el manual de gestión para poder integrar a otras personas al equipo; además sumamos la calculadora de rentabilidad y las normas operativas de cómo tienen que trabajar las personas cuando no estoy.",
         author: "Elsa Elena",
         meta: "Sesiones 1 a 1 • Inmobiliaria & Gestión de Equipos",
         image: null,
