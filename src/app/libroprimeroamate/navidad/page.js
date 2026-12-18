@@ -12,7 +12,7 @@ export default function LibroNavidadPage() {
   const [paraQuien, setParaQuien] = useState("");
   const [dedicatoria, setDedicatoria] = useState("");
   const [ciudadEnvio, setCiudadEnvio] = useState("");
-  const [formaEntrega, setFormaEntrega] = useState("Envío a domicilio / Correo");
+  const [formaEntrega, setFormaEntrega] = useState("Envío sin costo en Corrientes Capital");
 
   const precioUnitario = 35000;
   const total = precioUnitario * (parseInt(cantidad, 10) || 1);
@@ -223,6 +223,9 @@ export default function LibroNavidadPage() {
                     <li>
                       <strong style={{ color: "#8A6405" }}>✓</strong> Presentación navideña en bolsita de regalo lista para el arbolito.
                     </li>
+                    <li>
+                      <strong style={{ color: "#8A6405" }}>✓</strong> <strong>Envío sin costo dentro de Corrientes Capital.</strong> Envíos al resto de Argentina con costo de envío por Mercado Libre.
+                    </li>
                   </ul>
                 </div>
               </div>
@@ -342,8 +345,9 @@ export default function LibroNavidadPage() {
                       onChange={(e) => setFormaEntrega(e.target.value)}
                       style={inputStyle}
                     >
-                      <option value="Envío a domicilio / Correo">Envío a domicilio / Correo</option>
-                      <option value="Retiro coordinado en Corrientes">Retiro coordinado en Corrientes</option>
+                      <option value="Envío sin costo en Corrientes Capital">Envío sin costo en Corrientes Capital</option>
+                      <option value="Envío al resto de Argentina (costo de envío Mercado Libre)">Envío al resto de Argentina (costo de envío Mercado Libre)</option>
+                      <option value="Retiro coordinado en Corrientes Capital">Retiro coordinado en Corrientes Capital</option>
                     </select>
                   </label>
 
