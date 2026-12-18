@@ -34,9 +34,6 @@ export default function Navbar() {
             </Link>
           </>
         )}
-        <Link href="/servicios" className="nav-link-item nav-link-access">
-          Productos y Servicios
-        </Link>
         <a href="/#testimonios-servicios" className="nav-link-item nav-link-access">
           Testimonios
         </a>
