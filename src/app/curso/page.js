@@ -141,94 +141,10 @@ export default function CursoPage() {
           </div>
         </section>
 
-        {/* Presentación sobre fondo crema */}
+        {/* Reserva de lugar sobre fondo crema */}
         <section className="curso-section" style={{ paddingBottom: "1rem" }}>
           <div className="curso-container">
-            <div className="curso-hero-lead" style={{ display: "flex", flexDirection: "column", gap: "0.85rem" }}>
-              <p style={{ margin: 0, fontWeight: 800, fontSize: "1.18rem", color: "#0F172A" }}>
-                Tu talento merece convertirse en un negocio que genere resultados.
-              </p>
-              <p style={{ margin: 0 }}>
-                No alcanza con tener una buena idea, amar lo que hacés o tener un propósito. Necesitás saber qué ofrecer, a quién venderle y cómo posicionarte para crecer.
-              </p>
-              <p style={{ margin: 0 }}>
-                <strong>Emprender de Cero a Impacto y Ventas</strong> es un entrenamiento estratégico para aprender a construir las bases de un negocio: desarrollar una propuesta de valor, comprender tu mercado, diseñar productos y servicios atractivos y aplicar estrategias para comunicar, vender y generar ingresos.
-              </p>
-              <p style={{ margin: 0 }}>
-                Durante el proceso vas a desarrollar una mirada empresarial, fortalecer tu mentalidad y adquirir herramientas para gestionar tu negocio con mayor claridad, autonomía y dirección.
-              </p>
-              <p style={{ margin: 0, fontWeight: 700, color: "#0F172A" }}>
-                Porque tu talento tiene valor. Y ese valor necesita convertirse en una propuesta que el mercado comprenda, elija y esté dispuesto a pagar.
-              </p>
-            </div>
-
-            <div className="curso-pills">
-              <span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6405" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                  <circle cx="9" cy="7" r="4"></circle>
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                </svg>
-                4 coachings grupales en vivo
-              </span>
-              <span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6405" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
-                </svg>
-                8 workbooks para pensar en tu negocio
-              </span>
-              <span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6405" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <polygon points="23 7 16 12 23 17 23 7"></polygon>
-                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
-                </svg>
-                8 horas de videos pregrabados para entenderlo todo
-              </span>
-              <span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6405" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
-                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
-                </svg>
-                1 bonus a elección
-              </span>
-              <span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A6405" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                  <polyline points="14 2 14 8 20 8"></polyline>
-                  <line x1="9" y1="15" x2="15" y2="15"></line>
-                </svg>
-                Y además podés pedir tu Certificado de participación en este entrenamiento Método Modo Líder®
-              </span>
-            </div>
-
-            <div className="curso-hero-summary">
-              <p className="curso-hero-summary-title">¿Al final del curso qué te llevás?</p>
-              <ul className="curso-hero-benefits">
-                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu propósito definido</strong></li>
-                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu nicho elegido</strong></li>
-                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu paquete de productos valiosos</strong> armado y listo para ofrecer.</li>
-                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Tu comunicación que conecta y vende</strong>, cómo hablarle a tu nicho en el idioma que necesita para que te preste atención y después te compre.</li>
-                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>Mentalidad y autoliderazgo:</strong> soltás los patrones que te frenan y decidís con conciencia sobre tu dinero y tu crecimiento.</li>
-                <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.45rem" }}>✓</span><strong>1 bonus a elección</strong> incluido con tu inscripción.</li>
-              </ul>
-              <p className="curso-hero-esparavos">
-                <strong>¿Es para vos?</strong> Sí, si querés empezar un negocio y no sabés por dónde, o si ya emprendés pero sentís que no vendés o no vendés lo que podrías.
-              </p>
-            </div>
-
-            <div className="curso-hero-incluido">
-              <div className="curso-card">
-                <h3>¿A quién va dirigido?</h3>
-                <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.35rem", fontSize: "0.9rem", color: "#334155" }}>
-                  <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Emprendedores</li>
-                  <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Empresarios que no logran crecer</li>
-                  <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Profesionales que desean crear su Marca</li>
-                  <li><span style={{ color: "#8A6405", fontWeight: 900, marginRight: "0.4rem" }}>✓</span>Negocios en general</li>
-                </ul>
-              </div>
-
+            <div className="curso-hero-incluido" style={{ marginTop: 0 }}>
               <div className="curso-close-merged" id="reservar-lugar">
                 <div className="curso-close-top">
                   <div className="curso-close-copy">
