@@ -118,6 +118,13 @@ const categorias = [
       },
       {
         quote:
+          "¡Qué hermoso! ¡Muchas gracias! Qué valioso todo lo que hacés.",
+        author: "Guada",
+        meta: "Alumna • Clase Mentalidad de Abundancia en tu Negocio",
+        image: null,
+      },
+      {
+        quote:
           "Felicidades y muchas felicitaciones, Romi. Muy bueno lo que estás construyendo. Coincido con tu mirada: lo esencial está más allá de aprender técnicas. Primero el equilibrio interno, el autoconocimiento. ¡Felicidades!",
         author: "Verónica",
         meta: "Colega • Reconocimiento profesional",
