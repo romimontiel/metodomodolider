@@ -224,7 +224,7 @@ export default function LibroNavidadPage() {
                       <strong style={{ color: "#8A6405" }}>✓</strong> Presentación navideña en bolsita de regalo lista para el arbolito.
                     </li>
                     <li>
-                      <strong style={{ color: "#8A6405" }}>✓</strong> <strong>Envío sin costo dentro de Corrientes Capital.</strong> Envíos al resto de Argentina con costo de envío por Mercado Libre.
+                      <strong style={{ color: "#8A6405" }}>✓</strong> <strong>Solo para Corrientes Capital:</strong> envío sin costo a domicilio o retiro coordinado.
                     </li>
                   </ul>
                 </div>
@@ -346,7 +346,6 @@ export default function LibroNavidadPage() {
                       style={inputStyle}
                     >
                       <option value="Envío sin costo en Corrientes Capital">Envío sin costo en Corrientes Capital</option>
-                      <option value="Envío al resto de Argentina (costo de envío Mercado Libre)">Envío al resto de Argentina (costo de envío Mercado Libre)</option>
                       <option value="Retiro coordinado en Corrientes Capital">Retiro coordinado en Corrientes Capital</option>
                     </select>
                   </label>
