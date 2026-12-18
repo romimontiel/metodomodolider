@@ -248,7 +248,7 @@ const categorias = [
       },
       {
         quote:
-          "Romina me ayudó a ordenar primero mi mente y desbloquearme en todo sentido. Construimos juntas una mentalidad de emprendedora y abordé el espacio de comunicar mi negocio sin miedo. Dejé de pensar en un montón de cosas de manera desorganizada y logré abordar una estrategia organizada que conecta con mis clientes ideales. Continúo mis sesiones con Ro.",
+          "Soy Micropigmentadora y Romina me ayudó a ordenar primero mi mente y desbloquearme en todo sentido. Construimos juntas una mentalidad de emprendedora y abordé el espacio de comunicar mi negocio sin miedo. Dejé de pensar en un montón de cosas de manera desorganizada y logré abordar una estrategia clara que conecta con mis clientes ideales. Continúo mis sesiones con Ro.",
         author: "Maira",
         meta: "Sesiones 1 a 1 • Mentalidad y Estrategia de Negocios",
         image: null,
