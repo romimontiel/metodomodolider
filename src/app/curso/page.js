@@ -157,9 +157,6 @@ export default function CursoPage() {
                     <p className="curso-close-line">
                       <strong>BENEFICIO LISTA DE ESPERA:</strong> Acceso prioritario y valor preferencial antes del 15 de marzo
                     </p>
-                    <p className="curso-close-line">
-                      <strong>INCLUYE:</strong> 4 coachings grupales en vivo · 8 workbooks para pensar en tu negocio · 8 horas de videos pregrabados para entenderlo todo · 1 bonus a elección · Y además podés pedir tu Certificado de participación en este entrenamiento Método Modo Líder®
-                    </p>
                   </div>
                   <div className="curso-close-icon" aria-hidden="true">
                     <svg width="116" height="116" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
