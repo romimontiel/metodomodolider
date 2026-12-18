@@ -147,78 +147,6 @@ const categorias = [
     ],
   },
   {
-    id: "talleres",
-    label: "Testimonios Talleres Neuroeducativos & Mindfulness",
-    eyebrow: "TALLERES NEUROEDUCATIVOS • EDUCACIÓN EMOCIONAL Y MINDFULNESS",
-    subtitle:
-      "Más de 6 años de talleres vivenciales y programas grupales combinando neurociencia, gestión emocional, respiración consciente y meditación.",
-    items: [
-      {
-        quote:
-          "A través de la Educación Emocional encontré muchas explicaciones en mi vida. Descubrí cómo transitar mis emociones con calma, intentando descubrir qué aprendizaje traen aparejado. Me siento más consciente de mi vida. ¡No es magia, es ciencia!",
-        author: "Inés",
-        meta: "Alumna • Talleres Neuroeducativos",
-        image: null,
-      },
-      {
-        quote:
-          "Comencé este camino en 2019 con unos talleres de educación emocional con Romina, sintiendo que necesitaba indagar en mis emociones y reacciones. Luego seguí en 2020 y profundicé aún más. Cuando participamos del Programa Mujeres Empoderadas fue una experiencia enriquecedora desde lo individual y grupal, en cuanto a entenderme, conocerme y gestionar esas emociones.",
-        author: "Belquis",
-        meta: "Alumna • Educación Emocional & Mujeres Empoderadas",
-        image: null,
-      },
-      {
-        quote:
-          "Encantada con las clases presenciales y no presenciales. El material lo estoy armando en una carpeta para hacer las actividades y luego de un tiempo volver a leerlos. Compartí algunas ideas sobre el miedo porque me parecieron muy oportunas. Agradecida por tu compromiso de acompañarme, en cada consulta estás ahí. Gracias.",
-        author: "Isabel",
-        meta: "Alumna • Talleres Neuroeducativos",
-        image: null,
-      },
-      {
-        quote:
-          "Hoy volví a hacer la meditación desde las grabaciones que Romina nos manda; me sentía cansada, pero al meditar se siente una sensación de paz y tranquilidad, llena de emoción, y luego regreso transformada. Se siente tan sanador poder conectarme conmigo misma y sentir la libertad de respirar.",
-        author: "Miriam",
-        meta: "Alumna • Talleres Neuroeducativos & Mindfulness",
-        image: null,
-      },
-      {
-        quote:
-          "Mi experiencia en este curso que inicié durante el 2020 me permitió abrirme posibilidades, observarme desde cómo estaba siendo. Quería identificar mis miedos y obtener el conocimiento de lo que la neurociencia aporta a nuestro cuerpo… Descubrir cómo gestionar mis emociones y empoderarme en esta realidad actual para encontrar mi realidad deseada.",
-        author: "Marisa",
-        meta: "Alumna • Talleres Neuroeducativos",
-        image: null,
-      },
-      {
-        quote:
-          "En el curso Educación Emocional & Mindfulness aprendí que nada es sencillo. Menos tomar conciencia del cambio y de la necesidad de ese cambio. Descubrí que todo depende de uno mismo y de su experiencia de vida lograr las metas propuestas. Aprendí y aprendo día a día que nada es imposible.",
-        author: "Alejandra",
-        meta: "Alumna • Curso Educación Emocional & Mindfulness",
-        image: null,
-      },
-      {
-        quote:
-          "Mil gracias a ti por vivenciar mis experiencias y por ayudar a cada persona a conocerse a sí misma. Aprendí a valorarme y quererme mucho más para recuperar mi salud. Escuchar las experiencias de cada persona nos enseña a no repetir y ser cada vez mejores en la sociedad.",
-        author: "Clara",
-        meta: "Alumna • Talleres Neuroeducativos",
-        image: null,
-      },
-      {
-        quote:
-          "¡Me encantó Romi este encuentro desde la neurociencia de gestionar emociones, empezando por el Ego que nos conduce al miedo! Es un aprendizaje enorme para nuestro conocimiento neuronal… ¡Crecer con el SABER es crecer también con el SER!",
-        author: "Marisa",
-        meta: "Alumna • Talleres Neuroeducativos & Abundancia",
-        image: null,
-      },
-      {
-        quote:
-          "Aceptar todo lo que nos tocó y nos toca vivir como parte del crecimiento y generar neuronas positivas a través de pensamientos positivos es una práctica muy eficiente. Ver que en las situaciones en las que fuimos empáticos y transmitimos nuestros enojos de manera tranquila llegamos a mejores resultados… Lleva tiempo y práctica, pero los resultados llegan.",
-        author: "Itatí",
-        meta: "Alumna • Taller Educación Emocional & Mindfulness",
-        image: null,
-      },
-    ],
-  },
-  {
     id: "sesiones",
     label: "Testimonios Consultorio & Sesiones 1 a 1",
     eyebrow: "ACOMPAÑAMIENTO PERSONALIZADO • CONSULTORIO, HIT MENTAL Y COACHING 1 A 1",
@@ -338,7 +266,79 @@ const categorias = [
         image: null,
       },
     ],
-  },
+  },,
+  {
+    id: "talleres",
+    label: "Testimonios Talleres Neuroeducativos & Mindfulness",
+    eyebrow: "TALLERES NEUROEDUCATIVOS • EDUCACIÓN EMOCIONAL Y MINDFULNESS",
+    subtitle:
+      "Más de 6 años de talleres vivenciales y programas grupales combinando neurociencia, gestión emocional, respiración consciente y meditación.",
+    items: [
+      {
+        quote:
+          "A través de la Educación Emocional encontré muchas explicaciones en mi vida. Descubrí cómo transitar mis emociones con calma, intentando descubrir qué aprendizaje traen aparejado. Me siento más consciente de mi vida. ¡No es magia, es ciencia!",
+        author: "Inés",
+        meta: "Alumna • Talleres Neuroeducativos",
+        image: null,
+      },
+      {
+        quote:
+          "Comencé este camino en 2019 con unos talleres de educación emocional con Romina, sintiendo que necesitaba indagar en mis emociones y reacciones. Luego seguí en 2020 y profundicé aún más. Cuando participamos del Programa Mujeres Empoderadas fue una experiencia enriquecedora desde lo individual y grupal, en cuanto a entenderme, conocerme y gestionar esas emociones.",
+        author: "Belquis",
+        meta: "Alumna • Educación Emocional & Mujeres Empoderadas",
+        image: null,
+      },
+      {
+        quote:
+          "Encantada con las clases presenciales y no presenciales. El material lo estoy armando en una carpeta para hacer las actividades y luego de un tiempo volver a leerlos. Compartí algunas ideas sobre el miedo porque me parecieron muy oportunas. Agradecida por tu compromiso de acompañarme, en cada consulta estás ahí. Gracias.",
+        author: "Isabel",
+        meta: "Alumna • Talleres Neuroeducativos",
+        image: null,
+      },
+      {
+        quote:
+          "Hoy volví a hacer la meditación desde las grabaciones que Romina nos manda; me sentía cansada, pero al meditar se siente una sensación de paz y tranquilidad, llena de emoción, y luego regreso transformada. Se siente tan sanador poder conectarme conmigo misma y sentir la libertad de respirar.",
+        author: "Miriam",
+        meta: "Alumna • Talleres Neuroeducativos & Mindfulness",
+        image: null,
+      },
+      {
+        quote:
+          "Mi experiencia en este curso que inicié durante el 2020 me permitió abrirme posibilidades, observarme desde cómo estaba siendo. Quería identificar mis miedos y obtener el conocimiento de lo que la neurociencia aporta a nuestro cuerpo… Descubrir cómo gestionar mis emociones y empoderarme en esta realidad actual para encontrar mi realidad deseada.",
+        author: "Marisa",
+        meta: "Alumna • Talleres Neuroeducativos",
+        image: null,
+      },
+      {
+        quote:
+          "En el curso Educación Emocional & Mindfulness aprendí que nada es sencillo. Menos tomar conciencia del cambio y de la necesidad de ese cambio. Descubrí que todo depende de uno mismo y de su experiencia de vida lograr las metas propuestas. Aprendí y aprendo día a día que nada es imposible.",
+        author: "Alejandra",
+        meta: "Alumna • Curso Educación Emocional & Mindfulness",
+        image: null,
+      },
+      {
+        quote:
+          "Mil gracias a ti por vivenciar mis experiencias y por ayudar a cada persona a conocerse a sí misma. Aprendí a valorarme y quererme mucho más para recuperar mi salud. Escuchar las experiencias de cada persona nos enseña a no repetir y ser cada vez mejores en la sociedad.",
+        author: "Clara",
+        meta: "Alumna • Talleres Neuroeducativos",
+        image: null,
+      },
+      {
+        quote:
+          "¡Me encantó Romi este encuentro desde la neurociencia de gestionar emociones, empezando por el Ego que nos conduce al miedo! Es un aprendizaje enorme para nuestro conocimiento neuronal… ¡Crecer con el SABER es crecer también con el SER!",
+        author: "Marisa",
+        meta: "Alumna • Talleres Neuroeducativos & Abundancia",
+        image: null,
+      },
+      {
+        quote:
+          "Aceptar todo lo que nos tocó y nos toca vivir como parte del crecimiento y generar neuronas positivas a través de pensamientos positivos es una práctica muy eficiente. Ver que en las situaciones en las que fuimos empáticos y transmitimos nuestros enojos de manera tranquila llegamos a mejores resultados… Lleva tiempo y práctica, pero los resultados llegan.",
+        author: "Itatí",
+        meta: "Alumna • Taller Educación Emocional & Mindfulness",
+        image: null,
+      },
+    ],
+  }
 ];
 
 export default function TestimoniosServicios() {
