@@ -69,9 +69,9 @@ const categorias = [
       },
       {
         quote:
-          "Aprendí a valorar mi trabajo, empaquetar mis servicios y superar el miedo a cobrar lo que realmente vale mi experiencia.",
-        author: "Rosalía",
-        meta: "Alumna • Consultoría & Servicios Profesionales",
+          "Gracias infinitas por esta oportunidad y todo tu trabajo y esfuerzo para este Campus; ¡es tan fuerte ver nuestros nombres y qué hacemos! Terminé de ver, escuchar y escribir las clases e incorporé conceptos nuevos como el giro copernicano y el momento trigger. Hoy pienso ese clic psicológico imaginando lo que necesita la otra persona para su bienestar pleno, planifico mis futuros videos a partir de eso y provoco también mi propia transformación. Gracias, Romina y grupo.",
+        author: "Alejandra",
+        meta: "Alumna • Campus y Clases del Curso Emprender",
         image: null,
       },
       {
@@ -169,9 +169,9 @@ const categorias = [
       },
       {
         quote:
-          "Tenía un inmueble y muchas ideas dispersas. Con Romina armamos la propuesta integral, la calculadora de rentabilidad y las normas operativas.",
+          "Tenía una inmobiliaria y muchas ideas dispersas sobre cómo gestionarla sin mi presencia. Con Romina armamos la propuesta para integrar a otras personas al equipo y además sumamos la calculadora de rentabilidad y las normas operativas de cómo tienen que trabajar cuando no estoy.",
         author: "Elsa Elena",
-        meta: "Sesiones 1 a 1 • Proyecto Cultural & Alquiler Turístico",
+        meta: "Sesiones 1 a 1 • Inmobiliaria & Gestión de Equipos",
         image: null,
       },
       {
@@ -186,6 +186,13 @@ const categorias = [
           "Soy ingeniera agrónoma y con Romi, además de confiar en mi poder de construir mi negocio, aprendí lo que es crear productos que no solo el mercado comprenda, sino que se puedan vender. Gracias, porque de lo que estoy más contenta es de haber llegado a vos y, sobre todo, de saber que tengo a alguien que me va a ayudar en el proceso de continuar. Te tengo como referente: sé que siempre voy a acudir a vos cuando necesite algo puntual, para que me enseñes y me capacites. En ese sentido estoy tranquila y contenta, porque no es fácil llegar a profesionales como vos y saber que, si necesitás capacitación, te tengo a vos. ¡Eso para mí es buenísimo, gracias!",
         author: "Ivana",
         meta: "Sesiones 1 a 1 • Ingeniería Agrónoma & Negocio",
+        image: null,
+      },
+      {
+        quote:
+          "Aprendí a valorar mi trabajo, empaquetar mis servicios y superar el miedo a cobrar lo que realmente vale mi experiencia.",
+        author: "Rosalía Casco",
+        meta: "Sesiones 1 a 1 • Consultoría & Servicios Profesionales",
         image: null,
       },
       {
