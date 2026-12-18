@@ -183,7 +183,7 @@ const categorias = [
       },
       {
         quote:
-          "Soy ingeniera agrónoma y con Romi, además de confiar en mi poder de construir mi negocio, aprendí lo que es crear productos que no solo el mercado comprenda, sino que se puedan vender. Gracias, porque de lo que estoy más contenta es de haber llegado a vos y, sobre todo, de saber que tengo a alguien que me va a ayudar en el proceso de continuar. Te tengo como referente: sé que siempre voy a acudir a vos cuando necesite algo puntual, para que me enseñes y me capacites. En ese sentido estoy tranquila y contenta, porque no es fácil llegar a profesionales como vos y saber que, si necesitás capacitación, te tengo a vos. ¡Eso para mí es buenísimo, gracias!",
+          "Soy ingeniera agrónoma y con Romi, además de confiar en mi poder de construir mi negocio, aprendí lo que es crear productos que el mercado comprende y se puedan vender. Gracias, porque de lo que estoy más contenta es de haber llegado a vos y, sobre todo, de saber que tengo a alguien que me va a ayudar en el proceso de continuar. Te tengo como referente: sé que siempre voy a acudir a vos cuando necesite algo puntual, para que me enseñes y me capacites. En ese sentido estoy tranquila y contenta, porque no es fácil llegar a profesionales como vos y saber que, si necesitás capacitación, te tengo a vos. ¡Eso para mí es buenísimo, gracias!",
         author: "Ivana",
         meta: "Sesiones 1 a 1 • Ingeniería Agrónoma & Negocio",
         image: null,
